@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25T20:34:43+00:00",
+ "generated": "2026-11-30T06:23:06+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -2092,6 +2092,16 @@
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
+   "path": "a/brazil/brazil-2024/standings/20261130-live-9ed3e0f5/page.html",
+   "url": "http://maratona.sbc.org.br/",
+   "fetched": "2026-11-30T06:17:04+00:00",
+   "sha256_source": "c17341217720ed7838f1233b0d245db7f7c9a2ac02d845ee4b483636fc63877b"
+  },
+  {
+   "contest": "brazil-2024",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
    "path": "a/brazil/brazil-2024/standings/api-20261113/standings.html",
    "url": "https://icpc.global/regionals/finder/South-America-Brazil-2025/standings",
    "fetched": "2026-04-26",
@@ -2146,6 +2156,16 @@
    "url": "https://maratona.sbc.org.br/hist/2025/latam-2025/Score.html",
    "fetched": "2026-11-16T05:14:54+00:00",
    "sha256_source": "1442563754ba5fe9d92f21bfa666f5dc34adc3ba0a8733a080cdf8373dc43391"
+  },
+  {
+   "contest": "brazil-2025",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/brazil/brazil-2025/standings/20261130-live-9ed3e0f5/page.html",
+   "url": "http://maratona.sbc.org.br/",
+   "fetched": "2026-11-30T06:17:04+00:00",
+   "sha256_source": "c17341217720ed7838f1233b0d245db7f7c9a2ac02d845ee4b483636fc63877b"
   },
   {
    "contest": "brazil-2025",
