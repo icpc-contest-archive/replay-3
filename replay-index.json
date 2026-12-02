@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T18:18:06+00:00",
+ "generated": "2026-12-02T20:22:56+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -14073,6 +14073,36 @@
    "url": "https://icpc.global/regionals/finder/Xian-2024/standings",
    "fetched": "2026-04-26",
    "sha256_source": "6c286aeb6c53d3929ad9297cd5308a87c8600d2901d5c78928886aa124cd318f"
+  },
+  {
+   "contest": "kazakhstan-octafinal-2024",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/kazakhstan-octafinal/kazakhstan-octafinal-2024/standings/api-20261202/standings.html",
+   "url": "https://icpc.global/regionals/finder/kaz-icpc-qual-two-2025/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "e9b8ac8e28db57f3a72b42bdf403656d96e6154f3f93481e49a59eb94edc5811"
+  },
+  {
+   "contest": "venezuela-national-2024",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/venezuela-national/venezuela-national-2024/standings/api-20261202/standings.html",
+   "url": "https://icpc.global/regionals/finder/Venezuela-2025/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "3410f9bdf2af7345ffc167b09ef3c9868014d76c9955c16e48692cff204ad815"
+  },
+  {
+   "contest": "venezuela-national-2025",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/venezuela-national/venezuela-national-2025/standings/api-20261202/standings.html",
+   "url": "https://icpc.global/regionals/finder/Venezuela-2026/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "8d848dc88f156831fb97e4b4d0407904cadc147f344bab5401032d43631e3c4b"
   }
  ]
 }
