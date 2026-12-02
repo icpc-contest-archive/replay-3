@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T11:55:32+00:00",
+ "generated": "2026-12-02T12:26:20+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -846,6 +846,16 @@
    "url": "https://wc.indiaicpc.in/?page_id=321",
    "fetched": "2026-04-15T07:38:16Z",
    "sha256_source": "abc0f0f3a16a81821946d15941ee478ce65ec8fcde293227c6c17bd0d939cfbe"
+  },
+  {
+   "contest": "awc-2023",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/awc/awc-2023/report/20240419-wayback-a0869104/page.html",
+   "url": "https://discuss.codedrills.io/t/icpc-asia-west-continent-final-contest-2023/4435",
+   "fetched": "2026-11-23T13:23:07+00:00",
+   "sha256_source": "ff43c936a368440d1c684ef1bc928b6b0053faeb0ef6b967c30fa51387711c11"
   },
   {
    "contest": "awc-2023",
@@ -2696,6 +2706,16 @@
    "url": "https://icpc.global/regionals/finder/ChennaiICPC-2024/standings",
    "fetched": "2026-04-26",
    "sha256_source": "3ecd4025c023704f5a41bf8e117381dba6e359dac56a965c52da332625f4b9ec"
+  },
+  {
+   "contest": "chennai-2023",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/chennai/chennai-2023/report/20261115-live-d971e6ed/page.html",
+   "url": "https://codeforces.com/topic/125310",
+   "fetched": "2026-11-16T05:13:57+00:00",
+   "sha256_source": "a054d728db8b403787a0aa691f835cad94631f28582c14e1c2fdb33d65c82591"
   },
   {
    "contest": "chennai-2023",
@@ -5349,6 +5369,16 @@
    "url": "https://kanpur.indiaicpc.in/?page_id=1250",
    "fetched": "2026-04-15T07:38:25Z",
    "sha256_source": "24039a5101fd6708de37b165f31e4fa91cb3d314a7bc030d3eeedcd5d65dc4f7"
+  },
+  {
+   "contest": "kanpur-2024",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/kanpur/kanpur-2024/report/20261116-live-cdc677ed/Director_Report24.pdf",
+   "url": "http://kanpur.indiaicpc.in/Director_Report24.pdf",
+   "fetched": "2026-11-16T16:13:40+00:00",
+   "sha256_source": "1d9146c4a3aedae6f88c8a4d52cf56625814a284fadfb1ec094aa8c51dd94c2d"
   },
   {
    "contest": "kanpur-2024",
@@ -8413,6 +8443,16 @@
    "sha256_source": "516356b917394880322200592527aaeaf317694b0ffe125f2c58ceb9f760c724"
   },
   {
+   "contest": "oman-2023",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/oman/oman-2023/report/20261116-live-6238331c/page.html",
+   "url": "https://nu.edu.om/engineering/nu-students-in-ocpc-2023/",
+   "fetched": "2026-11-16T16:16:57+00:00",
+   "sha256_source": "41e9282bea708d04680ecef2b44e26aa219faa59839bdbc412ee47e27f48612a"
+  },
+  {
    "contest": "oman-2024",
    "artifact": "web-mirror",
    "shard": 3,
@@ -8441,6 +8481,26 @@
    "url": "https://mtcit.gov.om/media-4/news-announcements-11/news-85/oman-programming-contest-2025-concludes-with-strong-competition-150",
    "fetched": "2026-11-23T13:23:15+00:00",
    "sha256_source": "877c73a9b9fb8ff7daeef390ba6a9e770e2894f7dd647999a43455da87344c70"
+  },
+  {
+   "contest": "oman-2025",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/oman/oman-2025/report/20251119-wayback-a91cd22f/page.html",
+   "url": "https://ocmt.odoo.com/blog/news-and-activities-1/the-codebreakers-qualify-for-ocpc-2025-finals-387",
+   "fetched": "2026-11-23T13:23:33+00:00",
+   "sha256_source": "9cc807cd055ccff3c2a840c0b04912e39c11ea150599d421bab258bc73db6412"
+  },
+  {
+   "contest": "oman-2025",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/oman/oman-2025/report/20261123-live-bad18d5e/page.html",
+   "url": "https://ocmt.odoo.com/blog/news-and-activities-1/the-codebreakers-qualify-for-ocpc-2025-finals-387",
+   "fetched": "2026-11-23T13:23:13+00:00",
+   "sha256_source": "dde74651f501e7a8db5ab967664ad575f5ca30afb6560ca44e6c5ed20781653e"
   },
   {
    "contest": "oman-2025",
@@ -9276,6 +9336,16 @@
   },
   {
    "contest": "romania-2023",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/romania/romania-2023/report/20261123-live-750e42c3/page.html",
+   "url": "https://codeforces.com/blog/entry/122235?locale=en",
+   "fetched": "2026-11-23T13:59:31+00:00",
+   "sha256_source": "e94cb14f399df3d5d7c2cc38d6a074e7f02cfa799aedf10db92a233de98afcec"
+  },
+  {
+   "contest": "romania-2023",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -9783,6 +9853,26 @@
    "url": "https://nasouth26.kattis.com/contests/nasouth26d1/standings/seusa/all",
    "fetched": "2026-11-13T07:17:16+00:00",
    "sha256_source": "97adbe7f6572dd298e2d940fe7390d8546f64c9087f2b9f882f997d356c715ab"
+  },
+  {
+   "contest": "shanghai-2023",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/shanghai/shanghai-2023/report/20240301-wayback-570d0e79/page.html",
+   "url": "https://codeforces.com/blog/entry/125968",
+   "fetched": "2026-11-23T13:59:54+00:00",
+   "sha256_source": "2533f11005b6fd384920437420be1ce541735b9d3539317ec94cf104c4a92153"
+  },
+  {
+   "contest": "shanghai-2023",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/shanghai/shanghai-2023/report/20261123-live-3731771f/page.html",
+   "url": "https://codeforces.com/blog/entry/125968",
+   "fetched": "2026-11-23T13:59:34+00:00",
+   "sha256_source": "69852339d1426b1a0d0061dabcb620f5e5da756b521d3ee7b03c19a376de5be7"
   },
   {
    "contest": "shanghai-2023",
@@ -10925,6 +11015,36 @@
    "sha256_source": "b679487e597bda40640c1457f2f8b6d38ad9a3315bfa4ebfb5ddcdedbf5c8bcd"
   },
   {
+   "contest": "swiss-subregional-2023",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/swiss-subregional/swiss-subregional-2023/report/20231210-wayback-88bfecc0/page.html",
+   "url": "https://codeforces.com/blog/entry/123168",
+   "fetched": "2026-11-25T18:47:21+00:00",
+   "sha256_source": "80630eef350d1b40851cc5ead9424a48b3fe9b14898ce083179990d03e9e1e0a"
+  },
+  {
+   "contest": "swiss-subregional-2023",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/swiss-subregional/swiss-subregional-2023/report/20261125-live-e89607f8/page.html",
+   "url": "https://codeforces.com/blog/entry/123168",
+   "fetched": "2026-11-25T18:45:40+00:00",
+   "sha256_source": "87c2b8fe97e89484d956e280deb3c9cc325e9e1147ab430ca4293f47c6730020"
+  },
+  {
+   "contest": "swiss-subregional-2025",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/swiss-subregional/swiss-subregional-2025/report/20261125-live-ab9570f2/page.html",
+   "url": "https://codeforces.com/blog/entry/148104",
+   "fetched": "2026-11-25T18:47:15+00:00",
+   "sha256_source": "55495049e304599eb801fd50e925676dfa56db3801c1466f3650dac9d6a9ad92"
+  },
+  {
    "contest": "syria-2023",
    "artifact": "scoreboard",
    "shard": 3,
@@ -11006,6 +11126,16 @@
   },
   {
    "contest": "taiwan-ncpc-preliminary-2026",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/taiwan-ncpc-preliminary/taiwan-ncpc-preliminary-2026/report/20261124-live-909b79ca/1150810-1.html",
+   "url": "https://ncpc.ntnu.edu.tw/index/1150810-1.html",
+   "fetched": "2026-11-25T04:39:37+00:00",
+   "sha256_source": "a843d79f7c89dbf21242b6f45320986c52ff5b1f938d5991627a222c2987b386"
+  },
+  {
+   "contest": "taiwan-ncpc-preliminary-2026",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -11053,6 +11183,26 @@
    "url": "https://ncpc.ntnu.edu.tw/file/115/115%E5%B9%B4%E5%BA%A6NCPC%E7%8D%8E%E5%8B%B5%E5%90%8D%E5%96%AE(%E5%AE%9A).pdf",
    "fetched": "2026-11-25T04:39:13+00:00",
    "sha256_source": "57e97bcca4e12230490701643daf49b2e94871dcc3c67780dc9ff77701bea4e2"
+  },
+  {
+   "contest": "taiwan-ncpc-2026",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/taiwan-ncpc/taiwan-ncpc-2026/report/20261124-live-8bf290a4/1151008.html",
+   "url": "https://ncpc.ntnu.edu.tw/index/1151008.html",
+   "fetched": "2026-11-25T04:39:17+00:00",
+   "sha256_source": "d18d94f550706e20792dbcc439d5c8660c0fbdd97409fe8b55d9debd80f5a93e"
+  },
+  {
+   "contest": "taiwan-ncpc-2026",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/taiwan-ncpc/taiwan-ncpc-2026/report/20261124-live-909b79ca/1150810-1.html",
+   "url": "https://ncpc.ntnu.edu.tw/index/1150810-1.html",
+   "fetched": "2026-11-25T04:39:16+00:00",
+   "sha256_source": "a843d79f7c89dbf21242b6f45320986c52ff5b1f938d5991627a222c2987b386"
   },
   {
    "contest": "taiwan-ncpc-2026",
@@ -11866,6 +12016,16 @@
   },
   {
    "contest": "thailand-2025",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/thailand/thailand-2025/report/20261115-live-966b919f/tutorials_en.pdf",
+   "url": "https://icpcarchive.github.io/Asia-Pacific/Thailand/The-2025-ICPC-Asia-Bangkok-Regional-Contest/tutorials_en.pdf",
+   "fetched": "2026-11-16T05:13:45+00:00",
+   "sha256_source": "bdc6ab3c9090d9a79feb6bf9d73c8e683edc179daf9533c869bbaf94a1056fbc"
+  },
+  {
+   "contest": "thailand-2025",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -11933,6 +12093,26 @@
    "url": "https://icpc.global/regionals/finder/TCP-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "e47dcdf5b945bb5a91cc3fc09075225f4d94d439f4703905a232092baf8f9994"
+  },
+  {
+   "contest": "torneo-chileno-2025",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/torneo-chileno/torneo-chileno-2025/report/20251215-wayback-35d88bf1/page.html",
+   "url": "https://diario.uach.cl/informatica-uach-fue-sede-regional-del-torneo-chileno-de-programacion-2025/",
+   "fetched": "2026-11-16T16:17:44+00:00",
+   "sha256_source": "2727efc0bb08b7848fa3e6de3b5f3388bec278b7edce3243937c858ec99a6c12"
+  },
+  {
+   "contest": "torneo-chileno-2025",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/torneo-chileno/torneo-chileno-2025/report/20261116-live-44e54f54/page.html",
+   "url": "https://diario.uach.cl/informatica-uach-fue-sede-regional-del-torneo-chileno-de-programacion-2025/",
+   "fetched": "2026-11-16T16:16:52+00:00",
+   "sha256_source": "8c8becd6a6e710ae750b769e07ca4e6e00551f83c99e2791443233d6af563504"
   },
   {
    "contest": "torneo-chileno-2025",
