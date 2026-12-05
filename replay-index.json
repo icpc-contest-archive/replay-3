@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T15:22:56+00:00",
+ "generated": "2026-12-05T16:20:19+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -9484,16 +9484,6 @@
    "url": "https://icpc.global/regionals/finder/Romania-Iasi-Subregion-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "feb32fe4313599720e381db268a050956972b24f895be3f4864e63900fde0beb"
-  },
-  {
-   "contest": "romania-2023",
-   "artifact": "judge-codeforces",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/romania/romania-2023/judge-codeforces/20261102-live-750e42c3/page.html",
-   "url": "https://codeforces.com/blog/entry/122235?locale=en",
-   "fetched": "2026-11-02T19:56:25+00:00",
-   "sha256_source": "079152efb002dac30ef8d78d0dfbe3e52d90bdeeba6b213d5448c7221905c328"
   },
   {
    "contest": "romania-2023",
