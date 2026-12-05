@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T05:11:52+00:00",
+ "generated": "2026-12-05T05:55:53+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -1809,6 +1809,16 @@
   },
   {
    "contest": "brazil-first-phase-2023",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/brazil-first-phase/brazil-first-phase-2023/report/20261023-live-6a895ade/page.html",
+   "url": "https://www.youtube.com/watch?v=I1NiurdCdi4",
+   "fetched": "2026-10-23T20:31:39+00:00",
+   "sha256_source": "d75ed64e29e3810959ea5b7f6e533942e5d94e89ea7f48e08bf6b55ed37d01ed"
+  },
+  {
+   "contest": "brazil-first-phase-2023",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -1949,6 +1959,36 @@
   },
   {
    "contest": "brazil-first-phase-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/brazil-first-phase/brazil-first-phase-2026/problemset/20261108-wayback-b3d50c68/page.html",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2026/",
+   "fetched": "2026-11-23T13:22:16+00:00",
+   "sha256_source": "d5344b0adc95f34ad19ea143625f44a4f000be489b4d7fc399ea3c2eec5ab24a"
+  },
+  {
+   "contest": "brazil-first-phase-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/brazil-first-phase/brazil-first-phase-2026/problemset/20261123-live-6ada2d79/page.html",
+   "url": "https://maratona.sbc.org.br/relatorio-icpc-latam-br-fp-2026/",
+   "fetched": "2026-11-23T13:22:14+00:00",
+   "sha256_source": "9b39c2304828c6493a98460c361c1c8d7401dbf4d4db4e60c36d6e9253c62433"
+  },
+  {
+   "contest": "brazil-first-phase-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/brazil-first-phase/brazil-first-phase-2026/problemset/20261123-live-6dfb021d/page.html",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2026/",
+   "fetched": "2026-11-23T13:22:07+00:00",
+   "sha256_source": "9b39c2304828c6493a98460c361c1c8d7401dbf4d4db4e60c36d6e9253c62433"
+  },
+  {
+   "contest": "brazil-first-phase-2026",
    "artifact": "rankings",
    "shard": 3,
    "repo": "replay-3",
@@ -1966,6 +2006,16 @@
    "url": "https://maratona.sbc.org.br/resultados.html",
    "fetched": "2026-10-23T15:57:21+00:00",
    "sha256_source": "f9060f7721ba9c37df5bc328c76f2ddb8edf75cea8539a729206a19eefe9d40d"
+  },
+  {
+   "contest": "brazil-first-phase-2026",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/brazil-first-phase/brazil-first-phase-2026/report/20261023-live-cc913169/page.html",
+   "url": "https://www.flickr.com/photos/203496631@N03/sets/72177720335397698",
+   "fetched": "2026-10-23T20:36:50+00:00",
+   "sha256_source": "34b0d9090fa5a0c91e3d79b0cc79b3e1c39c3c42212395c48cb15ef33c9981ef"
   },
   {
    "contest": "brazil-first-phase-2026",
@@ -2169,6 +2219,16 @@
   },
   {
    "contest": "brazil-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/brazil/brazil-2026/problemset/20261123-live-2050f6f2/page.html",
+   "url": "https://scorelatam.naquadah.com.br/latam-2026/",
+   "fetched": "2026-11-23T13:22:10+00:00",
+   "sha256_source": "feff5558764280a9ec6d9b5d17a07515e9783f3318075304a54f2d5e699183e1"
+  },
+  {
+   "contest": "brazil-2026",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -2299,6 +2359,16 @@
   },
   {
    "contest": "caribbean-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/caribbean/caribbean-2026/problemset/20261123-live-2050f6f2/page.html",
+   "url": "https://scorelatam.naquadah.com.br/latam-2026/",
+   "fetched": "2026-11-23T13:22:13+00:00",
+   "sha256_source": "feff5558764280a9ec6d9b5d17a07515e9783f3318075304a54f2d5e699183e1"
+  },
+  {
+   "contest": "caribbean-2026",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -2406,6 +2476,16 @@
    "url": "https://icpc.global/regionals/finder/Central-America-2026/standings",
    "fetched": "2026-04-26",
    "sha256_source": "9cdcbb996d36ec3fff9a75e3306015f7099568f99b7a0fd0a2cc678cee41fea3"
+  },
+  {
+   "contest": "central-america-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/central-america/central-america-2026/problemset/20261123-live-2050f6f2/page.html",
+   "url": "https://scorelatam.naquadah.com.br/latam-2026/",
+   "fetched": "2026-11-23T13:22:15+00:00",
+   "sha256_source": "feff5558764280a9ec6d9b5d17a07515e9783f3318075304a54f2d5e699183e1"
   },
   {
    "contest": "central-america-2026",
@@ -6043,6 +6123,16 @@
   },
   {
    "contest": "kyrgyzstan-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/kyrgyzstan/kyrgyzstan-2024/scoreboard/20260716-wayback-e74704fa/page.html",
+   "url": "https://olymp.krsu.kg/conteststandings/16214",
+   "fetched": "2026-11-16T04:32:18+00:00",
+   "sha256_source": "dab169f964887b353f8964d71bf6fed17aaff92e37d215527008836caa1184fd"
+  },
+  {
+   "contest": "kyrgyzstan-2024",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -6840,6 +6930,16 @@
    "url": "https://icpc.global/regionals/finder/Mexico-2026/standings",
    "fetched": "2026-04-26",
    "sha256_source": "34007051e95aeb091dfedcbc39109465d3f044ba6cca2f2207001c3d6821e44a"
+  },
+  {
+   "contest": "mexico-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/mexico/mexico-2026/problemset/20261123-live-2050f6f2/page.html",
+   "url": "https://scorelatam.naquadah.com.br/latam-2026/",
+   "fetched": "2026-11-23T13:22:19+00:00",
+   "sha256_source": "feff5558764280a9ec6d9b5d17a07515e9783f3318075304a54f2d5e699183e1"
   },
   {
    "contest": "mexico-2026",
@@ -8483,6 +8583,16 @@
    "sha256_source": "41e9282bea708d04680ecef2b44e26aa219faa59839bdbc412ee47e27f48612a"
   },
   {
+   "contest": "oman-2023",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/oman/oman-2023/report/20261116-live-c7e057d3/page.html",
+   "url": "https://www.linkedin.com/posts/mahmood-al-dhahli-9873a8278_icpc-icpc2023-ocpc2023-activity-7128764918572474369-B3E7",
+   "fetched": "2026-11-16T04:57:20+00:00",
+   "sha256_source": "cc1c0caee5a74f5d5047d7541c2ebaf99a66567398c59cf85499f5e0f749a927"
+  },
+  {
    "contest": "oman-2024",
    "artifact": "web-mirror",
    "shard": 3,
@@ -9026,6 +9136,16 @@
   },
   {
    "contest": "poland-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/poland/poland-2023/problemset/20240227-wayback-65e8fd35/page.html",
+   "url": "https://scoreboard.amppz.edu.pl/?fbclid=IwAR3RAd_oY5VZussAcYqrfWNyDTlw7lCEBxRrGiD5QDV0PjrpVT32ggi-650",
+   "fetched": "2026-11-02T02:39:57+00:00",
+   "sha256_source": "063dbede85495d2c9574b2b38aef96deba31e42e7300432f13de9f810e961835"
+  },
+  {
+   "contest": "poland-2023",
    "artifact": "rankings",
    "shard": 3,
    "repo": "replay-3",
@@ -9366,6 +9486,16 @@
   },
   {
    "contest": "romania-2023",
+   "artifact": "judge-codeforces",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/romania/romania-2023/judge-codeforces/20261102-live-750e42c3/page.html",
+   "url": "https://codeforces.com/blog/entry/122235?locale=en",
+   "fetched": "2026-11-02T19:56:25+00:00",
+   "sha256_source": "079152efb002dac30ef8d78d0dfbe3e52d90bdeeba6b213d5448c7221905c328"
+  },
+  {
+   "contest": "romania-2023",
    "artifact": "report",
    "shard": 3,
    "repo": "replay-3",
@@ -9483,6 +9613,16 @@
    "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQYurJzZYJXoMKkCqNFS42BrDCGP1ec0DXTIcYoW87nt-a2QMSLZOwKt78JgtA5T0rlUKch98t6uPw_/pubhtml",
    "fetched": "2026-11-16T19:10:07+00:00",
    "sha256_source": "049c779d40a9442a6cf261624b178df91cf5a0c7ec84202abc1e30b0e7628d65"
+  },
+  {
+   "contest": "saudi-arabia-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/saudi-arabia/saudi-arabia-2023/problemset/20261123-live-e9e9d285/page.html",
+   "url": "https://codeforces.com/group/hTqC3XzK2z/contest/400007",
+   "fetched": "2026-11-23T13:59:33+00:00",
+   "sha256_source": "71fb16b9de509fe07c2992b88b37d3636165a865b1336fe6bfd417bacd4ce5bb"
   },
   {
    "contest": "saudi-arabia-2023",
@@ -10236,6 +10376,16 @@
   },
   {
    "contest": "south-america-north-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/south-america-north/south-america-north-2026/problemset/20261123-live-2050f6f2/page.html",
+   "url": "https://scorelatam.naquadah.com.br/latam-2026/",
+   "fetched": "2026-11-23T13:22:25+00:00",
+   "sha256_source": "feff5558764280a9ec6d9b5d17a07515e9783f3318075304a54f2d5e699183e1"
+  },
+  {
+   "contest": "south-america-north-2026",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -10343,6 +10493,16 @@
    "url": "https://icpc.global/regionals/finder/SouthAmerica-South-2026/standings",
    "fetched": "2026-04-26",
    "sha256_source": "4997bf7701741b26fa94fa0c6cf8a7d967f03b7f53af4ed87574703cac8e10f0"
+  },
+  {
+   "contest": "south-america-south-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/south-america-south/south-america-south-2026/problemset/20261123-live-2050f6f2/page.html",
+   "url": "https://scorelatam.naquadah.com.br/latam-2026/",
+   "fetched": "2026-11-23T13:22:24+00:00",
+   "sha256_source": "feff5558764280a9ec6d9b5d17a07515e9783f3318075304a54f2d5e699183e1"
   },
   {
    "contest": "south-america-south-2026",
@@ -10603,6 +10763,16 @@
    "url": "https://icpc.global/regionals/finder/SouthPacific-2024/standings",
    "fetched": "2026-04-26",
    "sha256_source": "7378f47bebfff05b1dd66a7c500c4e00b31b2eea320e78d202e2513b2b7caed9"
+  },
+  {
+   "contest": "south-pacific-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/south-pacific/south-pacific-2024/scoreboard/20241127-wayback-9cd06d48/page.html",
+   "url": "https://sppcontests.org/scoreboards/2024/regionals/scoreboard.htm",
+   "fetched": "2026-09-05T07:03:40+00:00",
+   "sha256_source": "52667227c91fdaf0ba3154d2c608e59ee7577143c2e547d379053ef2150852ef"
   },
   {
    "contest": "south-pacific-2024",
@@ -11426,6 +11596,26 @@
   },
   {
    "contest": "tajikistan-2025",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/tajikistan/tajikistan-2025/problemset/20261123-live-7349fc92/page.html",
+   "url": "https://nerc.itmo.ru/archive/2025/tajikistan/standings.xml",
+   "fetched": "2026-11-23T13:23:48+00:00",
+   "sha256_source": "0b701c095daddfba6d43227dd743f7d2bce7037bfecb31a9c07dd0f67f88a9bf"
+  },
+  {
+   "contest": "tajikistan-2025",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/tajikistan/tajikistan-2025/scoreboard/20260118-wayback-8e13be0b/standings.html",
+   "url": "http://neerc.ifmo.ru/archive/2025/tajikistan/standings.html",
+   "fetched": "2026-12-05T00:00:00+00:00",
+   "sha256_source": "8d595b28266a9c78f663ee53703eed97cb6953d9489d7c7bd3d8a83618a14648"
+  },
+  {
+   "contest": "tajikistan-2025",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -12046,13 +12236,24 @@
   },
   {
    "contest": "thailand-2025",
+   "artifact": "editorial",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/thailand/thailand-2025/editorial/20261114-live-966b919f/tutorials_en.pdf",
+   "url": "https://icpcarchive.github.io/Asia-Pacific/Thailand/The-2025-ICPC-Asia-Bangkok-Regional-Contest/tutorials_en.pdf",
+   "fetched": "2026-11-14T11:25:48+00:00",
+   "sha256_source": "bdc6ab3c9090d9a79feb6bf9d73c8e683edc179daf9533c869bbaf94a1056fbc"
+  },
+  {
+   "contest": "thailand-2025",
    "artifact": "report",
    "shard": 3,
    "repo": "replay-3",
    "path": "a/thailand/thailand-2025/report/20261115-live-966b919f/tutorials_en.pdf",
    "url": "https://icpcarchive.github.io/Asia-Pacific/Thailand/The-2025-ICPC-Asia-Bangkok-Regional-Contest/tutorials_en.pdf",
    "fetched": "2026-11-16T05:13:45+00:00",
-   "sha256_source": "bdc6ab3c9090d9a79feb6bf9d73c8e683edc179daf9533c869bbaf94a1056fbc"
+   "sha256_source": "bdc6ab3c9090d9a79feb6bf9d73c8e683edc179daf9533c869bbaf94a1056fbc",
+   "at": "a/thailand/thailand-2025/editorial/20261114-live-966b919f/tutorials_en.pdf"
   },
   {
    "contest": "thailand-2025",
@@ -12326,6 +12527,16 @@
   },
   {
    "contest": "tunisia-2025",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/tunisia/tunisia-2025/report/20261116-live-adace844/page.html",
+   "url": "https://www.facebook.com/EcolePolytechniqueSousse/videos/the-winner-of-tcpc-2025-tcpc-tunisian-collegiate-programming-contest/1728371414707763/",
+   "fetched": "2026-11-16T03:58:25+00:00",
+   "sha256_source": "71b669ae8e8a5c49b3c70388a212f5f121ecbc912b60dc852ca5cbcf1df2ea36"
+  },
+  {
+   "contest": "tunisia-2025",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -12453,6 +12664,16 @@
    "url": "https://inzva.com/reports/2026/turkish-programming-contest-2026",
    "fetched": "2026-11-16T19:10:48+00:00",
    "sha256_source": "1c7e3f10af11efef768110adcd9ff4382e1ac7438cb643ed5b2f7717bc13bbfd"
+  },
+  {
+   "contest": "turkmenistan-2025",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/turkmenistan/turkmenistan-2025/scoreboard/20260118-wayback-afa57f1b/standings.html",
+   "url": "http://neerc.ifmo.ru/archive/2025/turkmenistan/standings.html",
+   "fetched": "2026-12-05T00:00:00+00:00",
+   "sha256_source": "8d72d10969b31711c535c5640901b6ab39bd16098f144fce352644aa82136c80"
   },
   {
    "contest": "turkmenistan-2025",
