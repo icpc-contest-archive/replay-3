@@ -1,10 +1,11 @@
 {
- "generated": "2026-12-05T05:55:53+00:00",
+ "generated": "2026-12-05T15:22:56+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
   "2": "replay-2",
-  "3": "replay-3"
+  "3": "replay-3",
+  "4": "replay-4"
  },
  "pages": [
   {
@@ -12236,24 +12237,13 @@
   },
   {
    "contest": "thailand-2025",
-   "artifact": "editorial",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/thailand/thailand-2025/editorial/20261114-live-966b919f/tutorials_en.pdf",
-   "url": "https://icpcarchive.github.io/Asia-Pacific/Thailand/The-2025-ICPC-Asia-Bangkok-Regional-Contest/tutorials_en.pdf",
-   "fetched": "2026-11-14T11:25:48+00:00",
-   "sha256_source": "bdc6ab3c9090d9a79feb6bf9d73c8e683edc179daf9533c869bbaf94a1056fbc"
-  },
-  {
-   "contest": "thailand-2025",
    "artifact": "report",
    "shard": 3,
    "repo": "replay-3",
    "path": "a/thailand/thailand-2025/report/20261115-live-966b919f/tutorials_en.pdf",
    "url": "https://icpcarchive.github.io/Asia-Pacific/Thailand/The-2025-ICPC-Asia-Bangkok-Regional-Contest/tutorials_en.pdf",
    "fetched": "2026-11-16T05:13:45+00:00",
-   "sha256_source": "bdc6ab3c9090d9a79feb6bf9d73c8e683edc179daf9533c869bbaf94a1056fbc",
-   "at": "a/thailand/thailand-2025/editorial/20261114-live-966b919f/tutorials_en.pdf"
+   "sha256_source": "bdc6ab3c9090d9a79feb6bf9d73c8e683edc179daf9533c869bbaf94a1056fbc"
   },
   {
    "contest": "thailand-2025",
