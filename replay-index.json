@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:22:56+00:00",
+ "generated": "2026-12-05T05:11:52+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -1902,16 +1902,6 @@
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/brazil-first-phase/brazil-first-phase-2025/scoreboard/20251112-wayback-29ca8ed4/page.html",
-   "url": "https://scorelatam.naquadah.com.br/subbr-2025/",
-   "fetched": "2026-11-16T05:13:55+00:00",
-   "sha256_source": "f544448dd568901c5a93466ecd9c2b3f90a2a663d67354a6ee1c67f9d1520df3"
-  },
-  {
-   "contest": "brazil-first-phase-2025",
-   "artifact": "scoreboard",
-   "shard": 3,
-   "repo": "replay-3",
    "path": "a/brazil-first-phase/brazil-first-phase-2025/scoreboard/20261023-live-d96f9c38/index.html",
    "url": "https://maratona.sbc.org.br/hist/2025/subbr-2025/index.html",
    "fetched": "2026-10-23T15:57:19+00:00",
@@ -2116,16 +2106,6 @@
    "url": "https://icpc.global/regionals/finder/South-America-Brazil-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "a2b55eeb0f1f6f400d67f7482f9acf5b70fcabc38512a07a4444aecb691b3ebd"
-  },
-  {
-   "contest": "brazil-2025",
-   "artifact": "scoreboard",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/brazil/brazil-2025/scoreboard/20251112-wayback-29ca8ed4/page.html",
-   "url": "https://scorelatam.naquadah.com.br/subbr-2025/",
-   "fetched": "2026-09-04T14:05:59+00:00",
-   "sha256_source": "f544448dd568901c5a93466ecd9c2b3f90a2a663d67354a6ee1c67f9d1520df3"
   },
   {
    "contest": "brazil-2025",
@@ -3148,6 +3128,26 @@
    "url": "https://icpc.global/regionals/finder/Dhaka-Preliminary-2024/standings",
    "fetched": "2026-04-26",
    "sha256_source": "4954040d21d22956fb081804a7245eb9d7e22ee485f20ef5b68988a3cb27a248"
+  },
+  {
+   "contest": "dhaka-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/dhaka/dhaka-2023/scoreboard/20250325-wayback-232ceae7/page.html",
+   "url": "https://bapsoj.org/contests/icpc-dhaka-regional-site-2023/standings",
+   "fetched": "2026-12-04T23:54:13+00:00",
+   "sha256_source": "2f679d9144c81480835f7b3b9baef12ee5ea90d598c9e5570e2fd58274e4942c"
+  },
+  {
+   "contest": "dhaka-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/dhaka/dhaka-2023/scoreboard/20261205-live-e4de8349/page.html",
+   "url": "https://bapsoj.org/contests/icpc-dhaka-regional-site-2023/standings",
+   "fetched": "2026-12-04T23:53:43+00:00",
+   "sha256_source": "23c48bdaad76635aa6a731160e06b258d26c55bf778bfe86526f29a0e5dcb0b0"
   },
   {
    "contest": "dhaka-2023",
@@ -4514,6 +4514,16 @@
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
+   "path": "a/gran-premio-mexico/gran-premio-mexico-2023/standings/20261205-live-b75518b1/gp2023_0102_resultados_acumulados_04_1.pdf",
+   "url": "https://acm.iteso.mx/share/gp2023_0102_resultados_acumulados_04_1.pdf",
+   "fetched": "2026-12-04T23:54:50+00:00",
+   "sha256_source": "1bacff70815cad30e2238147a4d8c6b597fb14ad17ca83a69f8784f0ad300685"
+  },
+  {
+   "contest": "gran-premio-mexico-2023",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
    "path": "a/gran-premio-mexico/gran-premio-mexico-2023/standings/api-20261123/standings.html",
    "url": "https://icpc.global/regionals/finder/mcapgp-2024/standings",
    "fetched": "2026-04-26",
@@ -5449,6 +5459,26 @@
    "url": "https://icpc.global/regionals/finder/Asia-Kanpur-2026/standings",
    "fetched": "2026-04-26",
    "sha256_source": "3a29eb0e92d7bc94ca87cbcea1fd4ee30787c629bba38d3e9820ed9616cba065"
+  },
+  {
+   "contest": "kazakhstan-octafinal-2024",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/kazakhstan-octafinal/kazakhstan-octafinal-2024/standings/api-20261202/standings.html",
+   "url": "https://icpc.global/regionals/finder/kaz-icpc-qual-two-2025/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "e9b8ac8e28db57f3a72b42bdf403656d96e6154f3f93481e49a59eb94edc5811"
+  },
+  {
+   "contest": "kazakhstan-qualification-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/kazakhstan-qualification/kazakhstan-qualification-2024/scoreboard/20260315-wayback-20df089b/standings.html",
+   "url": "https://neerc.ifmo.ru/archive/2024/kazakhstan/standings-qual.html",
+   "fetched": "2026-12-05T00:00:00+00:00",
+   "sha256_source": "e1517f389afc6eeb3d9abe4aaf6882aab320b5b92b145f8e6fbbe03c06bba1e1"
   },
   {
    "contest": "kazakhstan-qualification-2024",
@@ -13345,6 +13375,26 @@
    "sha256_source": "53687c52b6b180e998633d5938ee5ccb5f423b98b70869b772bc4b8725a197ed"
   },
   {
+   "contest": "venezuela-national-2024",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/venezuela-national/venezuela-national-2024/standings/api-20261202/standings.html",
+   "url": "https://icpc.global/regionals/finder/Venezuela-2025/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "3410f9bdf2af7345ffc167b09ef3c9868014d76c9955c16e48692cff204ad815"
+  },
+  {
+   "contest": "venezuela-national-2025",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/venezuela-national/venezuela-national-2025/standings/api-20261202/standings.html",
+   "url": "https://icpc.global/regionals/finder/Venezuela-2026/standings",
+   "fetched": "2026-04-26",
+   "sha256_source": "8d848dc88f156831fb97e4b4d0407904cadc147f344bab5401032d43631e3c4b"
+  },
+  {
    "contest": "vietnam-national-2023",
    "artifact": "scoreboard",
    "shard": 3,
@@ -14073,36 +14123,6 @@
    "url": "https://icpc.global/regionals/finder/Xian-2024/standings",
    "fetched": "2026-04-26",
    "sha256_source": "6c286aeb6c53d3929ad9297cd5308a87c8600d2901d5c78928886aa124cd318f"
-  },
-  {
-   "contest": "kazakhstan-octafinal-2024",
-   "artifact": "standings",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/kazakhstan-octafinal/kazakhstan-octafinal-2024/standings/api-20261202/standings.html",
-   "url": "https://icpc.global/regionals/finder/kaz-icpc-qual-two-2025/standings",
-   "fetched": "2026-04-26",
-   "sha256_source": "e9b8ac8e28db57f3a72b42bdf403656d96e6154f3f93481e49a59eb94edc5811"
-  },
-  {
-   "contest": "venezuela-national-2024",
-   "artifact": "standings",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/venezuela-national/venezuela-national-2024/standings/api-20261202/standings.html",
-   "url": "https://icpc.global/regionals/finder/Venezuela-2025/standings",
-   "fetched": "2026-04-26",
-   "sha256_source": "3410f9bdf2af7345ffc167b09ef3c9868014d76c9955c16e48692cff204ad815"
-  },
-  {
-   "contest": "venezuela-national-2025",
-   "artifact": "standings",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/venezuela-national/venezuela-national-2025/standings/api-20261202/standings.html",
-   "url": "https://icpc.global/regionals/finder/Venezuela-2026/standings",
-   "fetched": "2026-04-26",
-   "sha256_source": "8d848dc88f156831fb97e4b4d0407904cadc147f344bab5401032d43631e3c4b"
   }
  ]
 }
