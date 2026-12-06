@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:06:48+00:00",
+ "generated": "2026-12-06T16:22:17+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -13070,6 +13070,16 @@
    "url": "https://icpc.global/regionals/finder/TCPC-2027/standings",
    "fetched": "2026-04-26",
    "sha256_source": "76de9cfc58bdc7740892d22d38f01d38105ade147a8ba99adbc65dc65399abd6"
+  },
+  {
+   "contest": "turkey-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/turkey/turkey-2023/scoreboard/20240503-wayback-dfd566a9/page.html",
+   "url": "https://www.algoleague.com/contest/online-programming-contest-2023/leaderboard",
+   "fetched": "2026-12-06T16:10:17+00:00",
+   "sha256_source": "cb0d85645ee01c4b26426e5e28bc7dfa628e6050996ffba376f6dafbf2e84010"
   },
   {
    "contest": "turkey-2023",
