@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T16:20:19+00:00",
+ "generated": "2026-12-06T01:40:17+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -2806,7 +2806,8 @@
    "path": "a/chennai/chennai-2024/standings/20250106-wayback-12010996/page.html",
    "url": "https://icpc-iiitdm.vercel.app/Chennai%20Ranklist%202024%20Onsite.xlsx",
    "fetched": "2026-09-01T14:01:46+00:00",
-   "sha256_source": "97d4ceba066ebec4bea6a9fd3f338a03af4693fb9abc2a8ed7fb1eaa681d389f"
+   "sha256_source": "97d4ceba066ebec4bea6a9fd3f338a03af4693fb9abc2a8ed7fb1eaa681d389f",
+   "at": "a/chennai/chennai-2024/standings/20250106-wayback-12010996/page.xlsx"
   },
   {
    "contest": "chennai-2024",
@@ -2826,7 +2827,8 @@
    "path": "a/chennai/chennai-2024/standings/2026-09-01-live-a6e9c2b4/page.html",
    "url": "https://icpc-iiitdm.vercel.app/Chennai%20Ranklist%202024%20Onsite.xlsx",
    "fetched": "2026-09-01T07:56:17+00:00",
-   "sha256_source": "97d4ceba066ebec4bea6a9fd3f338a03af4693fb9abc2a8ed7fb1eaa681d389f"
+   "sha256_source": "97d4ceba066ebec4bea6a9fd3f338a03af4693fb9abc2a8ed7fb1eaa681d389f",
+   "at": "a/chennai/chennai-2024/standings/20250106-wayback-12010996/page.xlsx"
   },
   {
    "contest": "chennai-2024",
@@ -6550,7 +6552,8 @@
    "path": "a/manila/manila-2025/scoreboard/2026-09-01-live-e5f86d16/page.html",
    "url": "https://icpc.ateneo.edu/images/finalscoreboard.png",
    "fetched": "2026-09-01T08:07:10+00:00",
-   "sha256_source": "a1228378d701c23c22921edf1ce5986a02383ebf5a9a69d86f3377a184cb93d5"
+   "sha256_source": "a1228378d701c23c22921edf1ce5986a02383ebf5a9a69d86f3377a184cb93d5",
+   "at": "a/manila/manila-2025/scoreboard/2026-09-01-live-e5f86d16/page.png"
   },
   {
    "contest": "manila-2025",
@@ -7382,6 +7385,16 @@
    "url": "https://board.xcpcio.com/data/icpc/51st/nanjing/team.json",
    "fetched": "2026-11-16T19:08:24+00:00",
    "sha256_source": "f1720aeebc9aa59fab017af4eeb02c1b9733b66621675d22eaab6c02f86fa7ea"
+  },
+  {
+   "contest": "naq-2023",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/naq/naq-2023/standings/20261122-live-2fa03d5d/page.html",
+   "url": "https://qoj.ac/contest/1102/standings",
+   "fetched": "2026-11-23T01:49:25+00:00",
+   "sha256_source": "738d84b5f3ee8e49f48064a5415af241d32e7bba14f8abf846c780270a512b55"
   },
   {
    "contest": "naq-2024",
@@ -10773,7 +10786,8 @@
    "path": "a/south-pacific/south-pacific-2024/scoreboard/2026-09-01-live-ee731355/page.html",
    "url": "https://sppcontests.org/wp-content/uploads/2024/10/final.png",
    "fetched": "2026-09-01T08:26:13+00:00",
-   "sha256_source": "e1f5527a95e88af975b7dd72273d40f31df739a61bd3ec5b4d5885075c1e5833"
+   "sha256_source": "e1f5527a95e88af975b7dd72273d40f31df739a61bd3ec5b4d5885075c1e5833",
+   "at": "a/south-pacific/south-pacific-2024/scoreboard/2026-09-01-live-ee731355/page.png"
   },
   {
    "contest": "south-pacific-2024",
@@ -11473,7 +11487,8 @@
    "path": "a/taiwan/taiwan-2023/scoreboard/20240723-wayback-1728c5ba/page.html",
    "url": "https://inc-s3.ntub.edu.tw/share-files/icpc2023-scoreboard-final.jpeg",
    "fetched": "2026-09-01T16:57:06+00:00",
-   "sha256_source": "04401dc3cc458f0e2c52892d6c4ff49c41edeb1623390ea511df96ae9af095ee"
+   "sha256_source": "04401dc3cc458f0e2c52892d6c4ff49c41edeb1623390ea511df96ae9af095ee",
+   "at": "a/taiwan/taiwan-2023/scoreboard/20240723-wayback-1728c5ba/page.jpg"
   },
   {
    "contest": "taiwan-2023",
@@ -11483,7 +11498,8 @@
    "path": "a/taiwan/taiwan-2023/scoreboard/2026-09-01-live-5cf273f4/page.html",
    "url": "https://inc-s3.ntub.edu.tw/share-files/icpc2023-scoreboard-final.jpeg",
    "fetched": "2026-09-01T08:29:40+00:00",
-   "sha256_source": "04401dc3cc458f0e2c52892d6c4ff49c41edeb1623390ea511df96ae9af095ee"
+   "sha256_source": "04401dc3cc458f0e2c52892d6c4ff49c41edeb1623390ea511df96ae9af095ee",
+   "at": "a/taiwan/taiwan-2023/scoreboard/20240723-wayback-1728c5ba/page.jpg"
   },
   {
    "contest": "taiwan-2023",
@@ -12187,6 +12203,16 @@
   },
   {
    "contest": "thailand-national-2024",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/thailand-national/thailand-national-2024/standings/20261122-live-88ebe64c/page.html",
+   "url": "https://codeforces.com/gym/105335/standings",
+   "fetched": "2026-11-23T04:30:48+00:00",
+   "sha256_source": "488a2582671cf89911c00c83b6ce684ea78b7d407c3da34c5822c2e074ff555c"
+  },
+  {
+   "contest": "thailand-national-2024",
    "artifact": "web-mirror",
    "shard": 3,
    "repo": "replay-3",
@@ -12204,6 +12230,16 @@
    "url": "https://icpc-2024.cp.eng.chula.ac.th/2024/",
    "fetched": "2026-10-23T20:12:12+00:00",
    "sha256_source": "8a074b3991a3c1a96576908fd1268a13e8af8b4e8e5d2a5f8db96a567283c3b1"
+  },
+  {
+   "contest": "thailand-national-2025",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/thailand-national/thailand-national-2025/standings/20261122-live-970ebf09/page.html",
+   "url": "https://codeforces.com/gym/106069/standings",
+   "fetched": "2026-11-23T04:30:48+00:00",
+   "sha256_source": "a4a2900de5202337559782e615aec6f11bda04a98de3c4af2b97b518e83fbbce"
   },
   {
    "contest": "thailand-national-2026",
