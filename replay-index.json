@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:32:43+00:00",
+ "generated": "2026-12-06T10:57:46+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -180,6 +180,26 @@
   },
   {
    "contest": "alberta-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/alberta/alberta-2024/problemset/20260308-wayback-016f8829/page.html",
+   "url": "https://acpc24.kattis.com/contests/acpc24d1/problems",
+   "fetched": "2026-11-02T15:55:54+00:00",
+   "sha256_source": "8afac52e1ba39d6b36368f8cf789eafc95c742ee146d8680fafba62c67499ef0"
+  },
+  {
+   "contest": "alberta-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/alberta/alberta-2024/problemset/20261102-live-2e32ff74/page.html",
+   "url": "https://acpc24.kattis.com/contests/acpc24d1/problems",
+   "fetched": "2026-11-02T15:34:54+00:00",
+   "sha256_source": "5b17496271b11efe4cef06e9c4428f89e6e46707ec83dbc3eb16e83b3d71f349"
+  },
+  {
+   "contest": "alberta-2024",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -220,6 +240,16 @@
   },
   {
    "contest": "alberta-2025",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/alberta/alberta-2025/problemset/20261102-live-953c184b/page.html",
+   "url": "https://acpc25.kattis.com/contests/i4bbbd/problems",
+   "fetched": "2026-11-02T15:34:50+00:00",
+   "sha256_source": "23927dadd092e2349e8628d959e1199dcda9397fa161a426f4480d724c8565e9"
+  },
+  {
+   "contest": "alberta-2025",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -237,6 +267,26 @@
    "url": "https://acpc25.kattis.com/contests/k8s8ci/standings",
    "fetched": "2026-09-01T07:51:12+00:00",
    "sha256_source": "2a16ed33b1636dc2aafe227cf1cf3b028500fef843ad5637d9d9fdf2d9c01862"
+  },
+  {
+   "contest": "alberta-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/alberta/alberta-2026/problemset/20261123-live-2810c093/page.html",
+   "url": "https://acpc26.kattis.com/contests/acpc26/problems",
+   "fetched": "2026-11-23T13:22:19+00:00",
+   "sha256_source": "32a6f12c187f9b28769e0d993b48eeb66c3cf2c7a6b909c818014270f9ec4546"
+  },
+  {
+   "contest": "alberta-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/alberta/alberta-2026/problemset/20261123-live-8600378f/page.html",
+   "url": "https://acpc26.kattis.com/contests/bas9dt/problems",
+   "fetched": "2026-11-23T13:23:26+00:00",
+   "sha256_source": "f9197ae88b56a00c38ae93b8c1c5773efd85e77baf08d28d034942d2dc5188de"
   },
   {
    "contest": "alberta-2026",
@@ -1347,6 +1397,16 @@
    "url": "https://2023.bapc.eu/static/scoreboard/index.html",
    "fetched": "2026-04-15T07:38:43Z",
    "sha256_source": "ba6291209f4ce67583a02d328f05009b6305c0f2d31c89947e593cd1d7a2084f"
+  },
+  {
+   "contest": "bapc-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/bapc/bapc-2023/problemset/20261101-live-81900321/page.html",
+   "url": "https://2023.bapc.eu/problems",
+   "fetched": "2026-11-02T05:20:16+00:00",
+   "sha256_source": "3665e739785fb096abd63edd7659f4196c83246e8d0625dafbf484cd3231a4eb"
   },
   {
    "contest": "bapc-2023",
@@ -3184,6 +3244,16 @@
   },
   {
    "contest": "cyprus-2025",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/cyprus/cyprus-2025/problemset/20261102-live-674a6875/page.html",
+   "url": "https://codeforces.com/gym/106151",
+   "fetched": "2026-11-02T15:35:03+00:00",
+   "sha256_source": "df4ef5e3b011d2bc5f25fc5b2b07e1934c256fc44fa19e268a253e398cb1c082"
+  },
+  {
+   "contest": "cyprus-2025",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -3304,6 +3374,26 @@
   },
   {
    "contest": "east-na-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/east-na/east-na-2023/problemset/20240223-wayback-91c60d5f/page.html",
+   "url": "https://naeast23.kattis.com/contests/naeast23/problems",
+   "fetched": "2026-11-02T15:35:45+00:00",
+   "sha256_source": "7256b588b24698fa12f82606edf8c78e94875b504c4558d4d53e0a6c9e05890f"
+  },
+  {
+   "contest": "east-na-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/east-na/east-na-2023/problemset/20261102-live-4b50a8eb/page.html",
+   "url": "https://naeast23.kattis.com/contests/naeast23/problems",
+   "fetched": "2026-11-02T15:34:45+00:00",
+   "sha256_source": "095ee70287e052b6a3747bec1adcd3b738ee63f8395055ff8cf30f499f10c328"
+  },
+  {
+   "contest": "east-na-2023",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -3321,6 +3411,26 @@
    "url": "https://naeast23.kattis.com/contests/naeast23/standings",
    "fetched": "2026-09-01T07:57:32+00:00",
    "sha256_source": "347ca23c815a9c3408eabe3072d30bce2ee5b5dbae0d9153b3a9b24fcd9eeba8"
+  },
+  {
+   "contest": "east-na-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/east-na/east-na-2024/problemset/20241212-wayback-a3e70b79/page.html",
+   "url": "https://naeast24.kattis.com/contests/naeast24/problems",
+   "fetched": "2026-11-02T15:35:13+00:00",
+   "sha256_source": "e2e6d81a60da210725ec786787f7c7b469a2f2b0bcc864e20e698d2a8874a690"
+  },
+  {
+   "contest": "east-na-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/east-na/east-na-2024/problemset/20261102-live-bd39f1bc/page.html",
+   "url": "https://naeast24.kattis.com/contests/naeast24/problems",
+   "fetched": "2026-11-02T15:34:45+00:00",
+   "sha256_source": "f4f0754eecd14bf5f35f67bbde8d68263a1ad7d6ae5a9a7c42fbb5ca64a9c2f1"
   },
   {
    "contest": "east-na-2024",
@@ -3351,6 +3461,16 @@
    "url": "https://icpc.global/regionals/finder/Northeast-North-America-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "8d0fabe4779e68223309496fd6b4862acbe083dc12a25595fbae71e1d0203e56"
+  },
+  {
+   "contest": "east-na-2025",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/east-na/east-na-2025/problemset/20261102-live-3444325a/page.html",
+   "url": "https://naeast25.kattis.com/contests/naeast25/problems",
+   "fetched": "2026-11-02T15:34:27+00:00",
+   "sha256_source": "f1ce964de1273435d428ec5fbdc4f6907d6e79f381062f3931a1f5b0c3efe0ff"
   },
   {
    "contest": "east-na-2025",
@@ -3511,6 +3631,16 @@
    "url": "https://icpc.global/regionals/finder/East-Central-NA-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "c4cb8f6e17710900ddab95db65b50147b84922b001af7e614f3f1eaeba95ad58"
+  },
+  {
+   "contest": "ecna-2025",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/ecna/ecna-2025/problemset/20261102-live-3444325a/page.html",
+   "url": "https://naeast25.kattis.com/contests/naeast25/problems",
+   "fetched": "2026-11-02T15:34:40+00:00",
+   "sha256_source": "cfdc1f5ff2842cf53ffad7907a6b4ced072901105f261e4e907871bd42205f9a"
   },
   {
    "contest": "ecna-2025",
@@ -4574,6 +4704,26 @@
   },
   {
    "contest": "gran-premio-mexico-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico/gran-premio-mexico-2023/problemset/20230528-wayback-ee2f7056/page.html",
+   "url": "https://codeforces.com/gym/104375",
+   "fetched": "2026-09-07T19:20:15+00:00",
+   "sha256_source": "4faaa34895ac0ae8b1cf3490afc8bcb44a1c9b5b824ceeacfd7f407622729dc7"
+  },
+  {
+   "contest": "gran-premio-mexico-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico/gran-premio-mexico-2023/problemset/20261023-live-59bf81eb/page.html",
+   "url": "https://codeforces.com/gym/104375",
+   "fetched": "2026-10-23T16:13:04+00:00",
+   "sha256_source": "f9570deb4af04268db53a2d370269caf14ec3252fbc64320551eff7c5d87d3be"
+  },
+  {
+   "contest": "gran-premio-mexico-2023",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -4674,6 +4824,16 @@
   },
   {
    "contest": "gran-premio-mexico-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico/gran-premio-mexico-2026/problemset/20261102-live-c4dbdc6f/page.html",
+   "url": "https://codeforces.com/gym/106495",
+   "fetched": "2026-11-02T15:35:52+00:00",
+   "sha256_source": "dc1fe1a3b455f3b4ad8fa9ce6211d117fa06047c71de42f7539ae9c86cec928c"
+  },
+  {
+   "contest": "gran-premio-mexico-2026",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -4714,6 +4874,16 @@
   },
   {
    "contest": "greece-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/greece/greece-2024/problemset/20261102-live-598ec3bb/page.html",
+   "url": "https://codeforces.com/gym/105453",
+   "fetched": "2026-11-02T15:35:54+00:00",
+   "sha256_source": "03d05bef8b3e064f5f5938ceea83cc0df074e25d1d8b1d8429c245356e317b8a"
+  },
+  {
+   "contest": "greece-2024",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -4731,6 +4901,16 @@
    "url": "https://icpc.global/regionals/finder/ICPCGreece-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "aa19a4b6c398999e5e40e1f6db90c30632b201f27a4ce13482b1e42e4c1c0721"
+  },
+  {
+   "contest": "greece-2025",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/greece/greece-2025/problemset/20261102-live-674a6875/page.html",
+   "url": "https://codeforces.com/gym/106151",
+   "fetched": "2026-11-02T15:35:57+00:00",
+   "sha256_source": "45dd08bfcc7b9b6f490e2062b99400744cb458f0bfba30ae649ca2ff13807151"
   },
   {
    "contest": "greece-2025",
@@ -4791,6 +4971,26 @@
    "url": "https://icpc.global/regionals/finder/Hangzhou-2024/standings",
    "fetched": "2026-04-26",
    "sha256_source": "d039e9bc60f46179a3386d44c690bb207c0606aca7988c5d008b63afe923dffc"
+  },
+  {
+   "contest": "hangzhou-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/hangzhou/hangzhou-2024/problemset/20250715-wayback-5bb0510d/page.html",
+   "url": "https://codeforces.com/gym/105657",
+   "fetched": "2026-11-02T15:36:21+00:00",
+   "sha256_source": "13060b0b4bad69e7b96b14a4e8b8d7bee15fb8433134463056a373fb995989e9"
+  },
+  {
+   "contest": "hangzhou-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/hangzhou/hangzhou-2024/problemset/20261102-live-95276922/page.html",
+   "url": "https://codeforces.com/gym/105657",
+   "fetched": "2026-11-02T15:36:00+00:00",
+   "sha256_source": "a14ae55bcb1bb5645f60dfda970134b29701d522c72e1770edd3b281dab7bb7b"
   },
   {
    "contest": "hangzhou-2024",
@@ -5855,6 +6055,26 @@
   },
   {
    "contest": "korea-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/korea/korea-2023/problemset/20240229-wayback-c9e1d4e7/page.html",
+   "url": "https://icpckorea.org/archives/2971",
+   "fetched": "2026-11-02T15:55:45+00:00",
+   "sha256_source": "d0111e9bf1d904dd665665eaa64becf32a57dce15b5a0de16d966dd0c673ade7"
+  },
+  {
+   "contest": "korea-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/korea/korea-2023/problemset/20261101-live-d36b4f2e/page.html",
+   "url": "https://icpckorea.org/archives/2971",
+   "fetched": "2026-11-02T05:19:48+00:00",
+   "sha256_source": "b7456e4f5d590f583060701880c85608c4f744c53d01cf5384680cfeddfb00d0"
+  },
+  {
+   "contest": "korea-2023",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -6436,6 +6656,26 @@
   },
   {
    "contest": "lethbridge-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/lethbridge/lethbridge-2024/problemset/20260308-wayback-016f8829/page.html",
+   "url": "https://acpc24.kattis.com/contests/acpc24d1/problems",
+   "fetched": "2026-11-02T20:02:24+00:00",
+   "sha256_source": "8afac52e1ba39d6b36368f8cf789eafc95c742ee146d8680fafba62c67499ef0"
+  },
+  {
+   "contest": "lethbridge-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/lethbridge/lethbridge-2024/problemset/20261102-live-2e32ff74/page.html",
+   "url": "https://acpc24.kattis.com/contests/acpc24d1/problems",
+   "fetched": "2026-11-02T15:34:50+00:00",
+   "sha256_source": "44be85fcdd7ca1daa3f2cb41b3b8db948938be7108e035a1dbc30fb0f74248de"
+  },
+  {
+   "contest": "lethbridge-2024",
    "artifact": "rankings",
    "shard": 3,
    "repo": "replay-3",
@@ -6473,6 +6713,16 @@
    "url": "https://www.cs.uleth.ca/~cheng/contest/2024.html",
    "fetched": "2026-10-21T04:00:59+00:00",
    "sha256_source": "02c12e3fc06d686d28f64ab92650f09d4904086ff72a474b2ad800603dfea2b0"
+  },
+  {
+   "contest": "lethbridge-2025",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/lethbridge/lethbridge-2025/problemset/20261102-live-953c184b/page.html",
+   "url": "https://acpc25.kattis.com/contests/i4bbbd/problems",
+   "fetched": "2026-11-02T15:34:51+00:00",
+   "sha256_source": "713954f77fea857951ef5ac4e332581580a5fa60bc12358b8464a0cc7ca0a764"
   },
   {
    "contest": "lethbridge-2025",
@@ -6737,6 +6987,26 @@
   },
   {
    "contest": "mcpc-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/mcpc/mcpc-2024/problemset/20241219-wayback-b6c05bd8/page.html",
+   "url": "https://mcpc24.kattis.com/contests/mcpc24/problems",
+   "fetched": "2026-11-02T15:38:08+00:00",
+   "sha256_source": "0e5e1b4ae7c5dac567b660813f8662ec809b8fe9d26ca01bc46819d85111272b"
+  },
+  {
+   "contest": "mcpc-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/mcpc/mcpc-2024/problemset/20261102-live-861d4304/page.html",
+   "url": "https://mcpc24.kattis.com/contests/mcpc24/problems",
+   "fetched": "2026-11-02T15:36:02+00:00",
+   "sha256_source": "b892beb08e699ca578f23ad77d2942cf733c479157155749a08a95a0b338b35e"
+  },
+  {
+   "contest": "mcpc-2024",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -6754,6 +7024,16 @@
    "url": "https://icpc.global/regionals/finder/Mid-Central-USA-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "9283b3850e927884a94349178906a195112660ccdc94943e3ea1558fcd568e71"
+  },
+  {
+   "contest": "mcpc-2025",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/mcpc/mcpc-2025/problemset/20261102-live-34a42c99/page.html",
+   "url": "https://mcpc25.kattis.com/contests/mcpc25/problems",
+   "fetched": "2026-11-02T15:36:03+00:00",
+   "sha256_source": "3ea0c4f978e96ee009d7210c17bd0405a9ecd4bf06220c491f0ff2f7f1f30d12"
   },
   {
    "contest": "mcpc-2025",
@@ -7548,6 +7828,16 @@
   },
   {
    "contest": "ncna-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/ncna/ncna-2026/problemset/20261113-live-f96f7964/page.html",
+   "url": "https://ncna26.kattis.com/contests/ncna26/problems",
+   "fetched": "2026-11-13T07:17:52+00:00",
+   "sha256_source": "56e333f6b19c506501c784031f259caf5e93982e203c7b3c39446fce4bf59bcd"
+  },
+  {
+   "contest": "ncna-2026",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -7568,6 +7858,26 @@
   },
   {
    "contest": "nena-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/nena/nena-2023/problemset/20240223-wayback-91c60d5f/page.html",
+   "url": "https://naeast23.kattis.com/contests/naeast23/problems",
+   "fetched": "2026-11-02T15:35:48+00:00",
+   "sha256_source": "7256b588b24698fa12f82606edf8c78e94875b504c4558d4d53e0a6c9e05890f"
+  },
+  {
+   "contest": "nena-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/nena/nena-2023/problemset/20261102-live-4b50a8eb/page.html",
+   "url": "https://naeast23.kattis.com/contests/naeast23/problems",
+   "fetched": "2026-11-02T15:34:47+00:00",
+   "sha256_source": "398ec3ce4d7d00689db232a0ddd7de60c04d27da843504c8a150d61e5d298e44"
+  },
+  {
+   "contest": "nena-2023",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -7575,6 +7885,26 @@
    "url": "https://naeast23.kattis.com/contests/naeast23/standings/5331",
    "fetched": "2026-09-01T08:13:59+00:00",
    "sha256_source": "dda59e243e9a1375c5b2b28eb97304a48a6ee65bb20c9ae47cc91ab9af4b1fd9"
+  },
+  {
+   "contest": "nena-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/nena/nena-2024/problemset/20241212-wayback-a3e70b79/page.html",
+   "url": "https://naeast24.kattis.com/contests/naeast24/problems",
+   "fetched": "2026-11-02T15:35:16+00:00",
+   "sha256_source": "e2e6d81a60da210725ec786787f7c7b469a2f2b0bcc864e20e698d2a8874a690"
+  },
+  {
+   "contest": "nena-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/nena/nena-2024/problemset/20261102-live-bd39f1bc/page.html",
+   "url": "https://naeast24.kattis.com/contests/naeast24/problems",
+   "fetched": "2026-11-02T15:35:05+00:00",
+   "sha256_source": "57d1d13896230aefe120377f9b2ce8d97e2c4e5059fb6194d779c74e749b3e8d"
   },
   {
    "contest": "nena-2024",
@@ -7605,6 +7935,16 @@
    "url": "https://icpc.global/regionals/finder/Northeast-North-America-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "8d0fabe4779e68223309496fd6b4862acbe083dc12a25595fbae71e1d0203e56"
+  },
+  {
+   "contest": "nena-2025",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/nena/nena-2025/problemset/20261102-live-3444325a/page.html",
+   "url": "https://naeast25.kattis.com/contests/naeast25/problems",
+   "fetched": "2026-11-02T15:34:41+00:00",
+   "sha256_source": "7252b8a6c38caa7d13f86cd101555164f6143655df8009db97dec04a780e6240"
   },
   {
    "contest": "nena-2025",
@@ -9400,6 +9740,26 @@
   },
   {
    "contest": "rmc-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/rmc/rmc-2024/problemset/20250322-wayback-68d8961e/page.html",
+   "url": "https://rmc24.kattis.com/contests/rmc24/problems",
+   "fetched": "2026-11-02T15:37:11+00:00",
+   "sha256_source": "cdfb1d939b448cfe254e8008aab7584bbaba13efeaa74b2ba60a59ec1d1cbd33"
+  },
+  {
+   "contest": "rmc-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/rmc/rmc-2024/problemset/20261102-live-58226017/page.html",
+   "url": "https://rmc24.kattis.com/contests/rmc24/problems",
+   "fetched": "2026-11-02T15:36:38+00:00",
+   "sha256_source": "1876af83150b6e9227b728f795c8acbb13e508ab13ab6b5ee905c9ceb30d0ab1"
+  },
+  {
+   "contest": "rmc-2024",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -9660,6 +10020,26 @@
   },
   {
    "contest": "scusa-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/scusa/scusa-2023/problemset/20240419-wayback-1ff64d00/page.html",
+   "url": "https://nasouth23.kattis.com/contests/nasouth23d1/problems",
+   "fetched": "2026-11-02T15:56:20+00:00",
+   "sha256_source": "9fc22ad695a31dcb82d8312dbc77458013d325d66655346c02b5e9dc3e8eab7c"
+  },
+  {
+   "contest": "scusa-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/scusa/scusa-2023/problemset/20261102-live-243b5920/page.html",
+   "url": "https://nasouth23.kattis.com/contests/nasouth23d1/problems",
+   "fetched": "2026-11-02T15:33:43+00:00",
+   "sha256_source": "ff0c07292cf3d321b9f60d047d10704d771815e3cd3a4675d4bbea4f97cd090a"
+  },
+  {
+   "contest": "scusa-2023",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -9690,6 +10070,16 @@
   },
   {
    "contest": "scusa-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/scusa/scusa-2024/problemset/20261102-live-7f80abe9/page.html",
+   "url": "https://nasouth24.kattis.com/contests/nasouth24d1/problems",
+   "fetched": "2026-11-02T15:33:45+00:00",
+   "sha256_source": "446c38fb8c3eb3e2689716ffbe5a5e1b18eadb5c1339a721405dc3ec65438d77"
+  },
+  {
+   "contest": "scusa-2024",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -9717,6 +10107,16 @@
    "url": "https://icpc.global/regionals/finder/SCUSA-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "d1bff8764b9405af17b94a08a068525ffe9925ff049166252aaa62456b54080b"
+  },
+  {
+   "contest": "scusa-2025",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/scusa/scusa-2025/problemset/20261102-live-77e58e46/page.html",
+   "url": "https://nasouth25.kattis.com/contests/nasouth25d1/problems",
+   "fetched": "2026-11-02T15:34:21+00:00",
+   "sha256_source": "63e311054559502846f5c2cf5c20b072176435fcc356f86bb42456a01df63fa0"
   },
   {
    "contest": "scusa-2025",
@@ -9757,6 +10157,16 @@
    "url": "https://icpc.global/regionals/finder/SCUSA-2026/standings",
    "fetched": "2026-04-26",
    "sha256_source": "8df36ebfbdde31d846a5365cf07f6001b68097e17d2094dd39e17f22a79b6d24"
+  },
+  {
+   "contest": "scusa-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/scusa/scusa-2026/problemset/20261113-live-3834dcfd/page.html",
+   "url": "https://nasouth26.kattis.com/contests/nasouth26d1/problems",
+   "fetched": "2026-11-13T07:17:14+00:00",
+   "sha256_source": "eeea867b7974b368a22429e076a23d0ee2365bc127a8fbad50ce3175f5ec1626"
   },
   {
    "contest": "scusa-2026",
@@ -10150,6 +10560,16 @@
   },
   {
    "contest": "slovenia-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/slovenia/slovenia-2023/problemset/20261102-live-814aeba9/page.html",
+   "url": "https://putka-upm.acm.si/tasks/s/2023/finale/list/",
+   "fetched": "2026-11-02T15:33:25+00:00",
+   "sha256_source": "958342f1741505f0e259250e5e4182b296dd3790fe921bd6ae9da639cae699dd"
+  },
+  {
+   "contest": "slovenia-2023",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -10530,6 +10950,26 @@
   },
   {
    "contest": "south-na-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/south-na/south-na-2023/problemset/20240419-wayback-1ff64d00/page.html",
+   "url": "https://nasouth23.kattis.com/contests/nasouth23d1/problems",
+   "fetched": "2026-11-02T15:35:58+00:00",
+   "sha256_source": "9fc22ad695a31dcb82d8312dbc77458013d325d66655346c02b5e9dc3e8eab7c"
+  },
+  {
+   "contest": "south-na-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/south-na/south-na-2023/problemset/20261102-live-243b5920/page.html",
+   "url": "https://nasouth23.kattis.com/contests/nasouth23d1/problems",
+   "fetched": "2026-11-02T15:33:44+00:00",
+   "sha256_source": "5800fa9c4e36360dd81e9be68a34d3a7ca7bd7179b4be1319cb597190c327616"
+  },
+  {
+   "contest": "south-na-2023",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -10560,6 +11000,16 @@
   },
   {
    "contest": "south-na-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/south-na/south-na-2024/problemset/20261102-live-7f80abe9/page.html",
+   "url": "https://nasouth24.kattis.com/contests/nasouth24d1/problems",
+   "fetched": "2026-11-02T15:33:55+00:00",
+   "sha256_source": "ae59275b80756f4500764550349121638696b164af8b7f55c0ec056c0b04f5f2"
+  },
+  {
+   "contest": "south-na-2024",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -10567,6 +11017,16 @@
    "url": "https://icpc.global/regionals/finder/Southeast-USA-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "489fe9b950ab19e7c8b7cdde4b3d0ac99582163957e0994d821eb0bbc9c32cfb"
+  },
+  {
+   "contest": "south-na-2025",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/south-na/south-na-2025/problemset/20261102-live-77e58e46/page.html",
+   "url": "https://nasouth25.kattis.com/contests/nasouth25d1/problems",
+   "fetched": "2026-11-02T15:34:36+00:00",
+   "sha256_source": "0b53c417b5998465f58475dc844d0caddd9248caad7e4be01476525ca55d93a1"
   },
   {
    "contest": "south-na-2025",
@@ -10597,6 +11057,16 @@
    "url": "https://icpc.global/regionals/finder/Southeast-USA-2026/standings",
    "fetched": "2026-04-26",
    "sha256_source": "7ee7a5bf23657754282d4e10d178e824ebc5c94b0efc8305ee9244a8e2ea90b9"
+  },
+  {
+   "contest": "south-na-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/south-na/south-na-2026/problemset/20261113-live-3834dcfd/page.html",
+   "url": "https://nasouth26.kattis.com/contests/nasouth26d1/problems",
+   "fetched": "2026-11-13T07:17:17+00:00",
+   "sha256_source": "bb4053303d5b5189b5fac2651e8aa6ecb28e7d9f136e3c51b1fb72ffc860558f"
   },
   {
    "contest": "south-na-2026",

@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay -->
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://naeast23.kattis.com/contests/naeast23/problems">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;
+color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9}
+#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <!-- Load sentry as early as possible -->
+            <script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" src="https://js.sentry-cdn.com/1ad5e9767ad243d396a93ef40135e743.min.js" crossorigin="anonymous" data-lazy="no"></script>
+
+    <script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" type="module">
+        Sentry.onLoad(function() {
+            Sentry.init({
+                dsn: "https://1ad5e9767ad243d396a93ef40135e743:0f66eac85d88443baa349f5bc2497f28@sentry.io/271015",
+                release: "3bf0bde8020bd22e1438fde7c0cdf30aee018e41",
+                environment: "edu",
+                whitelistUrls: [
+                    /https?:\/\/naeast23\.kattis\.com/                 ],
+                ignoreErrors: [
+                    "Non-Error exception captured",                     "Non-Error promise rejection captured",                    'ResizeObserver loop limit exceeded'                ],
+                ignoreUrls: ['/static\.cloudflareinsights\.com/'],                 autoSessionTracking: false,
+                integrations: [                    new Sentry.BrowserTracing(),
+                ],
+                tracesSampleRate: 0,
+                profilesSampleRate: 1.0,
+                replaysSessionSampleRate: 0,                 replaysOnErrorSampleRate: 0,                 tracePropagationTargets: ["localhost", /https?:\/\/naeast23\.kattis\.com/],             });
+                        Sentry.configureScope((scope) => scope.setTransactionName("contests_problems_list"));         })
+    </script>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Problems &ndash; Kattis, ICPC NA East Division 2023</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    <script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" src="/assets/020ee0e9890381d8cbf99d41e7319b4c/jquery/dist/jquery.min.js"></script>
+    <script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" src="/assets/020ee0e9890381d8cbf99d41e7319b4c/jquery-ui-dist/jquery-ui.min.js"></script>
+
+    <!-- Timezone Cookie -->
+    <script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" type="module" src="/js/224ab390a2e9209c02ec7aa7af35baf5/modules/timezone.js"></script>
+
+    <!-- Fonts/Icons -->
+    <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+            <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+            <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+            <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+                <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+            <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+            <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+            <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="/assets/020ee0e9890381d8cbf99d41e7319b4c/select2/dist/css/select2.css" rel="stylesheet">
+
+            <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, ICPC NA East Division 2023">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+    
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/css/style.css?8bf2a1=">
+    <style type="text/css">           :root {
+                      --branding-border: linear-gradient(to left, #e7b763 0%, #e47f43 38%);
+              }
+
+         </style>
+
+    <script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" type="text/javascript">
+        window.page_loaded_at = new Date();
+        jQuery.noConflict();
+    </script>
+
+    
+</head>
+
+<body class="header-collapsed"  >
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b>
+ archived copy of <a href="https://naeast23.kattis.com/contests/naeast23/problems">https://naeast23.kattis.com/contests/naeast23/problems (2024-02-23 02:33)</a> (Wayback snapshot 2024-02-23 02:33; fetched 2026-11-02)  catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/nena-2023.html">nena-2023</a>  <a href="https://web.archive.org/web/20240223023315/https://naeast23.kattis.com/contests/naeast23/problems">wayback</a>  <a href="https://naeast23.kattis.com/contests/naeast23/problems">live</a></div>
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="/" title="ICPC NA East Division 2023">
+                <img class="logo" src="/images/site-logo?v=200f9ac2e8f894fa7119399bfd31094d" alt="ICPC NA East Division 2023 logo" />
+            </a>
+            <h4 class="logo-container-text">ICPC NA East Division 2023</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            <script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" type="module" src="/js/224ab390a2e9209c02ec7aa7af35baf5/pages/master/nav.js"></script>
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a  href="/contests" class="main_menu-item main_menu-item_link  is-main_menu-item-active" title="Contests">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Contests</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="/info" class="main_menu-item main_menu-item_link  " title="Info">
+                                                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Info</span>
+                                                            </a>
+                        </li>
+                                                                    <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link  " title="Help">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name ">Help</span>
+                                                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+            
+        </div>
+    </div>
+</header>
+
+<script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" type="text/javascript">
+    jQuery(function($) {
+        $('.page_header-arrow_expand_collapse').click(function() {
+            $('body').toggleClass('header-collapsed');
+        });
+    });
+</script>
+
+
+
+<div class="l-main_area">
+    
+
+    
+    <main class="l-offset_main content_padding">
+        
+
+
+
+<div class="top_bar ">
+    <script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" type="module" src="/js/224ab390a2e9209c02ec7aa7af35baf5/pages/master/top_bar.js"></script>
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                        <a href="/contests" class="breadcrumb-link">Contests</a><span class="breadcrumb-divider">/</span>
+                                                    <a href="/contests/naeast23" class="breadcrumb-link">ICPC NA East Division 2023</a><span class="breadcrumb-divider">/</span>
+                                                                                    <span class="breadcrumb-current">
+                                                    Problems
+                                            </span>
+                </div>
+
+                            </div>
+
+            <div class="top_bar-section tooltip-right-container top_bar-section-small">
+
+                
+                
+        
+
+
+
+    
+
+                                    <a href="/login" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    
+    
+        
+
+
+
+            
+    
+        
+
+    </div>
+
+        
+            <script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" type="module" src="/js/224ab390a2e9209c02ec7aa7af35baf5/modules/banner.js"></script>
+    
+    
+
+    
+            <div class="mb-4">
+                    
+        <script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" type="application/json" id="alert-team-data">{"csrf_token": "5562324311503648125123738749198315312030","invitation_url": "\/ajax\/session\/invitation-response"}</script><script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" type="module" src="/js/224ab390a2e9209c02ec7aa7af35baf5/modules/team_invitation_alert.js"></script>
+
+                        
+
+
+                    
+
+
+
+
+
+
+            
+        </div>
+    
+            
+
+
+    
+        
+    <div class="flex justify-between items-center mb-8 mt-4">
+        <h1>ICPC NA East Division 2023</h1>
+        <div>
+                            
+    
+                    </div>
+    </div>
+
+
+    
+    
+    <section class="l-strip_list">
+        <div class="strip-plain">
+            <script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" type="module" src="/js/224ab390a2e9209c02ec7aa7af35baf5/modules/mobile_tabs.js"></script><nav class="tab-nav" data-mobile-select-classes="is-hidden@md"><a class="tab-nav-item " href="/contests/naeast23" title="Contest">Contest</a><a class="tab-nav-item " href="/contests/naeast23/standings" title="Standings">Standings</a><a class="tab-nav-item active" href="/contests/naeast23/problems" title="Problems">Problems</a><a class="tab-nav-item " href="/contests/naeast23/teams" title="Teams">Teams</a><a class="tab-nav-item " href="/contests/naeast23/rules" title="Rules">Rules</a><div class="ml-auto flex"></div></nav>
+        </div>
+                    <div class="strip">
+                <div class="strip-item">
+                    <h1>Problems</h1>
+                </div>
+            </div>
+            <div class="strip strip-item-plain">
+                <div class="table-wrapper">
+                                            
+                                                                            <table class="table2" data-cy="problem-table">
+                                <thead>
+                                    <tr>
+                                        <th>&nbsp;</th>
+                                                                                    <th>Name</th>
+                                        
+                                                                                    <th title="number of teams that solved problem / number of attempts (successful and failed)">Solved / Tries</th>
+                                                                                    <th title="number of attempts / teams attempting problem">Average tries</th>
+                                                                                    <th title="number of attempts needed to solve problem / number of teams solving problem">Average tries to solve</th>
+                                                                            </tr>
+                                </thead>
+                                <tbody>
+                                                                            <tr>
+                                                                                        <th>A</th>
+                                                                                            <td>
+                                                    <a href="/contests/naeast23/problems/apivotalquestion">
+                                                        A Pivotal Question
+                                                    </a>
+                                                </td>
+                                                                                                                                        <td>126/604 (21%)</td>
+                                                                                            <td>3.82</td>
+                                                                                            <td><span class="no-pad">3.08</span></td>
+                                                                                    </tr>
+                                                                            <tr>
+                                                                                        <th>B</th>
+                                                                                            <td>
+                                                    <a href="/contests/naeast23/problems/broadband">
+                                                        B Road Band
+                                                    </a>
+                                                </td>
+                                                                                                                                        <td>48/164 (29%)</td>
+                                                                                            <td>2.52</td>
+                                                                                            <td><span class="no-pad">2.10</span></td>
+                                                                                    </tr>
+                                                                            <tr>
+                                                                                        <th>C</th>
+                                                                                            <td>
+                                                    <a href="/contests/naeast23/problems/coltype">
+                                                        Prof. Fumblemore and the Collatz Conjecture
+                                                    </a>
+                                                </td>
+                                                                                                                                        <td>102/441 (23%)</td>
+                                                                                            <td>3.45</td>
+                                                                                            <td><span class="no-pad">3.04</span></td>
+                                                                                    </tr>
+                                                                            <tr>
+                                                                                        <th>D</th>
+                                                                                            <td>
+                                                    <a href="/contests/naeast23/problems/convexhullextension">
+                                                        Convex Hull Extension
+                                                    </a>
+                                                </td>
+                                                                                                                                        <td>1/66 (2%)</td>
+                                                                                            <td>3.88</td>
+                                                                                            <td><span class="no-pad">9.00</span></td>
+                                                                                    </tr>
+                                                                            <tr>
+                                                                                        <th>E</th>
+                                                                                            <td>
+                                                    <a href="/contests/naeast23/problems/cornhusker">
+                                                        Cornhusker
+                                                    </a>
+                                                </td>
+                                                                                                                                        <td>153/279 (55%)</td>
+                                                                                            <td>1.75</td>
+                                                                                            <td><span class="no-pad">1.61</span></td>
+                                                                                    </tr>
+                                                                            <tr>
+                                                                                        <th>F</th>
+                                                                                            <td>
+                                                    <a href="/contests/naeast23/problems/doubleup">
+                                                        Double Up
+                                                    </a>
+                                                </td>
+                                                                                                                                        <td>108/316 (34%)</td>
+                                                                                            <td>2.36</td>
+                                                                                            <td><span class="no-pad">2.09</span></td>
+                                                                                    </tr>
+                                                                            <tr>
+                                                                                        <th>G</th>
+                                                                                            <td>
+                                                    <a href="/contests/naeast23/problems/forestforthetrees2">
+                                                        Forest for the Trees
+                                                    </a>
+                                                </td>
+                                                                                                                                        <td>31/261 (12%)</td>
+                                                                                            <td>5.22</td>
+                                                                                            <td><span class="no-pad">5.03</span></td>
+                                                                                    </tr>
+                                                                            <tr>
+                                                                                        <th>H</th>
+                                                                                            <td>
+                                                    <a href="/contests/naeast23/problems/impartialstrings">
+                                                        Impartial Strings
+                                                    </a>
+                                                </td>
+                                                                                                                                        <td>7/74 (9%)</td>
+                                                                                            <td>2.74</td>
+                                                                                            <td><span class="no-pad">3.29</span></td>
+                                                                                    </tr>
+                                                                            <tr>
+                                                                                        <th>I</th>
+                                                                                            <td>
+                                                    <a href="/contests/naeast23/problems/isbnconversion">
+                                                        ISBN Conversion
+                                                    </a>
+                                                </td>
+                                                                                                                                        <td>94/523 (18%)</td>
+                                                                                            <td>3.96</td>
+                                                                                            <td><span class="no-pad">3.37</span></td>
+                                                                                    </tr>
+                                                                            <tr>
+                                                                                        <th>J</th>
+                                                                                            <td>
+                                                    <a href="/contests/naeast23/problems/pearls">
+                                                        Pearls
+                                                    </a>
+                                                </td>
+                                                                                                                                        <td>3/22 (14%)</td>
+                                                                                            <td>2.75</td>
+                                                                                            <td><span class="no-pad">4.00</span></td>
+                                                                                    </tr>
+                                                                            <tr>
+                                                                                        <th>K</th>
+                                                                                            <td>
+                                                    <a href="/contests/naeast23/problems/splitdecisions">
+                                                        Split Decisions
+                                                    </a>
+                                                </td>
+                                                                                                                                        <td>60/265 (23%)</td>
+                                                                                            <td>3.23</td>
+                                                                                            <td><span class="no-pad">2.90</span></td>
+                                                                                    </tr>
+                                                                            <tr>
+                                                                                        <th>L</th>
+                                                                                            <td>
+                                                    <a href="/contests/naeast23/problems/walkinthewoods">
+                                                        A (Fast) Walk in the Woods
+                                                    </a>
+                                                </td>
+                                                                                                                                        <td>9/125 (7%)</td>
+                                                                                            <td>4.63</td>
+                                                                                            <td><span class="no-pad">6.00</span></td>
+                                                                                    </tr>
+                                                                    </tbody>
+                            </table>
+                                                            </div>
+            </div>
+            </section>
+
+
+    </main>
+
+    
+
+
+
+    <footer class="l-footer">
+        <span class="text-center text-sm">
+        <a href="/info/contact">Contact</a> |
+        <a href="https://status.kattis.com">System Status</a> |
+        <a rel="terms-of-service" href="/info/tos">Terms of Service</a> |
+        <a rel="privacy-policy" href="https://www.kattis.com/policies/privacy_policy.pdf">Privacy Policy</a>
+        </span>
+    </footer>
+
+</div>
+
+
+
+    <script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" type="module" src="/js/224ab390a2e9209c02ec7aa7af35baf5/pages/contest/header.js"></script>
+<script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" src="/assets/020ee0e9890381d8cbf99d41e7319b4c/moment/min/moment.min.js"></script>
+<script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" src="/assets/020ee0e9890381d8cbf99d41e7319b4c/bootstrap-daterangepicker/daterangepicker.js"></script>
+<script nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" src="/assets/020ee0e9890381d8cbf99d41e7319b4c/select2/dist/js/select2.full.min.js"></script>
+
+
+
+        <script defer nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" src="https://status.kattis.com/embed/script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v84a3a4012de94ce1a686ba8c167c359c1696973893317" integrity="sha512-euoFGowhlaLqXsPWQ48qSkBSCFs3DPRyiwVu3FjR96cMPx+Fr+gpWRhIafcHwqwCqWS42RZhIudOvEI+Ckf6MA==" nonce="fbcb203062c763661af19a1315104422e6a80a62e333c38b1798cc641c7ab747" data-cf-beacon='{"rayId":"859c101ffd146896","b":1,"version":"2024.2.1","token":"6651308a007d4d459b12876077322bfb"}' crossorigin="anonymous"></script>
+</body>
+</html>

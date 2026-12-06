@@ -1,0 +1,2114 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay -->
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://codeforces.com/gym/106495">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;
+color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9}
+#icpc-archive-banner a{color:#8fc1f0}</style>
+
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-743380-5"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'UA-743380-5');
+        </script>
+
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta name="X-Csrf-Token" content="redacted"/>
+    <meta id="viewport" name="viewport" content="width=device-width, initial-scale=0.01"/>
+    <meta name="robots" content="noai">
+    <meta name="robots" content="noimageai">
+
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/jquery-1.8.3.js"></script>
+    <script type="application/javascript">
+        window.locale = "en";
+        window.standaloneContest = false;
+        function adjustViewport() {
+            var screenWidthPx = Math.min($(window).width(), window.screen.width);
+            var siteWidthPx = 1100; // min width of site
+            var ratio = Math.min(screenWidthPx / siteWidthPx, 1.0);
+            var viewport = "width=device-width, initial-scale=" + ratio;
+            $('#viewport').attr('content', viewport);
+            var style = $('<style>html * { max-height: 1000000px; }</style>');
+            $('html > head').append(style);
+        }
+
+        if ( /Android|webOS|iPhone|iPad|iPod|BlackBerry/i.test(navigator.userAgent) ) {
+            adjustViewport();
+        }
+
+        /* Protection against trailing dot in domain. */
+        let hostLength = window.location.host.length;
+        if (hostLength > 1 && window.location.host[hostLength - 1] === '.') {
+            window.location = window.location.protocol + "//" + window.location.host.substring(0, hostLength - 1);
+        }
+    </script>
+
+    <meta http-equiv="pragma" content="no-cache">
+    <meta http-equiv="expires" content="-1">
+    <meta http-equiv="profileName" content="k3">
+    <meta name="google-site-verification" content="OTd2dN5x4nS4OPknPI9JFg36fKxjqY0i1PSfFPv_J90"/>
+    <meta property="fb:admins" content="100001352546622" />
+    <meta property="og:image" content="../../../../_assets/74/741bab188704e249f4c764c72f41b1b5c585038e.png" />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="1024" />
+        <meta property="og:image:height" content="1024" />
+        <meta property="og:image:alt" content="Codeforces" />
+    <link rel="image_src" href="../../../../_assets/74/741bab188704e249f4c764c72f41b1b5c585038e.png" />
+    <meta property="og:title" content="Dashboard - 2026 ICPC Gran Premio de Mexico 1ra Fecha - Codeforces"/>
+    <meta property="og:description" content=""/>
+    
+    <meta property="og:site_name" content="Codeforces"/>
+    
+    
+    
+    <meta name="cc" content="b5cf203307f4b8034ac8d0b7d44086e9933c6368"/>
+    
+    
+    <meta name="utc_offset" content="+03:00"/>
+    <meta name="verify-reformal" content="f56f99fd7e087fb6ccb48ef2" />
+    <title>Dashboard - 2026 ICPC Gran Premio de Mexico 1ra Fecha - Codeforces</title>
+        <meta name="description" content="Codeforces. Programming competitions and contests, programming community" />
+        <meta name="keywords" content="programming algorithm contest competition informatics olympiads c++ java graphs vkcup" />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="stylesheet" href="../../../../_assets/88/88ac9fbe50cb2bb435abff1953a7da4f6e267774.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/c1/c1bd14187b6dcb36efad21e51711f8941801de0f.css" type="text/css" charset="utf-8" />
+
+        <link rel="preconnect" href="https://challenges.cloudflare.com">
+        <link rel="dns-prefetch" href="https://challenges.cloudflare.com">
+        <style type="text/css">@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic-ext/400/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic/400/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:400;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic/700/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin-ext/700/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/cyrillic-ext/700/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'PT Sans Narrow';font-style:normal;font-weight:700;src:url(/cf-fonts/s/pt-sans-narrow/5.2.8/latin/700/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}</style>
+        <style type="text/css">@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/cyrillic/400/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/vietnamese/400/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Cuprum';font-style:normal;font-weight:400;src:url(/cf-fonts/s/cuprum/5.2.8/cyrillic-ext/400/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}</style>
+
+
+    <link rel="apple-touch-icon" sizes="57x57" href="../../../../_assets/16/16c9de909225ac01f704829fdaea7e50f75ae188.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="../../../../_assets/4d/4d282e7be7092b047c6b5c2d24e70ba58f53292a.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="../../../../_assets/0b/0b65e9b1791cdd2cfd1fe1ce1ebe0c558e924953.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="../../../../_assets/5f/5ff4a0d6ceda1bd632b8ddd0882ccf4600f0f208.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="../../../../_assets/36/363f421e602ed7ac60b5468e42d0673b321a5ddc.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="../../../../_assets/be/be7306c3f1b578196c2b15b819df6cb8ed32036a.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="../../../../_assets/e4/e4b9aff5cb30a8b03f1ba75ea384b10c384e08fd.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="../../../../_assets/23/23d1e4aa8709b790d5795a72aaf4ae0f15253172.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../../../_assets/03/0396ef7f6fc017e33c8b3f0bbe9346dc6d60c9a3.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="../../../../_assets/a6/a6be231c32a3faadd6ffd06db8576c47370afa58.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../../../_assets/69/6931d068874c60459a957e37bdbb62a9895de321.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="../../../../_assets/27/272d2f738c4ed4e46a7340271463a0b141bdaee0.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../../../_assets/bb/bb292596a6095bf9a862e347f53cf19e9fe08243.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="//codeforces.com/codeforces.org/s/38979/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!--CombineResourcesFilter-->
+    <link rel="stylesheet" href="../../../../_assets/d0/d0bd02f03cba10b2206a679ca1572a7f10fd5143.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/19/1999a780655974365c8c934208eab8e72d1cb7ef.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/b6/b6640fc7b398a550bad04e568daa6937aa8f38c9.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/27/27af4d304b17f886e36df9974c2c17c2c5b90459.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/1c/1c44b8557f894578fa88b59f40fb2989f412012a.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/d3/d32c4ce611f00ee581344651e364016349d03ffb.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/88/88243f3d5319fa37d63b23bd9e05ac163831ade0.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/e9/e901f682726247a65eba74bfbb1637170ca65368.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/5b/5be4f72aa7012347133cea314072c1e3f58bd29b.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/8e/8e1de2491408d32701b1a8857aaba348eb93ef82.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/ac/ac098be2608636c2c2d475b83a8ecda014439745.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/8b/8b19248e2ff391940961c92ce0de64945d7d5b62.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/07/076a65e6986fb728db7d7a9d6ae5330f76649ac4.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/43/439adeb9c1607257d1f28a04fdb1995282dec261.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/81/81cf241b6df4da751882650123f99b264fb5ecac.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/38/38d5f54f03c59afe60083858f38573a5cc9e5640.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/1b/1bd7815fb2dd89880ccdf3566688bf4e7fde38cb.css" type="text/css" charset="utf-8" />
+        <link rel="stylesheet" href="../../../../_assets/0e/0e2ff877b9c80198d0c2a117aab7cdb363263200.css" type="text/css" charset="utf-8" />
+        <link rel="stylesheet" href="../../../../_assets/f9/f900f7d6816574f2976cebf1026339c6ae0fddf9.css" type="text/css" charset="utf-8" />
+
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+    MathJax.Hub.Config({
+      tex2jax: {inlineMath: [['$$$','$$$']], displayMath: [['$$$$$$','$$$$$$']]}
+    });
+    MathJax.Hub.Register.StartupHook("End", function () {
+        Codeforces.runMathJaxListeners();
+    });
+    </script>
+    <script type="text/javascript" async
+            src="https://codeforces.com/mathjax.codeforces.org/MathJax.js?config=TeX-AMS_HTML-full"
+    >
+    </script>
+    <!-- /MathJax -->
+
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/prettify/prettify.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/moment-with-locales.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/pushstream.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/jquery.easing.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/jquery.lavalamp.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/jquery.jgrowl.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/jquery.swipe.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/jquery.hotkeys.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/facebox.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/jquery.wysiwyg.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/controls/wysiwyg.colorpicker.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/controls/wysiwyg.table.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/controls/wysiwyg.image.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/controls/wysiwyg.link.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/jquery.autocomplete.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/jquery.datepick.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/jquery.ie6blocker.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/jquery.colorbox-min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/jquery.ba-bbq.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/jquery.drafts.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/clipboard.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/autosize.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/sjcl.js"></script>
+    <script type="text/javascript" src="/scripts/494785af9cea52b77660e770c497d329/en/codeforces-options.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/codeforces.js?v=20160131"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/EventCatcher.js?v=20160131"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/preparedVerdictFormats-en.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/confetti.min.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/js/purify.min.js"></script>
+    <!--/CombineResourcesFilter-->
+
+    <link rel="stylesheet" href="../../../../_assets/f8/f8b8657861d5e16e99a3d05cce42c78609d0d635.css" type="text/css" charset="utf-8" />
+    <link rel="stylesheet" href="../../../../_assets/53/539d0d6c28351a2649e99ddac1ee554bbd7107b5.css" type="text/css" charset="utf-8" />
+
+
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/markitup/jquery.markitup.js"></script>
+    <script type="text/javascript" src="//codeforces.com/codeforces.org/s/38979/markitup/sets/markdown/set.js"></script>
+
+    <!--[if IE]>
+    <style>
+        #sidebar {
+            padding-left: 1em;
+            margin: 1em 1em 1em 0;
+        }
+    </style>
+    <![endif]-->
+
+
+
+
+</head>
+<body class=" ">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b>
+ archived copy of <a href="https://codeforces.com/gym/106495">https://codeforces.com/gym/106495</a> (live fetch 2026-11-02)  catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/gran-premio-mexico-2026.html">gran-premio-mexico-2026</a>  <a href="https://web.archive.org/web/*/https://codeforces.com/gym/106495">wayback</a>  <a href="https://codeforces.com/gym/106495">live</a></div>
+<span style='display:none;' class='csrf-token' data-csrf='redacted'>&nbsp;</span>
+
+<!-- .notificationTextCleaner used in Codeforces.showAnnouncements() -->
+<div class="notificationTextCleaner" style="font-size: 0"></div>
+<div class="button-up" style="display: none; opacity: 0.7; width: 50px; height:100%; position: fixed; left: 0; top: 0; cursor: pointer; text-align: center; line-height: 35px; color: #d3dbe4; font-weight: bold; font-size: 3.0rem;"><i class="icon-circle-arrow-up"></i></div>
+<div class="verdictPrototypeDiv" style="display: none;"></div>
+
+<!-- Codeforces JavaScripts. -->
+<script type="text/javascript">
+    String.prototype.hashCode = function() {
+        var hash = 0, i, chr;
+        if (this.length === 0) return hash;
+        for (i = 0; i < this.length; i++) {
+            chr   = this.charCodeAt(i);
+            hash  = ((hash << 5) - hash) + chr;
+            hash |= 0; // Convert to 32bit integer
+        }
+        return hash;
+    };
+
+    var queryMobile = Codeforces.queryString.mobile;
+    if (queryMobile === "true" || queryMobile === "false") {
+        Codeforces.putToStorage("useMobile", queryMobile === "true");
+    } else {
+        var useMobile = Codeforces.getFromStorage("useMobile");
+        if (useMobile === true || useMobile === false) {
+            if (useMobile != false) {
+                Codeforces.redirect(Codeforces.updateUrlParameter(document.location.href, "mobile", useMobile));
+            }
+        }
+    }
+</script>
+
+<script type="text/javascript">
+    if (window.parent.frames.length > 0) {
+        window.stop();
+    }
+</script>
+
+
+
+
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+    (function () {
+        jQuery.expr[':'].containsCI = function(elem, index, match) {
+            return !match || !match.length || match.length < 4 || !match[3] || (
+                    elem.textContent || elem.innerText || jQuery(elem).text() || ''
+            ).toLowerCase().indexOf(match[3].toLowerCase()) >= 0;
+        }
+    }(jQuery));
+
+    $.ajaxPrefilter(function(options, originalOptions, xhr) {
+        var csrf = Codeforces.getCsrfToken();
+
+        if (csrf) {
+            var data = originalOptions.data;
+            if (originalOptions.data !== undefined) {
+                if (Object.prototype.toString.call(originalOptions.data) === '[object String]') {
+                    data = $.deparam(originalOptions.data);
+                }
+            } else {
+                data = {};
+            }
+            options.data = $.param($.extend(data, { csrf_token: csrf }));
+        }
+    });
+
+    window.getCodeforcesServerTime = function(callback) {
+        $.post("/data/time", {}, callback, "json");
+    }
+
+    window.updateTypography = function () {
+        $("div.ttypography code").addClass("tt");
+        $("div.ttypography pre>code").addClass("prettyprint").removeClass("tt");
+        $("div.ttypography table").addClass("bordertable");
+        prettyPrint();
+    }
+
+    $.ajaxSetup({ scriptCharset: "utf-8" ,contentType: "application/x-www-form-urlencoded; charset=UTF-8", headers: {
+        'X-Csrf-Token': Codeforces.getCsrfToken()
+    }, beforeSend: function(jqXHR, settings) {
+        const url = new URL(settings.url, window.location.href);
+        const urlHref = url.href;
+        url.searchParams.set('rv', Math.random().toString(36).substr(2, 9)); // Generate a random value
+        settings.url = url.href;
+    }});
+
+    window.updateTypography();
+    Codeforces.signForms();
+    Codeforces.applyDatatableJs("Hold Ctrl+Alt and click to hide column. Also, you can drag&drop columns to reorder them.");
+
+    setTimeout(function() {
+        $(".second-level-menu-list").lavaLamp({
+            fx: "backout",
+            speed: 700
+        });
+    }, 100);
+
+
+    Codeforces.countdown();
+    $("a[rel='photobox']").colorbox();
+
+
+    function showAnnouncements(json) {
+        if (json.t === "a") {
+            setTimeout(function() {
+               Codeforces.showAnnouncements(json.d, "en");
+            }, Math.random() * 500);
+        }
+    }
+
+    function showEventCatcherUserMessage(json) {
+        if (json.t === "s") {
+            var points = json.d[5];
+            var passedTestCount = json.d[7];
+            var judgedTestCount = json.d[8];
+            var verdict = preparedVerdictFormats[json.d[12]];
+            var verdictPrototypeDiv = $(".verdictPrototypeDiv");
+            verdictPrototypeDiv.html(verdict);
+            if (judgedTestCount != null && judgedTestCount != undefined) {
+                verdictPrototypeDiv.find(".verdict-format-judged").text(judgedTestCount);
+            }
+            if (passedTestCount != null && passedTestCount != undefined) {
+                verdictPrototypeDiv.find(".verdict-format-passed").text(passedTestCount);
+            }
+            if (points != null && points != undefined) {
+                verdictPrototypeDiv.find(".verdict-format-points").text(points);
+            }
+            Codeforces.showMessage(verdictPrototypeDiv.text());
+        }
+    }
+
+    $(".clickable-title").each(function() {
+        var title = $(this).attr("data-title");
+        if (title) {
+            var tmp = document.createElement("DIV");
+            tmp.innerHTML = title;
+            $(this).attr("title", tmp.textContent || tmp.innerText || "");
+        }
+    });
+
+    $(".clickable-title").click(function() {
+        const title = $(this).attr("data-title");
+        const clazz = $(this).attr("data-clazz");
+        const props = {};
+        if (typeof (clazz) !== 'undefined') {
+            props['clazz'] = clazz;
+        }
+        if (title) {
+            Codeforces.alert(title, null, null, props);
+        } else {
+            Codeforces.alert($(this).attr("title"), null, null, props);
+        }
+    }).css("position", "relative").css("bottom", "3px");
+
+        Codeforces.showDelayedMessage();
+
+    Codeforces.reformatTimes();
+
+    //Codeforces.initializePubSub();
+    if (window.codeforcesOptions.subscribeServerUrl) {
+        window.eventCatcher = new EventCatcher(
+            window.codeforcesOptions.subscribeServerUrl,
+            [
+                Codeforces.getGlobalChannel(),
+                Codeforces.getUserChannel(),
+                Codeforces.getUserShowMessageChannel(),
+                Codeforces.getContestChannel(),
+                Codeforces.getParticipantChannel(),
+                Codeforces.getTalkChannel()
+            ]
+        );
+
+        if (Codeforces.getParticipantChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getParticipantChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getContestChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getContestChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getGlobalChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getGlobalChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getUserChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getUserChannel(), function(json) {
+                showAnnouncements(json);
+            });
+        }
+
+        if (Codeforces.getUserShowMessageChannel()) {
+            window.eventCatcher.subscribe(Codeforces.getUserShowMessageChannel(), function(json) {
+                showEventCatcherUserMessage(json);
+            });
+        }
+    }
+
+    Codeforces.setupContestTimes("/data/contests");
+    Codeforces.setupSpoilers();
+    Codeforces.setupTutorials("/data/problemTutorial");
+        });
+    </script>
+
+
+<div id="body">
+        
+
+<div id="header" style="position: relative;">
+
+    <div style="float:left; max-height: 60px;">
+                <a href="/"><img height="65" style="height: 65px;" alt="Codeforces"
+                                                         title="Codeforces"
+                                                         src="../../../../_assets/af/af2ceb56cef4e342215fb7b1ac5502a8b6ca8403.png"/></a>
+    </div>
+    <div class="lang-chooser">
+            <div style="text-align: right;">
+                <a href="?locale=en"><img src="../../../../_assets/1e/1e6a3f15d9623aa0467a8d32d35c2175afa7d67c.png" title="In English"
+                                                         alt="In English"/></a>
+                <a href="?locale=ru"><img src="../../../../_assets/ca/ca98e49ebbdfab71fdb41d90637f3fabae783064.png" title="По-русски"
+                                                         alt="По-русски"/></a>
+            </div>
+
+        <div >
+                        <a href="/enter?back=%2Fgym%2F106495">Enter</a>
+                     | 
+                        <a href="/register">Register</a>
+                    
+        </div>
+
+    </div>
+    <br style="clear: both;"/>
+</div>
+
+        
+
+
+    <div class="roundbox menu-box borderTopRound borderBottomRound" style="">
+    <div class="menu-list-container">
+    <ul class="menu-list main-menu-list">
+                <li class=""><a href="/">Home</a></li>
+                <li class=""><a href="/top">Top</a></li>
+                <li class=""><a href="/catalog">Catalog</a></li>
+                <li class=""><a href="/contests">Contests</a></li>
+                <li class="current"><a href="/gyms">Gym</a></li>
+                <li class=""><a href="/problemset">Problemset</a></li>
+                <li class=""><a href="/groups">Groups</a></li>
+                <li class=""><a href="/ratings">Rating</a></li>
+                <li class=""><a href="/edu/courses"><span class="edu-menu-item">Edu</span></a></li>
+                <li class=""><a href="/apiHelp">API</a></li>
+                <li class=""><a href="/calendar">Calendar</a></li>
+                <li class=""><a href="/help">Help</a></li>
+    </ul>
+        <form method="post" action="/search"><input type='hidden' name='csrf_token' value='redacted'/>
+            <input class="search" name="query" data-isPlaceholder="true" value=""/>
+        </form>
+    <br style="clear: both;"/>
+</div>
+
+    </div>
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $("input.search").focus(function () {
+                if ($(this).attr("data-isPlaceholder") === "true") {
+                    $(this).val("");
+                    $(this).removeAttr("data-isPlaceholder");
+                }
+            });
+        });
+    </script>
+        
+<style data-nocturne="true" type="text/css">
+._BlitzInfoFrame_info {
+  margin: 1em;
+  text-align: center;
+  position: relative;
+}
+._BlitzInfoFrame_button {
+  font-size: 1.1rem;
+  position: absolute;
+  top: 8px;
+  right: 1rem;
+}
+</style>
+
+
+
+<script data-nocturne="true"> $(function () {
+
+}); </script>
+
+
+            <br style="height: 3em; clear: both;"/>
+
+        <div style="position: relative;">
+                        <div id="sidebar">
+
+    <div class="roundbox sidebox borderTopRound " style="">
+        <table class="rtable ">
+            <tbody>
+                <tr>
+                            <th class="left" style="width:100%;"><a style="color: black" href="/gym/106495">2026 ICPC Gran Premio de Mexico 1ra Fecha</a></th>
+                </tr>
+                    <tr>
+                                <td class="left bottom" colspan="1"><span class="contest-state-phase">Finished</span></td>
+                    </tr>
+            </tbody>
+        </table>
+    </div>
+
+
+
+    <div class="roundbox sidebox borderTopRound " style="">
+        <div class="caption titled">&rarr; About Contest
+            <div class="top-links">
+            </div>
+        </div>
+            <div style="text-align: center; margin: 1em">
+                    <a href="https://icpc.global/regionals/finder/mcapgp"><img style="max-width: 250px" src="data:image/png;base64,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V4GMD7v6quvfDl1+m5ZFD4Il4V8LVIx/Y7DG518PloQ9DNxGB/gzHzG/euB0bQz8r3miqxAsCXsSHpYb7id29/nbweNLfee0I4seBUvCHgMysLq6eubMmZMnT87Pzz916tTfmofIwIaGhjvvvHPixIlz58799ddfWR72OFgS9gyQgcePHw8JCSHL9Nde+95773nIK/75t5BgJ22FwsV3330XGUl2zPTq1aupqQk8PXQjiz+P/0USOul9LT2ooxw0vvjiC6PRyOfzn3/+efT3SL+TnPb81wpx95/o4iGxnMBAm83m7+//1FNPof9fWviL4M802Z+Je2XgYxKiXLrD3cczNA2sU7cYnriQoGDv3iUxumwepvE8b7jgEXflypXDhg0D441yCfF5oV1y7+3vDcy3OyF7FvhEAPLOksMBTzR06NB9+/bBrXYa7hV1yQpnwCTrEfKSj4lN5hGgy3b0RpfBuvT0OXxDQicNT18vIA08fNz/vBDc08frDrcTl3/77bfvv//+X//6F1wwntg2Xabv7YlSxfz5ww8/fPXVV//3f//nEcC9DPALAd555x28e5G8LiKUFwGm9p///Ic+c6CLlN0BAeDx3YNdMgoDLLyH50Uk272iug+nV5N9880333777cmTJxlPfFKPfNHHOy7gknF9Bd+QEBvyzJkzM2fOzMvLGz9+/DgacDF27NgpU6bMnz9/7969WEeMUOLFunXrxowZw0RxB3rOmjULUqZcggWx8IB94MCLL744atSo6OhoHY2YmJicnJxVq1YhGxnxwt9nn30WynbLLbcguzyKAThy5MgjjzxyzTXXBAUFKZVKvV4fFxcHhd+1axemwPABf0EIQkNDoQxw3dbW1iXZnPTnAB566CF4xhkzZqDcdEdWUOyg3rZt20ZdWPRR8r7++usbb7yRSRYvgMC333471i0CKnMMDbiYOHEiNA0mDqivr586ders2bOhkDU1NRStKr3LicWAJoOGhsDwC2TAW6dPn4a4ubm5BQUF58VxVQJc/Pjjj6+88kpWVhaMS9VqtUajgbYbOXLkihUrfv75Z6ori6OTBkX3jMuXLx8+fHhUVBTEDQgIgLgZGRkvvfTSr7/+inG9C+wT+IyE8PvLL7+oVCqyAfkCgBo8fvw45ZISlDNoS89w5yMwMBAamImFea1duxYawzOoC3a7/a233nK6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" alt="Logo"/></a>
+                </div>
+            <hr width="92%"/>
+            <div class="smaller" style="margin: 1em"><a href="https://icpc.global/regionals/finder/mcapgp">Contest website</a></div>
+    </div>
+
+
+
+    <div class="roundbox sidebox ContestVirtualFrame borderTopRound " style="">
+        <div class="caption titled">&rarr; Virtual participation         <i class="sidebar-caption-icon las la-angle-down"></i>
+
+            <div class="top-links">
+            </div>
+        </div>
+<div     style=" "
+
+        data-page-url="/data/sidebarFrames"
+
+>
+    <div style="margin:1em;font-size:0.8em;">
+        Virtual contest is a way to take part in past contest, as close as possible to participation on time. It is supported only ICPC mode for virtual contests.
+
+If you've seen these problems, a virtual contest is not for you - solve these problems in the archive.
+
+If you just want to solve some problem from a contest, a virtual contest is not for you - solve this problem in the archive.
+
+Never use someone else's code, read the tutorials or communicate with other person during a virtual contest.
+    </div>
+
+    <div style="text-align:center;margin:1em;">
+        <form action="/gym/106495/virtual" method="get">
+            <input type="submit" name="submit" value="Start virtual contest" style="padding:0 0.5em;">
+        </form>
+    </div>
+</div>
+        <script>
+            $(function () {
+    $(".ContestVirtualFrame .sidebar-caption-icon").click(function() {
+        $(this).toggleClass("la-angle-down la-angle-right");
+        const $target = $(this).parent().next();
+        $target.toggle();
+        const dataPageUrl = $target.attr("data-page-url");
+        const collapsed = $(this).hasClass("la-angle-right");
+        const params = {
+            action: "setCollapsed",
+            sidebarFrameSimpleClassName: "ContestVirtualFrame",
+            collapsed
+        };
+        $.each($target[0].attributes, function(i, a) {
+            const name = a.name;
+            if (name.startsWith("data-extra-key-")) {
+                const key = a.value;
+                const keyIndex = parseInt(name.substring("data-extra-key-".length));
+                params[key] = $target.attr("data-extra-value-" + keyIndex);
+            }
+        });
+        $.post(dataPageUrl, params, function (result) {
+            if (result["success"] !== "true") {
+                Codeforces.showMessage("Failed to save collapsed state.");
+            }
+        }, "json");
+        return false;
+    });
+            })
+        </script>
+    </div>
+
+
+    <div class="roundbox sidebox borderTopRound " style="">
+        <div class="caption titled">&rarr; Practice?
+            <div class="top-links">
+            </div>
+        </div>
+<div>
+    <div style="margin:1em;font-size:0.8em;">
+        Want to solve the contest problems after the official contest ends? Just register for practice and you will be able to submit solutions.
+    </div>
+    <div style="text-align:center;margin:1em;">
+    <form action="" method="post"><input type='hidden' name='csrf_token' value='redacted'/>
+        <input type="hidden" name="action" value="registerForPractice"/>
+        <input type="submit" name="submit" value="Register for practice" style="padding:0 0.5em;" >
+    </form>
+    </div>    
+</div>
+    </div>
+
+<style type="text/css">
+#new-resource-form tr td {
+padding-top: 0.5em;
+}
+#new-resource-form input:not([type="submit"]) {
+font-size: 0.8em;
+}
+#new-resource-form select {
+font-size: 0.8em;
+}
+.new-resource-error {
+font-size: 0.8em;
+}
+.resource-locale {
+color: #666;
+font-family: Consolas, "Andale Mono WT", "Andale Mono", "Lucida Console", "Lucida Sans Typewriter", "DejaVu Sans Mono", "Bitstream Vera Sans Mono", "Liberation Mono", "Nimbus Mono L", Monaco, "Courier New", Courier, monospace;
+}
+</style>
+<div class="roundbox sidebox sidebar-menu borderTopRound " style="">
+<div class="caption titled">&rarr; Contest materials
+<div class="top-links">
+</div>
+</div>
+<ul>
+<li>
+<span>
+<a href="/blog/entry/153330" title="[GYM] 2026 ICPC Gran Premio de Mexico 1ra Fecha" target="_blank">Announcement <span class="resource-locale">(en)</span></a>
+</span>
+<span style="float: right;">
+<img class="delete-resource-link" resourceIds="37354" resourceName="[GYM] 2026 ICPC Gran Premio de Mexico 1ra Fecha"
+resourceManual="true" src="../../../../_assets/a2/a27e414b892a506dca2a4fed87248d113f1bc4c2.png"
+style="position: relative;bottom: -1px;left: 1px;cursor: pointer;"/>
+</span>
+<div style="clear: both;"></div>
+</li>
+</ul>
+</div></div>
+                        <div id="pageContent" class="content-with-sidebar">
+                    <div class="second-level-menu">
+<ul class="second-level-menu-list">
+        <li><a
+                                        href="/gym/106495">Problems</a></li>
+        <li><a
+                                        href="/gym/106495/submit">Submit Code</a></li>
+        <li><a
+                                        href="/gym/106495/my">My Submissions</a></li>
+        <li><a
+                                        href="/gym/106495/status">Status</a></li>
+        <li><a
+                                        href="/gym/106495/standings">Standings</a></li>
+        <li><a
+                                        href="/gym/106495/customtest">Custom Invocation</a></li>
+</ul>
+</div>
+
+
+<style>
+    .output-only-problem-label {
+        font-size: 1.1rem;
+        color: #8a6d3b;
+        background-color: #fcf8e3;
+        border: 1px solid #e1e1e1;
+        border-radius: 4px;
+        display: inline-block;
+        margin: 0.25rem;
+        padding: 0.25rem;
+    }
+</style>
+
+
+
+<div class="datatable"
+     
+     style="background-color: #E1E1E1; padding-bottom: 3px;">
+            <div class="lt">&nbsp;</div>
+            <div class="rt">&nbsp;</div>
+            <div class="lb">&nbsp;</div>
+            <div class="rb">&nbsp;</div>
+
+            <div style="padding: 4px 0 0 6px;font-size:1.4rem;position:relative;">
+                Problems
+
+                <div style="position:absolute;right:0.25em;top:0.35em;">
+                    <span style="padding:0;position:relative;bottom:2px;" class="rowCount"></span>
+
+                    <img class="closed" src="../../../../_assets/2a/2a5d4397819fd346c935b612cd6c1ccdd1a29e7e.png"/>
+
+                    <span class="filter" style="display:none;">
+                        <img class="opened" src="../../../../_assets/3f/3f01f264cfb92c613d24923c77bc5eba6e411496.png"/>
+                        <input style="padding:0 0 0 20px;position:relative;bottom:2px;border:1px solid #aaa;height:17px;font-size:1.3rem;"/>
+                    </span>
+                </div>
+            </div>
+            <div style="background-color: white;margin:0.3em 3px 0 3px;position:relative;">
+            <div class="ilt">&nbsp;</div>
+            <div class="irt">&nbsp;</div>
+            <table class="problems">
+
+        <tr>
+                <th style="width: 4em;">#</th>
+            <th>Name</th>
+            <th style="width: 3em;">&nbsp;</th>
+                    <th style="width: 5em;">&nbsp;</th>
+        </tr>
+            <tr
+                
+                    
+            >
+                <td class="id">
+                        <a href="/gym/106495/problem/A">
+                            A
+                        </a>
+                </td>
+            <td>
+                <div style="position: relative;">
+                    <div style="float: left;">
+                            <a href="/gym/106495/problem/A"><!--
+                        -->Anxiety at the restaurant<!--
+                 --></a><!--
+                 -->
+                    </div>
+                        <div style="position:absolute;right:0;top:-0.5em;font-size:1rem;padding-top:1px;text-align:right;" class="notice">
+
+                                    <div>
+                                        standard input/output
+                                    </div>
+                            1 s, 256 MB
+                        </div>
+                </div>
+            </td>
+            <td class="act">
+
+                <span class="act-item">
+            <a href="/gym/106495/submit/A"><img src="../../../../_assets/72/729265843e05ac5e2d09e617df029154f5228d6f.png" title="Submit" alt="Submit"/></a>
+        </span>
+
+
+            </td>
+                <td style="font-size: 1.1rem;">
+                        <a title="Participants solved the problem" href="/gym/106495/status/A"><img style="vertical-align: middle;" src="../../../../_assets/ba/ba4bb018182b0bbebde2f861faf570238e5f1892.png"/>&nbsp;x1166</a>
+                </td>
+            <tr
+                
+                    
+            >
+                <td class="id">
+                        <a href="/gym/106495/problem/B">
+                            B
+                        </a>
+                </td>
+            <td>
+                <div style="position: relative;">
+                    <div style="float: left;">
+                            <a href="/gym/106495/problem/B"><!--
+                        -->Bad LaTeX<!--
+                 --></a><!--
+                 -->
+                    </div>
+                        <div style="position:absolute;right:0;top:-0.5em;font-size:1rem;padding-top:1px;text-align:right;" class="notice">
+
+                                    <div>
+                                        standard input/output
+                                    </div>
+                            1 s, 256 MB
+                        </div>
+                </div>
+            </td>
+            <td class="act">
+
+                <span class="act-item">
+            <a href="/gym/106495/submit/B"><img src="../../../../_assets/72/729265843e05ac5e2d09e617df029154f5228d6f.png" title="Submit" alt="Submit"/></a>
+        </span>
+
+
+            </td>
+                <td style="font-size: 1.1rem;">
+                        <a title="Participants solved the problem" href="/gym/106495/status/B"><img style="vertical-align: middle;" src="../../../../_assets/ba/ba4bb018182b0bbebde2f861faf570238e5f1892.png"/>&nbsp;x430</a>
+                </td>
+            <tr
+                
+                    
+            >
+                <td class="id">
+                        <a href="/gym/106495/problem/C">
+                            C
+                        </a>
+                </td>
+            <td>
+                <div style="position: relative;">
+                    <div style="float: left;">
+                            <a href="/gym/106495/problem/C"><!--
+                        -->Cactus Simple Path Queries<!--
+                 --></a><!--
+                 -->
+                    </div>
+                        <div style="position:absolute;right:0;top:-0.5em;font-size:1rem;padding-top:1px;text-align:right;" class="notice">
+
+                                    <div>
+                                        standard input/output
+                                    </div>
+                            1 s, 256 MB
+                        </div>
+                </div>
+            </td>
+            <td class="act">
+
+                <span class="act-item">
+            <a href="/gym/106495/submit/C"><img src="../../../../_assets/72/729265843e05ac5e2d09e617df029154f5228d6f.png" title="Submit" alt="Submit"/></a>
+        </span>
+
+
+            </td>
+                <td style="font-size: 1.1rem;">
+                        <a title="Participants solved the problem" href="/gym/106495/status/C"><img style="vertical-align: middle;" src="../../../../_assets/ba/ba4bb018182b0bbebde2f861faf570238e5f1892.png"/>&nbsp;x43</a>
+                </td>
+            <tr
+                
+                    
+            >
+                <td class="id">
+                        <a href="/gym/106495/problem/D">
+                            D
+                        </a>
+                </td>
+            <td>
+                <div style="position: relative;">
+                    <div style="float: left;">
+                            <a href="/gym/106495/problem/D"><!--
+                        -->Door 1<!--
+                 --></a><!--
+                 -->
+                    </div>
+                        <div style="position:absolute;right:0;top:-0.5em;font-size:1rem;padding-top:1px;text-align:right;" class="notice">
+
+                                    <div>
+                                        standard input/output
+                                    </div>
+                            4 s, 1024 MB
+                        </div>
+                </div>
+            </td>
+            <td class="act">
+
+                <span class="act-item">
+            <a href="/gym/106495/submit/D"><img src="../../../../_assets/72/729265843e05ac5e2d09e617df029154f5228d6f.png" title="Submit" alt="Submit"/></a>
+        </span>
+
+
+            </td>
+                <td style="font-size: 1.1rem;">
+                        <a title="Participants solved the problem" href="/gym/106495/status/D"><img style="vertical-align: middle;" src="../../../../_assets/ba/ba4bb018182b0bbebde2f861faf570238e5f1892.png"/>&nbsp;x44</a>
+                </td>
+            <tr
+                
+                    
+            >
+                <td class="id">
+                        <a href="/gym/106495/problem/E">
+                            E
+                        </a>
+                </td>
+            <td>
+                <div style="position: relative;">
+                    <div style="float: left;">
+                            <a href="/gym/106495/problem/E"><!--
+                        -->Erasmus Valthron<!--
+                 --></a><!--
+                 -->
+                    </div>
+                        <div style="position:absolute;right:0;top:-0.5em;font-size:1rem;padding-top:1px;text-align:right;" class="notice">
+
+                                    <div>
+                                        standard input/output
+                                    </div>
+                            1 s, 256 MB
+                        </div>
+                </div>
+            </td>
+            <td class="act">
+
+                <span class="act-item">
+            <a href="/gym/106495/submit/E"><img src="../../../../_assets/72/729265843e05ac5e2d09e617df029154f5228d6f.png" title="Submit" alt="Submit"/></a>
+        </span>
+
+
+            </td>
+                <td style="font-size: 1.1rem;">
+                        <a title="Participants solved the problem" href="/gym/106495/status/E"><img style="vertical-align: middle;" src="../../../../_assets/ba/ba4bb018182b0bbebde2f861faf570238e5f1892.png"/>&nbsp;x541</a>
+                </td>
+            <tr
+                
+                    
+            >
+                <td class="id">
+                        <a href="/gym/106495/problem/F">
+                            F
+                        </a>
+                </td>
+            <td>
+                <div style="position: relative;">
+                    <div style="float: left;">
+                            <a href="/gym/106495/problem/F"><!--
+                        -->F(x,l,r)<!--
+                 --></a><!--
+                 -->
+                    </div>
+                        <div style="position:absolute;right:0;top:-0.5em;font-size:1rem;padding-top:1px;text-align:right;" class="notice">
+
+                                    <div>
+                                        standard input/output
+                                    </div>
+                            3 s, 256 MB
+                        </div>
+                </div>
+            </td>
+            <td class="act">
+
+                <span class="act-item">
+            <a href="/gym/106495/submit/F"><img src="../../../../_assets/72/729265843e05ac5e2d09e617df029154f5228d6f.png" title="Submit" alt="Submit"/></a>
+        </span>
+
+
+            </td>
+                <td style="font-size: 1.1rem;">
+                        <a title="Participants solved the problem" href="/gym/106495/status/F"><img style="vertical-align: middle;" src="../../../../_assets/ba/ba4bb018182b0bbebde2f861faf570238e5f1892.png"/>&nbsp;x22</a>
+                </td>
+            <tr
+                
+                    
+            >
+                <td class="id">
+                        <a href="/gym/106495/problem/G">
+                            G
+                        </a>
+                </td>
+            <td>
+                <div style="position: relative;">
+                    <div style="float: left;">
+                            <a href="/gym/106495/problem/G"><!--
+                        -->Gerald the mudcrab<!--
+                 --></a><!--
+                 -->
+                    </div>
+                        <div style="position:absolute;right:0;top:-0.5em;font-size:1rem;padding-top:1px;text-align:right;" class="notice">
+
+                                    <div>
+                                        standard input/output
+                                    </div>
+                            1 s, 256 MB
+                        </div>
+                </div>
+            </td>
+            <td class="act">
+
+                <span class="act-item">
+            <a href="/gym/106495/submit/G"><img src="../../../../_assets/72/729265843e05ac5e2d09e617df029154f5228d6f.png" title="Submit" alt="Submit"/></a>
+        </span>
+
+
+            </td>
+                <td style="font-size: 1.1rem;">
+                        <a title="Participants solved the problem" href="/gym/106495/status/G"><img style="vertical-align: middle;" src="../../../../_assets/ba/ba4bb018182b0bbebde2f861faf570238e5f1892.png"/>&nbsp;x1076</a>
+                </td>
+            <tr
+                
+                    
+            >
+                <td class="id">
+                        <a href="/gym/106495/problem/H">
+                            H
+                        </a>
+                </td>
+            <td>
+                <div style="position: relative;">
+                    <div style="float: left;">
+                            <a href="/gym/106495/problem/H"><!--
+                        -->Hidden Symmetry of Valdris<!--
+                 --></a><!--
+                 -->
+                    </div>
+                        <div style="position:absolute;right:0;top:-0.5em;font-size:1rem;padding-top:1px;text-align:right;" class="notice">
+
+                                    <div>
+                                        standard input/output
+                                    </div>
+                            0.5 s, 256 MB
+                        </div>
+                </div>
+            </td>
+            <td class="act">
+
+                <span class="act-item">
+            <a href="/gym/106495/submit/H"><img src="../../../../_assets/72/729265843e05ac5e2d09e617df029154f5228d6f.png" title="Submit" alt="Submit"/></a>
+        </span>
+
+
+            </td>
+                <td style="font-size: 1.1rem;">
+                        <a title="Participants solved the problem" href="/gym/106495/status/H"><img style="vertical-align: middle;" src="../../../../_assets/ba/ba4bb018182b0bbebde2f861faf570238e5f1892.png"/>&nbsp;x117</a>
+                </td>
+            <tr
+                
+                    
+            >
+                <td class="id">
+                        <a href="/gym/106495/problem/I">
+                            I
+                        </a>
+                </td>
+            <td>
+                <div style="position: relative;">
+                    <div style="float: left;">
+                            <a href="/gym/106495/problem/I"><!--
+                        -->Inner Product<!--
+                 --></a><!--
+                 -->
+                    </div>
+                        <div style="position:absolute;right:0;top:-0.5em;font-size:1rem;padding-top:1px;text-align:right;" class="notice">
+
+                                    <div>
+                                        standard input/output
+                                    </div>
+                            0.5 s, 256 MB
+                        </div>
+                </div>
+            </td>
+            <td class="act">
+
+                <span class="act-item">
+            <a href="/gym/106495/submit/I"><img src="../../../../_assets/72/729265843e05ac5e2d09e617df029154f5228d6f.png" title="Submit" alt="Submit"/></a>
+        </span>
+
+
+            </td>
+                <td style="font-size: 1.1rem;">
+                        <a title="Participants solved the problem" href="/gym/106495/status/I"><img style="vertical-align: middle;" src="../../../../_assets/ba/ba4bb018182b0bbebde2f861faf570238e5f1892.png"/>&nbsp;x388</a>
+                </td>
+            <tr
+                
+                    
+            >
+                <td class="id">
+                        <a href="/gym/106495/problem/J">
+                            J
+                        </a>
+                </td>
+            <td>
+                <div style="position: relative;">
+                    <div style="float: left;">
+                            <a href="/gym/106495/problem/J"><!--
+                        -->Just the right enchantment<!--
+                 --></a><!--
+                 -->
+                    </div>
+                        <div style="position:absolute;right:0;top:-0.5em;font-size:1rem;padding-top:1px;text-align:right;" class="notice">
+
+                                    <div>
+                                        standard input/output
+                                    </div>
+                            1 s, 256 MB
+                        </div>
+                </div>
+            </td>
+            <td class="act">
+
+                <span class="act-item">
+            <a href="/gym/106495/submit/J"><img src="../../../../_assets/72/729265843e05ac5e2d09e617df029154f5228d6f.png" title="Submit" alt="Submit"/></a>
+        </span>
+
+
+            </td>
+                <td style="font-size: 1.1rem;">
+                        <a title="Participants solved the problem" href="/gym/106495/status/J"><img style="vertical-align: middle;" src="../../../../_assets/ba/ba4bb018182b0bbebde2f861faf570238e5f1892.png"/>&nbsp;x721</a>
+                </td>
+            <tr
+                
+                    
+            >
+                <td class="id">
+                        <a href="/gym/106495/problem/K">
+                            K
+                        </a>
+                </td>
+            <td>
+                <div style="position: relative;">
+                    <div style="float: left;">
+                            <a href="/gym/106495/problem/K"><!--
+                        -->Kernel of the Disks<!--
+                 --></a><!--
+                 -->
+                    </div>
+                        <div style="position:absolute;right:0;top:-0.5em;font-size:1rem;padding-top:1px;text-align:right;" class="notice">
+
+                                    <div>
+                                        standard input/output
+                                    </div>
+                            1 s, 256 MB
+                        </div>
+                </div>
+            </td>
+            <td class="act">
+
+                <span class="act-item">
+            <a href="/gym/106495/submit/K"><img src="../../../../_assets/72/729265843e05ac5e2d09e617df029154f5228d6f.png" title="Submit" alt="Submit"/></a>
+        </span>
+
+
+            </td>
+                <td style="font-size: 1.1rem;">
+                        <a title="Participants solved the problem" href="/gym/106495/status/K"><img style="vertical-align: middle;" src="../../../../_assets/ba/ba4bb018182b0bbebde2f861faf570238e5f1892.png"/>&nbsp;x150</a>
+                </td>
+            <tr
+                
+                    
+            >
+                <td class="id">
+                        <a href="/gym/106495/problem/L">
+                            L
+                        </a>
+                </td>
+            <td>
+                <div style="position: relative;">
+                    <div style="float: left;">
+                            <a href="/gym/106495/problem/L"><!--
+                        -->Legendary Sort<!--
+                 --></a><!--
+                 -->
+                    </div>
+                        <div style="position:absolute;right:0;top:-0.5em;font-size:1rem;padding-top:1px;text-align:right;" class="notice">
+
+                                    <div>
+                                        standard input/output
+                                    </div>
+                            0.5 s, 256 MB
+                        </div>
+                </div>
+            </td>
+            <td class="act">
+
+                <span class="act-item">
+            <a href="/gym/106495/submit/L"><img src="../../../../_assets/72/729265843e05ac5e2d09e617df029154f5228d6f.png" title="Submit" alt="Submit"/></a>
+        </span>
+
+
+            </td>
+                <td style="font-size: 1.1rem;">
+                        <a title="Participants solved the problem" href="/gym/106495/status/L"><img style="vertical-align: middle;" src="../../../../_assets/ba/ba4bb018182b0bbebde2f861faf570238e5f1892.png"/>&nbsp;x209</a>
+                </td>
+
+            </table>
+            </div>
+        </div>
+    <script type="text/javascript">
+        $(document).ready(function () {
+                // Create new ':containsIgnoreCase' selector for search
+                jQuery.expr[':'].containsIgnoreCase = function(a, i, m) {
+                    return jQuery(a).text().toUpperCase()
+                            .indexOf(m[3].toUpperCase()) >= 0;
+                };
+
+                if (window.updateDatatableFilter == undefined) {
+                    window.updateDatatableFilter = function(i) {
+                        var parent = $(i).parent().parent().parent().parent();
+                        $("tr.no-items", parent).remove();
+                        $("tr", parent).hide().removeClass('visible');
+                        var text = $(i).val();
+                        if (text) {
+                            $("tr" + ":containsIgnoreCase('" + text + "')", parent).show().addClass('visible');
+                        } else {
+                            parent.find(".rowCount").text("");
+                            $("tr", parent).show().addClass('visible');
+                        }
+
+                        var found = false;
+                        var visibleRowCount = 0;
+                        $("tr", parent).each(function () {
+                            if (!found) {
+                                if ($(this).find("th").size() > 0) {
+                                    $(this).show().addClass('visible');
+                                    found = true;
+                                }
+                            }
+                            if ($(this).hasClass('visible')) {
+                                visibleRowCount++;
+                            }
+                        });
+                        if (text) {
+                            parent.find(".rowCount").text("Matches: " + (visibleRowCount - (found ? 1 : 0)));
+                        }
+                        if (visibleRowCount == (found ? 1 : 0)) {
+                            $("<tr class='no-items visible'><td style=\"text-align:left;\"colspan=\"32\">No items<\/td><\/tr>").appendTo($(parent).find('table'));
+                        }
+                        $(parent).find("tr td").removeClass("dark");
+                        $(parent).find("tr.visible:odd td").addClass("dark");
+                    }
+
+                    $(".datatable .closed").click(function () {
+                        var parent = $(this).parent();
+                        $(this).hide();
+                        $(".filter", parent).fadeIn(function () {
+                            $("input", parent).val("").focus().css("border", "1px solid #aaa");
+                        });
+                    });
+
+                    $(".datatable .opened").click(function () {
+                        var parent = $(this).parent().parent();
+                        $(".filter", parent).fadeOut(function () {
+                            $(".closed", parent).show();
+                            $("input", parent).val("").each(function () {
+                                window.updateDatatableFilter(this);
+                            });
+                        });
+                    });
+
+                    $(".datatable .filter input").keyup(function(e) {
+                        window.updateDatatableFilter(this);
+                        e.preventDefault();
+                        e.stopPropagation();
+                    });
+
+                    $(".datatable table").each(function () {
+                        var found = false;
+                        $("tr", this).each(function () {
+                            if (!found && $(this).find("th").size() == 0) {
+                                found = true;
+                            }
+                        });
+                        if (!found) {
+                            $("<tr class='no-items visible'><td style=\"text-align:left;\"colspan=\"32\">No items<\/td><\/tr>").appendTo(this);
+                        }
+                    });
+
+                    // Applies styles to datatables.
+                    $(".datatable").each(function () {
+                        $(this).find("tr:first th").addClass("top");
+                        $(this).find("tr:last td").addClass("bottom");
+                        $(this).find("tr:odd td").addClass("dark");
+                        $(this).find("tr td:first-child, tr th:first-child").addClass("left");
+                        $(this).find("tr td:last-child, tr th:last-child").addClass("right");
+                    });
+
+                    $(".datatable table.tablesorter").each(function () {
+                        $(this).bind("sortEnd", function () {
+                            $(".datatable").each(function () {
+                                $(this).find("th, td")
+                                    .removeClass("top").removeClass("bottom")
+                                    .removeClass("left").removeClass("right")
+                                    .removeClass("dark");
+                                $(this).find("tr:first th").addClass("top");
+                                $(this).find("tr:last td").addClass("bottom");
+                                $(this).find("tr:odd td").addClass("dark");
+                                $(this).find("tr td:first-child, tr th:first-child").addClass("left");
+                                $(this).find("tr td:last-child, tr th:last-child").addClass("right");
+                            });
+                        });
+                    });
+                }
+        });
+    </script>
+
+
+
+
+    <form id="update-contest-form"
+          action="/gym/106495/releaseOrUpdate?action=releaseAndUpdate"
+          method="post" style="display: none;"><input type='hidden' name='csrf_token' value='redacted'/>
+    </form>
+    <script type="text/javascript">
+        $(function () {
+            $(".update-contest-link").click(function () {
+                Codeforces.confirm(
+                        "It may take several minutes, do not interrupt or close browser tab.<br/><br>Are you sure you want to update the contest?",
+                        function () {
+                            $("#update-contest-form").submit();
+                        },
+                        function () {
+                        },
+                        "Yes", "No"
+                );
+                return false;
+            });
+        });
+    </script>
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+    $("#show-deleted-problems-link-106495").click(function() {
+        $(this).hide();
+        $(".deletedProblems106495").show();
+        return false;
+    });
+        });
+    </script>
+
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+        });
+    </script>
+
+    <div style="text-align: right; font-size: 1.1rem; margin-top: 3px;">
+        <a href="/gym/106495/problems">
+            Complete problemset
+        </a>
+    </div>
+    <div style="margin-top: 2em;">
+
+<style>
+    .question-answer-by {
+        margin-top: 0.5rem;
+        font-size: 1rem;
+        color: #666;
+    }
+
+    .question-requestText-td {
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+
+        -ms-word-break: break-all;
+        /* This is the dangerous one in WebKit, as it breaks things wherever */
+        word-break: break-all;
+        /* Instead use this non-standard one: */
+        word-break: break-word;
+
+        /* Adds a hyphen where the word breaks, if supported (No Blink) */
+        -ms-hyphens: auto;
+        -moz-hyphens: auto;
+        -webkit-hyphens: auto;
+        hyphens: auto;
+
+        text-align: left !important;
+        /*white-space: ;*/
+        width: 20rem;
+    }
+
+    .quick-answer-select {
+        display: none;
+        position: absolute;
+        margin-top: 4px;
+        padding: 0;
+        list-style: none;
+        border: 1px solid #aaa;
+        background: white;
+        width: 300px;
+    }
+
+    .quick-answer-select li {
+        padding: 8px 12px;
+        cursor: pointer;
+    }
+
+    .quick-answer-select li:hover {
+        background: #eee;
+    }
+
+    .hide-question {
+        cursor: pointer;
+    }
+
+    @media (min-width: 1024px) {
+        .answer-question-box table {
+            width: 60em;
+        }
+    }
+    @media (max-width: 1023px) {
+        .answer-question-box table {
+            width: 30em;
+        }
+    }
+
+    .custom-quick-answer {
+        background: var(--highlighted-green-color) !important;
+    }
+</style>
+
+    <div style="position: relative; height: 2em;" class="action-link">
+        <div style="position: absolute; right: 0; margin: 0 0 1em 0;">
+        </div>
+    </div>
+
+
+<div class="datatable contest-106495-questions-container"
+     
+     style="background-color: #E1E1E1; padding-bottom: 3px;">
+            <div class="lt">&nbsp;</div>
+            <div class="rt">&nbsp;</div>
+            <div class="lb">&nbsp;</div>
+            <div class="rb">&nbsp;</div>
+
+            <div style="padding: 4px 0 0 6px;font-size:1.4rem;position:relative;">
+                Questions about problems
+
+                <div style="position:absolute;right:0.25em;top:0.35em;">
+                    <span style="padding:0;position:relative;bottom:2px;" class="rowCount"></span>
+
+                    <img class="closed" src="../../../../_assets/2a/2a5d4397819fd346c935b612cd6c1ccdd1a29e7e.png"/>
+
+                    <span class="filter" style="display:none;">
+                        <img class="opened" src="../../../../_assets/3f/3f01f264cfb92c613d24923c77bc5eba6e411496.png"/>
+                        <input style="padding:0 0 0 20px;position:relative;bottom:2px;border:1px solid #aaa;height:17px;font-size:1.3rem;"/>
+                    </span>
+                </div>
+            </div>
+            <div style="background-color: white;margin:0.3em 3px 0 3px;position:relative;">
+            <div class="ilt">&nbsp;</div>
+            <div class="irt">&nbsp;</div>
+            <table class="problem-questions-table">
+<tr>
+    <th style="width: 2em;">&nbsp;</th>
+    <th>Question</th>
+    <th>Answer</th>
+</tr>
+<tr class="problem-question broadcast-question"
+                
+                >
+            <td style="font-size: 65%;">
+                2026-04-21 07:40:14
+                <br/>
+            </td>
+            <td class="question-requestText-td monospaced">                <div class="question-content"><b>Announcement</b></div></td>
+<td class="question-requestText-td question-response-td monospaced "
+    
+    >
+        <div class="question-response"
+              data-response-type="TEXT"
+              data-question-id="851828"
+              data-is-announcement="true"
+              data-announcement-response-text="&lt;code style=&quot;font-family: monospace;&quot;&gt;All&amp;nbsp;subscripts&amp;nbsp;and&amp;nbsp;superscripts&amp;nbsp;will&amp;nbsp;appear&amp;nbsp;with&amp;nbsp;integers&amp;nbsp;with&amp;nbsp;the&amp;nbsp;exact&amp;nbsp;format&amp;nbsp;&amp;quot;X_{Y}&amp;quot;&amp;nbsp;or&amp;nbsp;&amp;quot;X^{Y}&amp;quot;&amp;nbsp;and&amp;nbsp;they&amp;nbsp;will&amp;nbsp;not&amp;nbsp;be&amp;nbsp;nested.&amp;nbsp;In&amp;nbsp;addition,&amp;nbsp;every&amp;nbsp;digit&amp;nbsp;is&amp;nbsp;surrounded&amp;nbsp;by&amp;nbsp;other&amp;nbsp;digits,&amp;nbsp;letters&amp;nbsp;or&amp;nbsp;spaces,&amp;nbsp;with&amp;nbsp;the&amp;nbsp;subscripts/superscripts&amp;nbsp;being&amp;nbsp;the&amp;nbsp;only&amp;nbsp;exception&amp;nbsp;to&amp;nbsp;this.&amp;nbsp;Numbers&amp;nbsp;won&#39;t&amp;nbsp;have&amp;nbsp;leading&amp;nbsp;zeros.&lt;/code&gt;"
+              data-is-contest-quick-answer="false">Problem B. Bad LaTeX<br>*****<br><code style="font-family: monospace;">All&nbsp;subscripts&nbsp;and&nbsp;superscripts&nbsp;will&nbsp;appear&nbsp;with&nbsp;integers&nbsp;with&nbsp;the&nbsp;exact&nbsp;format&nbsp;&quot;X_{Y}&quot;&nbsp;or&nbsp;&quot;X^{Y}&quot;&nbsp;and&nbsp;they&nbsp;will&nbsp;not&nbsp;be&nbsp;nested.&nbsp;In&nbsp;addition,&nbsp;every&nbsp;digit&nbsp;is&nbsp;surrounded&nbsp;by&nbsp;other&nbsp;digits,&nbsp;letters&nbsp;or&nbsp;spaces,&nbsp;with&nbsp;the&nbsp;subscripts/superscripts&nbsp;being&nbsp;the&nbsp;only&nbsp;exception&nbsp;to&nbsp;this.&nbsp;Numbers&nbsp;won't&nbsp;have&nbsp;leading&nbsp;zeros.</code></div>
+</td>
+        </tr>
+            </table>
+            </div>
+        </div>
+    <script type="text/javascript">
+        $(document).ready(function () {
+                // Create new ':containsIgnoreCase' selector for search
+                jQuery.expr[':'].containsIgnoreCase = function(a, i, m) {
+                    return jQuery(a).text().toUpperCase()
+                            .indexOf(m[3].toUpperCase()) >= 0;
+                };
+
+                if (window.updateDatatableFilter == undefined) {
+                    window.updateDatatableFilter = function(i) {
+                        var parent = $(i).parent().parent().parent().parent();
+                        $("tr.no-items", parent).remove();
+                        $("tr", parent).hide().removeClass('visible');
+                        var text = $(i).val();
+                        if (text) {
+                            $("tr" + ":containsIgnoreCase('" + text + "')", parent).show().addClass('visible');
+                        } else {
+                            parent.find(".rowCount").text("");
+                            $("tr", parent).show().addClass('visible');
+                        }
+
+                        var found = false;
+                        var visibleRowCount = 0;
+                        $("tr", parent).each(function () {
+                            if (!found) {
+                                if ($(this).find("th").size() > 0) {
+                                    $(this).show().addClass('visible');
+                                    found = true;
+                                }
+                            }
+                            if ($(this).hasClass('visible')) {
+                                visibleRowCount++;
+                            }
+                        });
+                        if (text) {
+                            parent.find(".rowCount").text("Matches: " + (visibleRowCount - (found ? 1 : 0)));
+                        }
+                        if (visibleRowCount == (found ? 1 : 0)) {
+                            $("<tr class='no-items visible'><td style=\"text-align:left;\"colspan=\"32\">No items<\/td><\/tr>").appendTo($(parent).find('table'));
+                        }
+                        $(parent).find("tr td").removeClass("dark");
+                        $(parent).find("tr.visible:odd td").addClass("dark");
+                    }
+
+                    $(".datatable .closed").click(function () {
+                        var parent = $(this).parent();
+                        $(this).hide();
+                        $(".filter", parent).fadeIn(function () {
+                            $("input", parent).val("").focus().css("border", "1px solid #aaa");
+                        });
+                    });
+
+                    $(".datatable .opened").click(function () {
+                        var parent = $(this).parent().parent();
+                        $(".filter", parent).fadeOut(function () {
+                            $(".closed", parent).show();
+                            $("input", parent).val("").each(function () {
+                                window.updateDatatableFilter(this);
+                            });
+                        });
+                    });
+
+                    $(".datatable .filter input").keyup(function(e) {
+                        window.updateDatatableFilter(this);
+                        e.preventDefault();
+                        e.stopPropagation();
+                    });
+
+                    $(".datatable table").each(function () {
+                        var found = false;
+                        $("tr", this).each(function () {
+                            if (!found && $(this).find("th").size() == 0) {
+                                found = true;
+                            }
+                        });
+                        if (!found) {
+                            $("<tr class='no-items visible'><td style=\"text-align:left;\"colspan=\"32\">No items<\/td><\/tr>").appendTo(this);
+                        }
+                    });
+
+                    // Applies styles to datatables.
+                    $(".datatable").each(function () {
+                        $(this).find("tr:first th").addClass("top");
+                        $(this).find("tr:last td").addClass("bottom");
+                        $(this).find("tr:odd td").addClass("dark");
+                        $(this).find("tr td:first-child, tr th:first-child").addClass("left");
+                        $(this).find("tr td:last-child, tr th:last-child").addClass("right");
+                    });
+
+                    $(".datatable table.tablesorter").each(function () {
+                        $(this).bind("sortEnd", function () {
+                            $(".datatable").each(function () {
+                                $(this).find("th, td")
+                                    .removeClass("top").removeClass("bottom")
+                                    .removeClass("left").removeClass("right")
+                                    .removeClass("dark");
+                                $(this).find("tr:first th").addClass("top");
+                                $(this).find("tr:last td").addClass("bottom");
+                                $(this).find("tr:odd td").addClass("dark");
+                                $(this).find("tr td:first-child, tr th:first-child").addClass("left");
+                                $(this).find("tr td:last-child, tr th:last-child").addClass("right");
+                            });
+                        });
+                    });
+                }
+        });
+    </script>
+
+<script type="text/javascript">
+    function toggleQuestionHide() {
+        const $this = $(this);
+        var hidden = $this.hasClass("icon-eye-open"); // Currently shown, going to be hidden
+        var isAnnouncement = $this.attr("data-is-announcement");
+        var questionId = $this.attr("data-question-id");
+
+        var row = $this.parent().parent();
+
+        if (confirm(hidden ? "Are you sure you want to hide problem question?" : "Are you sure you want to show problem question?")) {
+            $.post("/data/changeProblemQuestionOrAnnouncementDataPage", {
+                action: "changeHiddenForQuestion",
+                contestId: 106495,
+                hidden: hidden,
+                isAnnouncement: isAnnouncement,
+                questionId: questionId
+            }, function (data) {
+                if (data["success"] === "true") {
+                    if (hidden) {
+                        row.addClass("highlighted-row");
+                        $this.removeClass("icon-eye-open").addClass("icon-eye-close").attr("title", "show");
+                    } else {
+                        row.removeClass("highlighted-row");
+                        $this.addClass("icon-eye-open").removeClass("icon-eye-close").attr("title", "hide");
+                    }
+
+                    Codeforces.showMessage(hidden ? "Problem question is hidden for all users" : "Problem question is visible for all users");
+                } else {
+                    Codeforces.showMessage(data["message"]);
+                }
+            }, "json");
+        }
+
+        return false;
+    }
+
+    function toggleQuestionBroadcast() {
+        var broadcast = $(this).attr("checked");
+        var questionId = $(this).attr("data-question-id");
+
+        if (confirm(broadcast ? "Are you sure you want to broadcast problem question?" : "Are you sure you don't want to broadcast problem question?")) {
+            $.post("/data/changeProblemQuestionOrAnnouncementDataPage", {
+                action: "changeBroadcastForQuestion",
+                contestId: 106495,
+                broadcast: broadcast,
+                questionId: questionId
+            }, function (data) {
+                if (data["success"] === "true") {
+                    Codeforces.reload();
+                    //Codeforces.showMessage(broadcast ? "Problem question is broadcasted" : "Problem question isn't broadcasted");
+                } else {
+                    Codeforces.showMessage(data["message"]);
+                }
+            }, "json");
+        } else {
+            if (broadcast) {
+                $(this).removeAttr("checked");
+            } else {
+                $(this).attr("checked", "true");
+            }
+        }
+
+        return false;
+    }
+
+    $(function () {
+        $(".hide-question").click(toggleQuestionHide);
+        $(".broadcast-question").change(toggleQuestionBroadcast);
+
+        $(".mute-user").click(function () {
+            const handle = $(this).attr("data-handle");
+            const problemQuestionId = $(this).attr("data-problemQuestionId");
+            Codeforces.confirm("Are you sure you want to mute the user '30f8f81dba64e' for several hours?".replace("30f8f81dba64e", handle),
+                function () {
+                    $.post("/data/answerProblemQuestion", {
+                        action: "muteUser", problemQuestionId: problemQuestionId
+                    }, function (response) {
+                        if (response["success"] === "true") {
+                            Codeforces.showMessage("User '30f8f81dba64e' has been muted in questions.".replace("30f8f81dba64e", handle));
+                        }
+                    }, "json");
+                }, function () {
+                });
+            return false;
+        });
+    });
+</script>
+
+<div class="ask-question-box" style="display:none;">
+<h5>Ask a question</h5>
+<hr/>
+<form method="post" action=""><input type='hidden' name='csrf_token' value='redacted'/>
+    <input type="hidden" name="action" value="questionSubmitted"/>
+
+    <table class="table-form" style="width: 45em;">
+        <tr>
+            <td class="field-name">Problem:</td>
+            <td>
+                <select style="width: 25em;" name="submittedProblemIndex">
+                <option value="">Choose problem</option>
+                    <option value="A" >A - Anxiety at the restaurant</option>
+                    <option value="B" >B - Bad LaTeX</option>
+                    <option value="C" >C - Cactus Simple Path Queries</option>
+                    <option value="D" >D - Door 1</option>
+                    <option value="E" >E - Erasmus Valthron</option>
+                    <option value="F" >F - F(x,l,r)</option>
+                    <option value="G" >G - Gerald the mudcrab</option>
+                    <option value="H" >H - Hidden Symmetry of Valdris</option>
+                    <option value="I" >I - Inner Product</option>
+                    <option value="J" >J - Just the right enchantment</option>
+                    <option value="K" >K - Kernel of the Disks</option>
+                    <option value="L" >L - Legendary Sort</option>
+                </select>
+            </td>
+        </tr>
+<tr class="subscription-row">
+     <td>&nbsp;</td>
+     <td>
+         <div class="shiftUp error__submittedProblemIndex">
+             <span class="error for__submittedProblemIndex " style="display: none;">&nbsp;</span>
+             <span class="notice for__submittedProblemIndex ">&nbsp;</span>
+         </div>
+     </td>
+</tr>
+
+        <tr>
+            <td class="field-name">Question:</td>
+            <td>
+                <textarea name="question" style="width: calc(100% - 1rem); height: 15em; margin-bottom: 2px;" class="monospaced"></textarea>
+            </td>
+        </tr>
+<tr class="subscription-row">
+     <td>&nbsp;</td>
+     <td>
+         <div class="shiftUp error__question">
+             <span class="error for__question " style="display: none;">&nbsp;</span>
+             <span class="notice for__question ">At most 1000 characters&nbsp;</span>
+         </div>
+     </td>
+</tr>
+
+        <tr>
+            <td colspan="2">
+                <div style="text-align: center;">
+                    <input class="submit" type="submit" value="Send"/>
+                </div>
+            </td>
+        </tr>
+    </table>
+</form>
+</div>
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+$(".broadcast-question").css("font-weight", "bold");
+
+$(".ask-question-link").click(function () {
+    Codeforces.facebox(".ask-question-box", "//codeforces.com/codeforces.org/s/38979");
+    $("#facebox .ask-question-box .submit").click(function () {
+        Codeforces.clearAjaxFormErrors("#facebox .table-form");
+        var question = $("#facebox textarea[name=question]").val();
+        var submittedProblemIndex = $("#facebox select[name=submittedProblemIndex]").val();
+        $.post("/data/newProblemQuestion",
+            { contestId: 106495, question: question, submittedProblemIndex: submittedProblemIndex },
+            function(data) {
+                var invalid = Codeforces.setAjaxFormErrors("#facebox .table-form", data);
+                if (!invalid) {
+                    $.facebox.close();
+                    Codeforces.reload();
+                }
+            },
+            "json"
+        );
+        return false;
+    });
+    return false;
+});
+        });
+    </script>
+
+<div class="add-announcement-box" style="display: none;">
+<h5>Add announcement</h5>
+<hr/>
+<form method="post" action=""><input type='hidden' name='csrf_token' value='redacted'/>
+    <table class="table-form" style="width:45em;">
+        <tr>
+            <td class="field-name">Problem:</td>
+            <td>
+                <select style="width: 25em;" name="submittedProblemIndex">
+                <option value="">Choose problem</option>
+                    <option value="generalAnnouncement" data-problem-name="" >General announcement</option>
+                    <option value="A" data-problem-name="Anxiety at the restaurant" >A - Anxiety at the restaurant</option>
+                    <option value="B" data-problem-name="Bad LaTeX" >B - Bad LaTeX</option>
+                    <option value="C" data-problem-name="Cactus Simple Path Queries" >C - Cactus Simple Path Queries</option>
+                    <option value="D" data-problem-name="Door 1" >D - Door 1</option>
+                    <option value="E" data-problem-name="Erasmus Valthron" >E - Erasmus Valthron</option>
+                    <option value="F" data-problem-name="F(x,l,r)" >F - F(x,l,r)</option>
+                    <option value="G" data-problem-name="Gerald the mudcrab" >G - Gerald the mudcrab</option>
+                    <option value="H" data-problem-name="Hidden Symmetry of Valdris" >H - Hidden Symmetry of Valdris</option>
+                    <option value="I" data-problem-name="Inner Product" >I - Inner Product</option>
+                    <option value="J" data-problem-name="Just the right enchantment" >J - Just the right enchantment</option>
+                    <option value="K" data-problem-name="Kernel of the Disks" >K - Kernel of the Disks</option>
+                    <option value="L" data-problem-name="Legendary Sort" >L - Legendary Sort</option>
+                </select>
+            </td>
+        </tr>
+<tr class="subscription-row">
+     <td>&nbsp;</td>
+     <td>
+         <div class="shiftUp error__submittedProblemIndex">
+             <span class="error for__submittedProblemIndex " style="display: none;">&nbsp;</span>
+             <span class="notice for__submittedProblemIndex ">&nbsp;</span>
+         </div>
+     </td>
+</tr>
+
+        <tr style="display: none; font-size: 0.7em;">
+            <td>&nbsp;</td>
+            <td>
+                <input type="checkbox" checked="checked" name="announceInPairContest"/>
+                <span class="notice pairProblemNotice" style="display: none; position: relative; top: -2px;">Add a copy of announcement for problem <span class="pairProblem"></span></span>
+                <span class="notice pairContestNotice" style="display: none; position: relative; top: -2px;">Add a copy of announcement for contest <span class="pairContest"></span></span>
+            </td>
+        </tr>
+<tr class="subscription-row">
+     <td>&nbsp;</td>
+     <td>
+         <div class="shiftUp error__announceInPairContest">
+             <span class="error for__announceInPairContest " style="display: none;">&nbsp;</span>
+             <span class="notice for__announceInPairContest ">&nbsp;</span>
+         </div>
+     </td>
+</tr>
+
+        <tr class="subscription-row">
+            <td>&nbsp;</td>
+            <td>
+                <span class="notice shiftUp" style="word-break: break-word;">Fields below will be interpreted as plain text.</span>
+            </td>
+        </tr>
+
+        <tr>
+            <td class="field-name">English text:</td>
+            <td>
+                <textarea name="englishText" class="bottom-space-small monospaced" style="width: 80%; height: 10em;"></textarea>
+            </td>
+        </tr>
+<tr class="subscription-row">
+     <td>&nbsp;</td>
+     <td>
+         <div class="shiftUp error__englishText">
+             <span class="error for__englishText " style="display: none;">&nbsp;</span>
+             <span class="notice for__englishText ">&nbsp;</span>
+         </div>
+     </td>
+</tr>
+
+        <tr>
+            <td class="field-name">Russian text:</td>
+            <td>
+                <textarea name="russianText" class="bottom-space-small monospaced" style="width: 80%; height: 10em;"></textarea>
+            </td>
+        </tr>
+<tr class="subscription-row">
+     <td>&nbsp;</td>
+     <td>
+         <div class="shiftUp error__russianText">
+             <span class="error for__russianText " style="display: none;">&nbsp;</span>
+             <span class="notice for__russianText ">&nbsp;</span>
+         </div>
+     </td>
+</tr>
+
+        <tr>
+            <td class="field-name">Target user:</td>
+            <td>
+                <input class="targetUserHandle" name="targetUserHandle" style="width: 15em;"/>
+            </td>
+        </tr>
+<tr class="subscription-row">
+     <td>&nbsp;</td>
+     <td>
+         <div class="shiftUp error__targetUserHandle">
+             <span class="error for__targetUserHandle " style="display: none;">&nbsp;</span>
+             <span class="notice for__targetUserHandle ">Leave blank if you want to announce all participants&nbsp;</span>
+         </div>
+     </td>
+</tr>
+
+        <tr>
+            <td colspan="2">
+                <div style="text-align: center;">
+                    <input class="submit" type="submit" value="Send"/>
+                </div>
+            </td>
+        </tr>
+    </table>
+</form>
+</div>
+
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+        });
+    </script>
+
+    </div>
+                </div>
+        </div>
+            <br style="clear: both;"/>
+            <div id="footer">
+                <div><a href="https://codeforces.com/">Codeforces</a> (c) Copyright 2010-2026 Mike Mirzayanov</div>
+                <div>The only programming contests Web 2.0 platform</div>
+                    <div>Server time: <span class="format-timewithseconds" data-locale="en">Nov/02/2026 18:35:51</span> (k3).</div>
+                    <div>Desktop version, switch to <a rel="nofollow" class="switchToMobile" href="?mobile=true">mobile version</a>.</div>
+                <div class="smaller">
+                    <a href="/privacy">Privacy Policy</a>
+                    |
+                    <a href="/terms">Terms and Conditions</a>
+                </div>
+
+                    <div style="margin-top: 25px;">
+                        Supported by
+                    </div>
+                        <div style="text-align: center; margin-top: 8px;">
+                            <a href="https://telegram.org/"><img style="width: 60px;" src="../../../../_assets/3d/3d02c5bc9aecc36ca33553ba8cd5431fd6a3c60a.png" alt="Telegram" title="Telegram"/></a>
+                        </div>
+            </div>
+        <script type="text/javascript">
+            $(function() {
+                $(".switchToMobile").click(function() {
+                    Codeforces.redirect(Codeforces.updateUrlParameter(document.location.href, "mobile", "true"));
+                    return false;
+                });
+                $(".switchToDesktop").click(function() {
+                    Codeforces.redirect(Codeforces.updateUrlParameter(document.location.href, "mobile", "false"));
+                    return false;
+                });
+            });
+        </script>
+    <script type="text/javascript">
+        $(document).ready(function () {
+            if ($(window).width() < 1600) {
+                $('.button-up').css('width', '30px').css('line-height', '30px').css('font-size', '20px');
+            }
+
+            if ($(window).width() >= 1200) {
+                $ (window).scroll (function () {
+                    if ($ (this).scrollTop () > 100) {
+                        $ ('.button-up').fadeIn();
+                    } else {
+                        $ ('.button-up').fadeOut();
+                    }
+                });
+
+                $('.button-up').click(function () {
+                    $('body,html').animate({
+                        scrollTop: 0
+                    }, 500);
+                    return false;
+                });
+
+                $('.button-up').hover(function () {
+                    $(this).animate({
+                        'opacity':'1'
+                    }).css({'background-color':'#e7ebf0','color':'#6a86a4'});
+                }, function () {
+                    $(this).animate({
+                        'opacity':'0.7'
+                    }).css({'background':'none','color':'#d3dbe4'});;
+                });
+            }
+
+            Codeforces.focusOnError();
+
+            Codeforces.setCopiedToClipboardText("Copied to clipboard");
+            Codeforces.listenCopyable();
+        });
+    </script>
+    <div class="userListsFacebox" style="display:none;">
+        <div style="padding: 0.5em; width: 600px; max-height: 200px; overflow-y: auto">
+<div class="datatable"
+     
+     style="background-color: #E1E1E1; padding-bottom: 3px;">
+            <div class="lt">&nbsp;</div>
+            <div class="rt">&nbsp;</div>
+            <div class="lb">&nbsp;</div>
+            <div class="rb">&nbsp;</div>
+
+            <div style="padding: 4px 0 0 6px;font-size:1.4rem;position:relative;">
+                User lists
+
+                <div style="position:absolute;right:0.25em;top:0.35em;">
+                    <span style="padding:0;position:relative;bottom:2px;" class="rowCount"></span>
+
+                    <img class="closed" src="../../../../_assets/2a/2a5d4397819fd346c935b612cd6c1ccdd1a29e7e.png"/>
+
+                    <span class="filter" style="display:none;">
+                        <img class="opened" src="../../../../_assets/3f/3f01f264cfb92c613d24923c77bc5eba6e411496.png"/>
+                        <input style="padding:0 0 0 20px;position:relative;bottom:2px;border:1px solid #aaa;height:17px;font-size:1.3rem;"/>
+                    </span>
+                </div>
+            </div>
+            <div style="background-color: white;margin:0.3em 3px 0 3px;position:relative;">
+            <div class="ilt">&nbsp;</div>
+            <div class="irt">&nbsp;</div>
+            <table class="">
+                <thead>
+                <tr>
+                    <th>Name</th>
+                </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+            </div>
+        </div>
+    <script type="text/javascript">
+        $(document).ready(function () {
+                // Create new ':containsIgnoreCase' selector for search
+                jQuery.expr[':'].containsIgnoreCase = function(a, i, m) {
+                    return jQuery(a).text().toUpperCase()
+                            .indexOf(m[3].toUpperCase()) >= 0;
+                };
+
+                if (window.updateDatatableFilter == undefined) {
+                    window.updateDatatableFilter = function(i) {
+                        var parent = $(i).parent().parent().parent().parent();
+                        $("tr.no-items", parent).remove();
+                        $("tr", parent).hide().removeClass('visible');
+                        var text = $(i).val();
+                        if (text) {
+                            $("tr" + ":containsIgnoreCase('" + text + "')", parent).show().addClass('visible');
+                        } else {
+                            parent.find(".rowCount").text("");
+                            $("tr", parent).show().addClass('visible');
+                        }
+
+                        var found = false;
+                        var visibleRowCount = 0;
+                        $("tr", parent).each(function () {
+                            if (!found) {
+                                if ($(this).find("th").size() > 0) {
+                                    $(this).show().addClass('visible');
+                                    found = true;
+                                }
+                            }
+                            if ($(this).hasClass('visible')) {
+                                visibleRowCount++;
+                            }
+                        });
+                        if (text) {
+                            parent.find(".rowCount").text("Matches: " + (visibleRowCount - (found ? 1 : 0)));
+                        }
+                        if (visibleRowCount == (found ? 1 : 0)) {
+                            $("<tr class='no-items visible'><td style=\"text-align:left;\"colspan=\"32\">No items<\/td><\/tr>").appendTo($(parent).find('table'));
+                        }
+                        $(parent).find("tr td").removeClass("dark");
+                        $(parent).find("tr.visible:odd td").addClass("dark");
+                    }
+
+                    $(".datatable .closed").click(function () {
+                        var parent = $(this).parent();
+                        $(this).hide();
+                        $(".filter", parent).fadeIn(function () {
+                            $("input", parent).val("").focus().css("border", "1px solid #aaa");
+                        });
+                    });
+
+                    $(".datatable .opened").click(function () {
+                        var parent = $(this).parent().parent();
+                        $(".filter", parent).fadeOut(function () {
+                            $(".closed", parent).show();
+                            $("input", parent).val("").each(function () {
+                                window.updateDatatableFilter(this);
+                            });
+                        });
+                    });
+
+                    $(".datatable .filter input").keyup(function(e) {
+                        window.updateDatatableFilter(this);
+                        e.preventDefault();
+                        e.stopPropagation();
+                    });
+
+                    $(".datatable table").each(function () {
+                        var found = false;
+                        $("tr", this).each(function () {
+                            if (!found && $(this).find("th").size() == 0) {
+                                found = true;
+                            }
+                        });
+                        if (!found) {
+                            $("<tr class='no-items visible'><td style=\"text-align:left;\"colspan=\"32\">No items<\/td><\/tr>").appendTo(this);
+                        }
+                    });
+
+                    // Applies styles to datatables.
+                    $(".datatable").each(function () {
+                        $(this).find("tr:first th").addClass("top");
+                        $(this).find("tr:last td").addClass("bottom");
+                        $(this).find("tr:odd td").addClass("dark");
+                        $(this).find("tr td:first-child, tr th:first-child").addClass("left");
+                        $(this).find("tr td:last-child, tr th:last-child").addClass("right");
+                    });
+
+                    $(".datatable table.tablesorter").each(function () {
+                        $(this).bind("sortEnd", function () {
+                            $(".datatable").each(function () {
+                                $(this).find("th, td")
+                                    .removeClass("top").removeClass("bottom")
+                                    .removeClass("left").removeClass("right")
+                                    .removeClass("dark");
+                                $(this).find("tr:first th").addClass("top");
+                                $(this).find("tr:last td").addClass("bottom");
+                                $(this).find("tr:odd td").addClass("dark");
+                                $(this).find("tr td:first-child, tr th:first-child").addClass("left");
+                                $(this).find("tr td:last-child, tr th:last-child").addClass("right");
+                            });
+                        });
+                    });
+                }
+        });
+    </script>
+        </div>
+    </div>
+    <script type="application/javascript">
+        $(function() {
+            $(".userListMarker").click(function() {
+                $.post("/data/lists", {action: "findTouched"}, function(json) {
+                    Codeforces.facebox(".userListsFacebox");
+                    var tbody = $("#facebox tbody");
+                    tbody.empty();
+                    for (var i in json) {
+                        tbody.append(
+                            $("<tr></tr>").append(
+                                $("<td></td>").attr("data-readKey", json[i].readKey).text(json[i].name)
+                            )
+                        );
+                    }
+                    Codeforces.updateDatatables();
+                    tbody.find("td").css("cursor", "pointer").click(function() {
+                        document.location = Codeforces.updateUrlParameter(document.location.href, "list", $(this).attr("data-readKey"));
+                    });
+                }, "json");
+            });
+        });
+    </script>
+</div>
+    <script type="application/javascript">
+        if ('serviceWorker' in navigator && 'fetch' in window && 'caches' in window) {
+            navigator.serviceWorker.register('/service-worker-38979.js')
+                .then(function (registration) {
+                    console.log('Service worker registered: ', registration);
+                })
+                .catch(function (error) {
+                    console.log('Registration failed: ', error);
+                });
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a54436224b77ed82',t:'MTc5MzYzMzc1MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a54436224b77ed82',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"316c29dfa3804effb5a91c52a59b5bd0","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
