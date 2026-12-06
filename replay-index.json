@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T11:46:52+00:00",
+ "generated": "2026-12-06T13:06:48+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -97,6 +97,36 @@
    "url": "https://codeforces.com/blog/entry/145458",
    "fetched": "2026-11-23T13:25:06+00:00",
    "sha256_source": "354a05b63e4d300dcd6686c798812b3bdf726e8c306d788e6f3c49e9ad606f32"
+  },
+  {
+   "contest": "aec-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/aec/aec-2023/problemset/20240909-wayback-57abc46b/page.html",
+   "url": "https://contest.ucup.ac/contest/1522?v=1",
+   "fetched": "2026-11-27T19:35:18+00:00",
+   "sha256_source": "3834554600897e117c7bbeee9fb6071b5e4099f2b63a31b762c84773b06a77cf"
+  },
+  {
+   "contest": "aec-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/aec/aec-2023/problemset/20261127-live-0b0572f6/page.html",
+   "url": "https://contest.ucup.ac/contest/1522?v=1",
+   "fetched": "2026-11-27T19:35:16+00:00",
+   "sha256_source": "43f920ca82d8571def1f9ea167bdd1c419a70d0d05a8f1340f0accf3b31a4d1d"
+  },
+  {
+   "contest": "aec-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/aec/aec-2023/problemset/20261129-live-0b0572f6/page.html",
+   "url": "https://contest.ucup.ac/contest/1522?v=1",
+   "fetched": "2026-11-29T14:54:42+00:00",
+   "sha256_source": "bb66ccc94c01a1b1e25307e76432e5015d46ad6196bcfd971bd25038bc1ec52a"
   },
   {
    "contest": "aec-2023",
@@ -943,16 +973,6 @@
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/awc/awc-2024/standings/20261115-live-9d36d4fb/page.html",
-   "url": "https://wc.indiaicpc.in/?page_id=683",
-   "fetched": "2026-11-16T05:46:45+00:00",
-   "sha256_source": "5d78f835fe98e1bcd6c972834fa8af35a6d7ba8a598fcf66589126f1b08b3665"
-  },
-  {
-   "contest": "awc-2024",
-   "artifact": "standings",
-   "shard": 3,
-   "repo": "replay-3",
    "path": "a/awc/awc-2024/standings/20261116-live-dba285cc/page.html",
    "url": "https://icpcasiawest.vercel.app/results?session=1f1672dc-34bd-4bb1-8e58-a751ba2ff12c",
    "fetched": "2026-11-16T16:16:25+00:00",
@@ -977,16 +997,6 @@
    "url": "https://wc.indiaicpc.in/?page_id=647",
    "fetched": "2026-11-16T05:47:01+00:00",
    "sha256_source": "e925730f8ba1c20ff018ded70956fa81dec31a13d86e504b0c7e59441eb614b1"
-  },
-  {
-   "contest": "awc-2024",
-   "artifact": "teams",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/awc/awc-2024/teams/20261115-live-fa1c0bdd/page.html",
-   "url": "https://wc.indiaicpc.in/?page_id=647",
-   "fetched": "2026-11-16T05:46:48+00:00",
-   "sha256_source": "5d78f835fe98e1bcd6c972834fa8af35a6d7ba8a598fcf66589126f1b08b3665"
   },
   {
    "contest": "awc-2025",
@@ -3284,23 +3294,13 @@
   },
   {
    "contest": "dhaka-2023",
-   "artifact": "scoreboard",
+   "artifact": "problemset",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/dhaka/dhaka-2023/scoreboard/20250325-wayback-232ceae7/page.html",
-   "url": "https://bapsoj.org/contests/icpc-dhaka-regional-site-2023/standings",
-   "fetched": "2026-12-04T23:54:13+00:00",
-   "sha256_source": "2f679d9144c81480835f7b3b9baef12ee5ea90d598c9e5570e2fd58274e4942c"
-  },
-  {
-   "contest": "dhaka-2023",
-   "artifact": "scoreboard",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/dhaka/dhaka-2023/scoreboard/20261205-live-e4de8349/page.html",
-   "url": "https://bapsoj.org/contests/icpc-dhaka-regional-site-2023/standings",
-   "fetched": "2026-12-04T23:53:43+00:00",
-   "sha256_source": "23c48bdaad76635aa6a731160e06b258d26c55bf778bfe86526f29a0e5dcb0b0"
+   "path": "a/dhaka/dhaka-2023/problemset/20261122-live-f7ba859a/page.html",
+   "url": "https://bapsoj.org/contests/icpc-dhaka-regional-site-2023",
+   "fetched": "2026-11-23T04:04:45+00:00",
+   "sha256_source": "59b5c58778dbe6dbcf68d95ee99d604f3b9cd04c12a0774f450df569e5eb2df5"
   },
   {
    "contest": "dhaka-2023",
@@ -4524,6 +4524,16 @@
   },
   {
    "contest": "gny-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gny/gny-2023/problemset/20261122-live-efbfb374/problems.shtml",
+   "url": "http://acmgnyr.org/year2023/problems.shtml",
+   "fetched": "2026-11-23T04:04:45+00:00",
+   "sha256_source": "0158176c99b0fa1a3d4532fe4798da346a996e9042878be59a998c2e230c29d5"
+  },
+  {
+   "contest": "gny-2023",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -5202,6 +5212,16 @@
    "url": "https://icpc.global/regionals/finder/Jakarta-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "40f9a28c761c5e77d0d0a44090fa28e75157d8233c3e51eca45abd91884b0620"
+  },
+  {
+   "contest": "jakarta-2025",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/jakarta/jakarta-2025/problemset/20261122-live-cb378751/page.html",
+   "url": "https://tlx.toki.id/problems/icpc-jakarta-2025",
+   "fetched": "2026-11-23T04:04:45+00:00",
+   "sha256_source": "79be6f7b3b48e7770db1f41f9c81fb1ff6c16a5f28495c6f954a3557ce585146"
   },
   {
    "contest": "jakarta-2025",
@@ -6326,16 +6346,6 @@
   },
   {
    "contest": "kyrgyzstan-2023",
-   "artifact": "scoreboard",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/kyrgyzstan/kyrgyzstan-2023/scoreboard/20261122-live-bee05cad/page.html",
-   "url": "https://olymp.krsu.kg/conteststandings/15968",
-   "fetched": "2026-11-22T12:49:11+00:00",
-   "sha256_source": "9e39a2637a1b08e8b344c5ffeea55cb8c0fa8501709d6a0a93c9ca04ed3db8be"
-  },
-  {
-   "contest": "kyrgyzstan-2023",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -6343,26 +6353,6 @@
    "url": "https://icpc.global/regionals/finder/Kyrgyzstan-Regional-2024/standings",
    "fetched": "2026-04-26",
    "sha256_source": "66132389373255523ab0e1ec3a638261e4edcfdfc7c4f0d01d4d5fe227a57406"
-  },
-  {
-   "contest": "kyrgyzstan-2024",
-   "artifact": "scoreboard",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/kyrgyzstan/kyrgyzstan-2024/scoreboard/20260716-wayback-e74704fa/page.html",
-   "url": "https://olymp.krsu.kg/conteststandings/16214",
-   "fetched": "2026-11-16T04:32:18+00:00",
-   "sha256_source": "dab169f964887b353f8964d71bf6fed17aaff92e37d215527008836caa1184fd"
-  },
-  {
-   "contest": "kyrgyzstan-2024",
-   "artifact": "standings",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/kyrgyzstan/kyrgyzstan-2024/standings/20261122-live-5144adaa/page.html",
-   "url": "https://olymp.krsu.edu.kg/conteststandings/16214",
-   "fetched": "2026-11-22T12:49:14+00:00",
-   "sha256_source": "9e39a2637a1b08e8b344c5ffeea55cb8c0fa8501709d6a0a93c9ca04ed3db8be"
   },
   {
    "contest": "kyrgyzstan-2024",
@@ -6393,26 +6383,6 @@
    "url": "https://codeforces.com/gym/106169/standings",
    "fetched": "2026-09-01T14:59:32+00:00",
    "sha256_source": "1614835cb77947767ff7ae6c3032bbce5fd2b67b54f110e6d193db42dccf3532"
-  },
-  {
-   "contest": "kyrgyzstan-2025",
-   "artifact": "scoreboard",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/kyrgyzstan/kyrgyzstan-2025/scoreboard/20261122-live-0de948f3/page.html",
-   "url": "https://olymp.krsu.kg/conteststandings/16406",
-   "fetched": "2026-11-22T12:49:12+00:00",
-   "sha256_source": "9e39a2637a1b08e8b344c5ffeea55cb8c0fa8501709d6a0a93c9ca04ed3db8be"
-  },
-  {
-   "contest": "kyrgyzstan-2025",
-   "artifact": "standings",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/kyrgyzstan/kyrgyzstan-2025/standings/20261122-live-687f241d/page.html",
-   "url": "https://olymp.krsu.edu.kg/conteststandings/16406",
-   "fetched": "2026-11-22T12:49:14+00:00",
-   "sha256_source": "9e39a2637a1b08e8b344c5ffeea55cb8c0fa8501709d6a0a93c9ca04ed3db8be"
   },
   {
    "contest": "kyrgyzstan-2025",
@@ -14103,6 +14073,16 @@
   },
   {
    "contest": "vietnam-national-2023",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/vietnam-national/vietnam-national-2023/problemset/20240428-wayback-244acf92/page.html",
+   "url": "https://oj.vnoi.info/contest/icpc23_national",
+   "fetched": "2026-11-23T13:24:17+00:00",
+   "sha256_source": "735bc895a56ee18853212d6ff557a76cfd39838aa9e038aa1f0a6d75b427fc5e"
+  },
+  {
+   "contest": "vietnam-national-2023",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -14130,6 +14110,16 @@
    "url": "https://icpc.global/regionals/finder/vietnam-national-2024/standings",
    "fetched": "2026-11-23",
    "sha256_source": "7792b6c5a726fc8beb66ee6d8412aebc972a8d22c2ac964557d8655cb89e5c91"
+  },
+  {
+   "contest": "vietnam-national-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/vietnam-national/vietnam-national-2024/problemset/20250303-wayback-ed26b912/page.html",
+   "url": "https://oj.vnoi.info/contest/icpc24_national",
+   "fetched": "2026-11-23T13:24:12+00:00",
+   "sha256_source": "36a2b8265051937715c2277968496aecdc2e2d71049faf526be5b1d8d64b1511"
   },
   {
    "contest": "vietnam-national-2024",
@@ -14380,6 +14370,16 @@
    "url": "https://icpc.global/regionals/finder/Belarus-Regional-2026/standings",
    "fetched": "2026-04-26",
    "sha256_source": "7f721f4505a1e1d8e7bba8bb4a58d4bde31c86137e6c3cb2e6200cd1aa7cb1a9"
+  },
+  {
+   "contest": "west-neerc-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/west-neerc/west-neerc-2026/problemset/20261116-live-5faf1426/page.html",
+   "url": "https://acm.bsu.by/contests/300/problems/",
+   "fetched": "2026-11-16T19:08:38+00:00",
+   "sha256_source": "2fc09b74401d182235ea61ddb611203ff1c3483b872e04a28eb27d7766f932e4"
   },
   {
    "contest": "west-neerc-2026",
