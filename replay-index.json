@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:09:26+00:00",
+ "generated": "2026-12-08T23:43:45+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -2369,61 +2369,61 @@
    "sha256_source": "d87baf6fbb7ffbcecd39fec77b16e8e320fc4f56487f28ab2b70342e93fde832"
   },
   {
-   "contest": "caribbean-national-2023",
+   "contest": "caribbean-qualifier-2023",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/caribbean-national/caribbean-national-2023/scoreboard/20250623-wayback-ff100d02/page.html",
+   "path": "a/caribbean-qualifier/caribbean-qualifier-2023/scoreboard/20250623-wayback-ff100d02/page.html",
    "url": "https://matcomgrader.com/contest/standing/6269",
    "fetched": "2026-12-08T16:04:21+00:00",
    "sha256_source": "f76796cbe958e20f2fd612da65be2885bb59467c861377ce275dad4c028f92c5"
   },
   {
-   "contest": "caribbean-national-2023",
+   "contest": "caribbean-qualifier-2023",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/caribbean-national/caribbean-national-2023/scoreboard/20261208-live-1031d70e/page.html",
+   "path": "a/caribbean-qualifier/caribbean-qualifier-2023/scoreboard/20261208-live-1031d70e/page.html",
    "url": "https://matcomgrader.com/contest/standing/6269",
    "fetched": "2026-12-08T16:03:41+00:00",
    "sha256_source": "0c2f9b7219d141da8adf31918e1c6d4a1746828778a787db11a2f7d2679faac8"
   },
   {
-   "contest": "caribbean-national-2024",
+   "contest": "caribbean-qualifier-2024",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/caribbean-national/caribbean-national-2024/scoreboard/20250623-wayback-782e39bb/page.html",
+   "path": "a/caribbean-qualifier/caribbean-qualifier-2024/scoreboard/20250623-wayback-782e39bb/page.html",
    "url": "https://matcomgrader.com/contest/standing/6273",
    "fetched": "2026-12-08T16:04:26+00:00",
    "sha256_source": "28e063cba1331b7eb61ba8df5b0e3580f3832055b635729f9dd6f473f26f13b0"
   },
   {
-   "contest": "caribbean-national-2024",
+   "contest": "caribbean-qualifier-2024",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/caribbean-national/caribbean-national-2024/scoreboard/20261208-live-0a614d87/page.html",
+   "path": "a/caribbean-qualifier/caribbean-qualifier-2024/scoreboard/20261208-live-0a614d87/page.html",
    "url": "https://matcomgrader.com/contest/standing/6273",
    "fetched": "2026-12-08T16:04:12+00:00",
    "sha256_source": "35941dc494798849cb6ae869c77525bde346836ba9f74c2618926d16ff43b1f9"
   },
   {
-   "contest": "caribbean-national-2025",
+   "contest": "caribbean-qualifier-2025",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/caribbean-national/caribbean-national-2025/scoreboard/20261208-live-db0d0b63/page.html",
+   "path": "a/caribbean-qualifier/caribbean-qualifier-2025/scoreboard/20261208-live-db0d0b63/page.html",
    "url": "https://matcomgrader.com/contest/standing/6276",
    "fetched": "2026-12-08T16:04:23+00:00",
    "sha256_source": "2a1f0f1c68b712b3cde9d27a9c441953c5fb7f66d8e80b36968bb91721a8837d"
   },
   {
-   "contest": "caribbean-national-2026",
+   "contest": "caribbean-qualifier-2026",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/caribbean-national/caribbean-national-2026/scoreboard/20261208-live-8332f10c/page.html",
+   "path": "a/caribbean-qualifier/caribbean-qualifier-2026/scoreboard/20261208-live-8332f10c/page.html",
    "url": "https://matcomgrader.com/contest/standing/6280",
    "fetched": "2026-12-08T16:04:25+00:00",
    "sha256_source": "2440aff49b174a2db7e3bb0d6d852a3aa79d3a174c67835189c451d52f5591e7"
