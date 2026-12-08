@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:29:21+00:00",
+ "generated": "2026-12-08T17:27:42+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -1293,6 +1293,16 @@
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
+   "path": "a/bapc-prelims/bapc-prelims-2023/scoreboard/20231203-wayback-15176a17/index.html",
+   "url": "https://2023.bapc.eu/static/prelim_scoreboard/index.html",
+   "fetched": "2026-09-01T12:01:18+00:00",
+   "sha256_source": "d65fabbc6be16f7f84cc28d8d90ef7488d436b5aea03dfa6642d8df53acc56ab"
+  },
+  {
+   "contest": "bapc-prelims-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
    "path": "a/bapc-prelims/bapc-prelims-2023/scoreboard/2026-09-01-live-4b050c49/index.html",
    "url": "https://2023.bapc.eu/static/prelim_scoreboard/index.html",
    "fetched": "2026-09-01T07:53:12+00:00",
@@ -1347,6 +1357,16 @@
    "url": "https://icpc.global/regionals/finder/BAPC-Preliminaries-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "11e4245bcc845f7473af6add2c7ed918b0c0b6dad619d684504ce61067a03483"
+  },
+  {
+   "contest": "bapc-prelims-2024",
+   "artifact": "web",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/bapc-prelims/bapc-prelims-2024/web/20241015-wayback-0939b3ce/page.html",
+   "url": "https://2024.bapc.eu/",
+   "fetched": "2026-12-08T16:46:58+00:00",
+   "sha256_source": "a2e607ef220149d643660b1bbc7af09a5694c986f81415de19e6ceec86dd395c"
   },
   {
    "contest": "bapc-prelims-2025",
@@ -1687,6 +1707,16 @@
    "url": "https://2026.bapc.eu/teams/",
    "fetched": "2026-11-16T05:48:11+00:00",
    "sha256_source": "26ce11d0eca7ce8cc6be57ac612667a2013de4ad26811a65e8cf91133a376cb5"
+  },
+  {
+   "contest": "bolivia-national-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/bolivia-national/bolivia-national-2023/scoreboard/20231208-wayback-a460994e/page.html",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2023/",
+   "fetched": "2026-11-23T13:22:07+00:00",
+   "sha256_source": "1de395d95d21192a72a9d9865e09644db62f4a81dc26269b3266851580a894de"
   },
   {
    "contest": "bolivia-national-2023",
@@ -2147,6 +2177,16 @@
    "url": "https://scorelatam.naquadah.com.br/latam-2023/",
    "fetched": "2026-09-01T12:08:12+00:00",
    "sha256_source": "2edc69946c9d454a1978078ed9e7e51d8b7b1649a87372cf5e06de3df8e0f967"
+  },
+  {
+   "contest": "brazil-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/brazil/brazil-2023/scoreboard/20231208-wayback-a460994e/page.html",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2023/",
+   "fetched": "2026-09-04T14:06:17+00:00",
+   "sha256_source": "1de395d95d21192a72a9d9865e09644db62f4a81dc26269b3266851580a894de"
   },
   {
    "contest": "brazil-2023",
@@ -8621,6 +8661,16 @@
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
+   "path": "a/nwerc/nwerc-2023/scoreboard/20240413-wayback-5117466d/page.html",
+   "url": "https://chipcie.wisv.ch/archive/2023/nwerc/scoreboard/",
+   "fetched": "2026-09-01T15:41:28+00:00",
+   "sha256_source": "453c78219e877c04ccc42cee8013c2e651c9835c1eae43180780632b0fbd729b"
+  },
+  {
+   "contest": "nwerc-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
    "path": "a/nwerc/nwerc-2023/scoreboard/20250718-wayback-025eb4e6/scoreboard.html",
    "url": "https://2023.nwerc.eu/main/scoreboard.html",
    "fetched": "2026-11-16T05:46:40+00:00",
@@ -10307,6 +10357,16 @@
    "url": "http://acm.ro/results.htm",
    "fetched": "2026-04-15T09:49:05Z",
    "sha256_source": "81e5619b90fb386d51917099f3b5fe0b45ed12f14c59201399bb11c0b4e41714"
+  },
+  {
+   "contest": "seerc-2023",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/seerc/seerc-2023/report/20261208-live-39b7c20c/report.htm",
+   "url": "https://seerc.icpc.global/2023/report.htm",
+   "fetched": "2026-12-08T16:16:29+00:00",
+   "sha256_source": "e5ba17ed1569e52269169222831bf6a245f1b4c10b12ebb89e077c2779e415d1"
   },
   {
    "contest": "seerc-2023",
@@ -12880,6 +12940,16 @@
    "url": "https://icpc.global/regionals/finder/Bangkok-2026/standings",
    "fetched": "2026-04-26",
    "sha256_source": "f3803308061da3a336b68853e79062842a08bf9be78d90ed133fcae4b8a8ed92"
+  },
+  {
+   "contest": "torneo-chileno-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/torneo-chileno/torneo-chileno-2023/scoreboard/20231208-wayback-a460994e/page.html",
+   "url": "https://scorelatam.naquadah.com.br/subbr-2023/",
+   "fetched": "2026-11-23T13:22:38+00:00",
+   "sha256_source": "1de395d95d21192a72a9d9865e09644db62f4a81dc26269b3266851580a894de"
   },
   {
    "contest": "torneo-chileno-2023",
