@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T11:43:44+00:00",
+ "generated": "2026-12-08T16:29:21+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -387,6 +387,16 @@
    "url": "https://amritaicpc.in/final-rank-list",
    "fetched": "2026-04-15T09:52:33Z",
    "sha256_source": "3678c0bf40b306d24f94d5a798740bcd67ae5727edb5837387f8d44371efdad4"
+  },
+  {
+   "contest": "amritapuri-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/amritapuri/amritapuri-2024/problemset/20261208-live-f723bfe6/page.html",
+   "url": "https://www.codechef.com/ICPCAMROS24",
+   "fetched": "2026-12-08T13:43:47+00:00",
+   "sha256_source": "6a4fda14fd61d77add843c65b7004dfcf70c49b4241d21f545f616de61a1eeb3"
   },
   {
    "contest": "amritapuri-2024",
@@ -1313,6 +1323,16 @@
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
+   "path": "a/bapc-prelims/bapc-prelims-2024/scoreboard/20241104-wayback-1302b4d0/index.html",
+   "url": "https://2024.bapc.eu/prelims/merged-scoreboard/index.html",
+   "fetched": "2026-11-16T05:46:46+00:00",
+   "sha256_source": "9b3eda62db4c300c87798e94bb157feacaf528beed188b7edfbee75685718bb3"
+  },
+  {
+   "contest": "bapc-prelims-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
    "path": "a/bapc-prelims/bapc-prelims-2024/scoreboard/20260901-live-7f3ec33f/merged.html",
    "url": "https://chipcie.wisv.ch/archive/2024/dapc/scoreboard/merged.html",
    "fetched": "2026-09-01T12:00:31+00:00",
@@ -1467,16 +1487,6 @@
    "url": "https://chipcie.wisv.ch/archive/2024/bapc/scoreboard/",
    "fetched": "2026-04-15T07:38:23Z",
    "sha256_source": "6ead9531c1f161a50cb33e292c69f26442793737d977bc1c6a3c2f598c14f37f"
-  },
-  {
-   "contest": "bapc-2024",
-   "artifact": "scoreboard",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/bapc/bapc-2024/scoreboard/20241104-wayback-1302b4d0/index.html",
-   "url": "https://2024.bapc.eu/prelims/merged-scoreboard/index.html",
-   "fetched": "2026-11-16T05:46:46+00:00",
-   "sha256_source": "9b3eda62db4c300c87798e94bb157feacaf528beed188b7edfbee75685718bb3"
   },
   {
    "contest": "bapc-2024",
@@ -2319,6 +2329,66 @@
    "sha256_source": "d87baf6fbb7ffbcecd39fec77b16e8e320fc4f56487f28ab2b70342e93fde832"
   },
   {
+   "contest": "caribbean-national-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/caribbean-national/caribbean-national-2023/scoreboard/20250623-wayback-ff100d02/page.html",
+   "url": "https://matcomgrader.com/contest/standing/6269",
+   "fetched": "2026-12-08T16:04:21+00:00",
+   "sha256_source": "f76796cbe958e20f2fd612da65be2885bb59467c861377ce275dad4c028f92c5"
+  },
+  {
+   "contest": "caribbean-national-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/caribbean-national/caribbean-national-2023/scoreboard/20261208-live-1031d70e/page.html",
+   "url": "https://matcomgrader.com/contest/standing/6269",
+   "fetched": "2026-12-08T16:03:41+00:00",
+   "sha256_source": "0c2f9b7219d141da8adf31918e1c6d4a1746828778a787db11a2f7d2679faac8"
+  },
+  {
+   "contest": "caribbean-national-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/caribbean-national/caribbean-national-2024/scoreboard/20250623-wayback-782e39bb/page.html",
+   "url": "https://matcomgrader.com/contest/standing/6273",
+   "fetched": "2026-12-08T16:04:26+00:00",
+   "sha256_source": "28e063cba1331b7eb61ba8df5b0e3580f3832055b635729f9dd6f473f26f13b0"
+  },
+  {
+   "contest": "caribbean-national-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/caribbean-national/caribbean-national-2024/scoreboard/20261208-live-0a614d87/page.html",
+   "url": "https://matcomgrader.com/contest/standing/6273",
+   "fetched": "2026-12-08T16:04:12+00:00",
+   "sha256_source": "35941dc494798849cb6ae869c77525bde346836ba9f74c2618926d16ff43b1f9"
+  },
+  {
+   "contest": "caribbean-national-2025",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/caribbean-national/caribbean-national-2025/scoreboard/20261208-live-db0d0b63/page.html",
+   "url": "https://matcomgrader.com/contest/standing/6276",
+   "fetched": "2026-12-08T16:04:23+00:00",
+   "sha256_source": "2a1f0f1c68b712b3cde9d27a9c441953c5fb7f66d8e80b36968bb91721a8837d"
+  },
+  {
+   "contest": "caribbean-national-2026",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/caribbean-national/caribbean-national-2026/scoreboard/20261208-live-8332f10c/page.html",
+   "url": "https://matcomgrader.com/contest/standing/6280",
+   "fetched": "2026-12-08T16:04:25+00:00",
+   "sha256_source": "2440aff49b174a2db7e3bb0d6d852a3aa79d3a174c67835189c451d52f5591e7"
+  },
+  {
    "contest": "caribbean-2023",
    "artifact": "external-standings",
    "shard": 3,
@@ -2870,6 +2940,16 @@
   },
   {
    "contest": "chennai-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/chennai/chennai-2024/problemset/20261208-live-246a47bf/page.html",
+   "url": "https://www.codechef.com/ICPCCHNOS24",
+   "fetched": "2026-12-08T13:43:47+00:00",
+   "sha256_source": "a1dda8159f8c3f808922d8d9d2627f1d6d1e7db2cc7da9187421429f4efde017"
+  },
+  {
+   "contest": "chennai-2024",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -2920,6 +3000,16 @@
    "fetched": "2026-04-15T07:38:28Z",
    "sha256_source": "5d2c3ac58455d6d9782681632de70a303e790ffec225ee7cebbf5c2c11d466f8",
    "at": "a/chengdu/chengdu-2025/standings/2026-09-01-live-3ea8bdc5/page.pdf"
+  },
+  {
+   "contest": "chennai-2025",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/chennai/chennai-2025/problemset/20261208-live-927e844e/page.html",
+   "url": "https://www.codechef.com/ICPCCHNOS25",
+   "fetched": "2026-12-08T13:43:47+00:00",
+   "sha256_source": "bdd29197e26b77c06b54b7300939154c29fd8a215b43087438822b4c7b45f5ef"
   },
   {
    "contest": "chennai-2025",
@@ -10009,16 +10099,6 @@
    "sha256_source": "a99cf6f7f9d2e28f9fe54a6bc9ea77e63977d49044d3fcdd0fcbc4bd5c0f5c26"
   },
   {
-   "contest": "romania-2026",
-   "artifact": "standings",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/romania/romania-2026/standings/20261116-live-dbdf264e/page.html",
-   "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQYurJzZYJXoMKkCqNFS42BrDCGP1ec0DXTIcYoW87nt-a2QMSLZOwKt78JgtA5T0rlUKch98t6uPw_/pubhtml",
-   "fetched": "2026-11-16T19:10:07+00:00",
-   "sha256_source": "049c779d40a9442a6cf261624b178df91cf5a0c7ec84202abc1e30b0e7628d65"
-  },
-  {
    "contest": "saudi-arabia-2023",
    "artifact": "standings",
    "shard": 3,
@@ -10257,6 +10337,16 @@
    "url": "https://icpc.global/regionals/finder/SEERC-2024/standings",
    "fetched": "2026-04-26",
    "sha256_source": "4a54e5f63d2a143ce64f9483c47b2ff1d0385b7d433707d00b21b5bc62c685f6"
+  },
+  {
+   "contest": "seerc-2023",
+   "artifact": "web-mirror",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/seerc/seerc-2023/web-mirror/20261208-live-dfc84607/page.html",
+   "url": "https://seerc.icpc.global/2023/",
+   "fetched": "2026-12-08T15:24:08+00:00",
+   "sha256_source": "0203c2208b078a4de25927528a49273c9e5d3158d6dd33644360d56ba0acdd05"
   },
   {
    "contest": "seerc-2024",
@@ -11538,16 +11628,6 @@
    "url": "https://icpc.global/regionals/finder/Southern-and-Volga-Russia-Regional-2027/standings",
    "fetched": "2026-11-13",
    "sha256_source": "380fa21cfcfc74c933716a58a3aefee207f3866334bc9e4b9726094e23bab225"
-  },
-  {
-   "contest": "sudan-2023",
-   "artifact": "web-mirror",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/sudan/sudan-2023/web-mirror/20261023-live-ce03e1c2/page.html",
-   "url": "https://www.facebook.com/SudanCPC/videos/c-inventor-bjarne-stroustrup/750543612479177/",
-   "fetched": "2026-10-23T20:06:30+00:00",
-   "sha256_source": "4988f1ecaabf95492eb7506071862851336f245a4cf7a7175157fb7be43b9651"
   },
   {
    "contest": "swerc-2023",
@@ -13040,16 +13120,6 @@
    "url": "https://acpcsb.acpc.global/TCPC2025/all.html",
    "fetched": "2026-11-23T13:22:29+00:00",
    "sha256_source": "4ff439bde9191424b87defd21367d5ae058372575cd1abe59edf858580d00905"
-  },
-  {
-   "contest": "tunisia-2025",
-   "artifact": "report",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/tunisia/tunisia-2025/report/20261116-live-adace844/page.html",
-   "url": "https://www.facebook.com/EcolePolytechniqueSousse/videos/the-winner-of-tcpc-2025-tcpc-tunisian-collegiate-programming-contest/1728371414707763/",
-   "fetched": "2026-11-16T03:58:25+00:00",
-   "sha256_source": "71b669ae8e8a5c49b3c70388a212f5f121ecbc912b60dc852ca5cbcf1df2ea36"
   },
   {
    "contest": "tunisia-2025",
