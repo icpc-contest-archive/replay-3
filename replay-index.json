@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T23:43:45+00:00",
+ "generated": "2026-12-12T13:54:29+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -2170,6 +2170,16 @@
   },
   {
    "contest": "brazil-2023",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/brazil/brazil-2023/report/20261209-live-0556b9a8/abertura23.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2023/abertura23.pdf",
+   "fetched": "2026-12-09T04:58:27+00:00",
+   "sha256_source": "effc9dd873b26103b1bdee57dd4c07d239efd89f9dd802f90d01756026a7907d"
+  },
+  {
+   "contest": "brazil-2023",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -2210,6 +2220,16 @@
   },
   {
    "contest": "brazil-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/brazil/brazil-2023/scoreboard/20261209-live-6b7c59b5/latam23.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2023/latam23.pdf",
+   "fetched": "2026-12-09T04:58:29+00:00",
+   "sha256_source": "2d33aa9791de2887e24dcf4ab4660019eb5fdf831a87663cb78c0de7968b00f3"
+  },
+  {
+   "contest": "brazil-2023",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -2217,6 +2237,16 @@
    "url": "https://icpc.global/regionals/finder/South-America-Brazil-2024/standings",
    "fetched": "2026-04-26",
    "sha256_source": "28d12caf6624469dcf19e9bd24d726c1ed5a0128119d6727038f5f28fb5b2a38"
+  },
+  {
+   "contest": "brazil-2024",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/brazil/brazil-2024/report/20261209-live-f0f86691/Final2024-JoaoPessoa.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2024/JoaoPessoa/Final2024-JoaoPessoa.pdf",
+   "fetched": "2026-12-09T04:59:15+00:00",
+   "sha256_source": "c05b20a1d8664dd2d45f4c0b04a3f9a0fda5b745845289cc9141e1e3c0b7ac07"
   },
   {
    "contest": "brazil-2024",
@@ -2667,6 +2697,16 @@
    "url": "https://scorelatam.naquadah.com.br/latam-2026/",
    "fetched": "2026-11-23T13:22:15+00:00",
    "sha256_source": "feff5558764280a9ec6d9b5d17a07515e9783f3318075304a54f2d5e699183e1"
+  },
+  {
+   "contest": "central-america-2026",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/central-america/central-america-2026/report/20261210-live-c16f92ae/Reglamento2026.pdf",
+   "url": "http://icpccentroamerica.org/wp-content/uploads/2026/04/Reglamento2026.pdf",
+   "fetched": "2026-12-09T17:24:10+00:00",
+   "sha256_source": "a7d589d52a231df29968407327d3304fa0e6f41cd5820ed35bbe7486b94e4c52"
   },
   {
    "contest": "central-america-2026",
@@ -4824,6 +4864,17 @@
   },
   {
    "contest": "gran-premio-centroamerica-2026",
+   "artifact": "report",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-centroamerica/gran-premio-centroamerica-2026/report/20261210-live-c16f92ae/Reglamento2026.pdf",
+   "url": "http://icpccentroamerica.org/wp-content/uploads/2026/04/Reglamento2026.pdf",
+   "fetched": "2026-12-09T17:23:02+00:00",
+   "sha256_source": "a7d589d52a231df29968407327d3304fa0e6f41cd5820ed35bbe7486b94e4c52",
+   "at": "a/central-america/central-america-2026/report/20261210-live-c16f92ae/Reglamento2026.pdf"
+  },
+  {
+   "contest": "gran-premio-centroamerica-2026",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -4853,24 +4904,44 @@
    "sha256_source": "375c9d17ad295af95fa92f92a9948bd33b62ede1f7f6bbc690ba9a9622ca7813"
   },
   {
-   "contest": "gran-premio-mexico-2023",
+   "contest": "gran-premio-mexico-round-1-2023",
    "artifact": "problemset",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/gran-premio-mexico/gran-premio-mexico-2023/problemset/20230528-wayback-ee2f7056/page.html",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2023/problemset/20230528-wayback-ee2f7056/page.html",
    "url": "https://codeforces.com/gym/104375",
    "fetched": "2026-09-07T19:20:15+00:00",
    "sha256_source": "4faaa34895ac0ae8b1cf3490afc8bcb44a1c9b5b824ceeacfd7f407622729dc7"
   },
   {
-   "contest": "gran-premio-mexico-2023",
+   "contest": "gran-premio-mexico-round-1-2023",
    "artifact": "problemset",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/gran-premio-mexico/gran-premio-mexico-2023/problemset/20261023-live-59bf81eb/page.html",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2023/problemset/20261023-live-59bf81eb/page.html",
    "url": "https://codeforces.com/gym/104375",
    "fetched": "2026-10-23T16:13:04+00:00",
    "sha256_source": "f9570deb4af04268db53a2d370269caf14ec3252fbc64320551eff7c5d87d3be"
+  },
+  {
+   "contest": "gran-premio-mexico-round-1-2026",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2026/problemset/20261102-live-c4dbdc6f/page.html",
+   "url": "https://codeforces.com/gym/106495",
+   "fetched": "2026-11-02T15:35:52+00:00",
+   "sha256_source": "dc1fe1a3b455f3b4ad8fa9ce6211d117fa06047c71de42f7539ae9c86cec928c"
+  },
+  {
+   "contest": "gran-premio-mexico-round-1-2026",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2026/standings/20261020-live-22e03fae/page.html",
+   "url": "https://codeforces.com/gym/106495/standings",
+   "fetched": "2026-10-21T03:59:15+00:00",
+   "sha256_source": "2034df7a2f8f1e64cdf62e312dfb1e0d0310d7d8d2ce92a31005dfd0667dd803"
   },
   {
    "contest": "gran-premio-mexico-2023",
@@ -4971,26 +5042,6 @@
    "url": "https://icpc.global/regionals/finder/mcapgp-2026/standings",
    "fetched": "2026-04-26",
    "sha256_source": "3bc525a58699e1b6dbe9dfc5611441ffc8e3681f018c8e62474d231bb92e5776"
-  },
-  {
-   "contest": "gran-premio-mexico-2026",
-   "artifact": "problemset",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/gran-premio-mexico/gran-premio-mexico-2026/problemset/20261102-live-c4dbdc6f/page.html",
-   "url": "https://codeforces.com/gym/106495",
-   "fetched": "2026-11-02T15:35:52+00:00",
-   "sha256_source": "dc1fe1a3b455f3b4ad8fa9ce6211d117fa06047c71de42f7539ae9c86cec928c"
-  },
-  {
-   "contest": "gran-premio-mexico-2026",
-   "artifact": "standings",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/gran-premio-mexico/gran-premio-mexico-2026/standings/20261020-live-22e03fae/page.html",
-   "url": "https://codeforces.com/gym/106495/standings",
-   "fetched": "2026-10-21T03:59:15+00:00",
-   "sha256_source": "2034df7a2f8f1e64cdf62e312dfb1e0d0310d7d8d2ce92a31005dfd0667dd803"
   },
   {
    "contest": "gran-premio-mexico-2026",
@@ -5835,16 +5886,6 @@
   },
   {
    "contest": "kanpur-2024",
-   "artifact": "report",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/kanpur/kanpur-2024/report/20261116-live-cdc677ed/Director_Report24.pdf",
-   "url": "http://kanpur.indiaicpc.in/Director_Report24.pdf",
-   "fetched": "2026-11-16T16:13:40+00:00",
-   "sha256_source": "1d9146c4a3aedae6f88c8a4d52cf56625814a284fadfb1ec094aa8c51dd94c2d"
-  },
-  {
-   "contest": "kanpur-2024",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -5892,16 +5933,6 @@
    "url": "https://kanpur.indiaicpc.in/ranklist25.pdf",
    "fetched": "2026-04-15T07:38:28Z",
    "sha256_source": "38083a04e7fbf1564882e4e41d44df7df2a6920b32e2406c6ea8516172b47f22"
-  },
-  {
-   "contest": "kanpur-2025",
-   "artifact": "scoreboard",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/kanpur/kanpur-2025/scoreboard/20261116-live-f87312ea/ranklist25.pdf",
-   "url": "http://kanpur.indiaicpc.in/ranklist25.pdf",
-   "fetched": "2026-11-16T16:13:41+00:00",
-   "sha256_source": "1d9146c4a3aedae6f88c8a4d52cf56625814a284fadfb1ec094aa8c51dd94c2d"
   },
   {
    "contest": "kanpur-2025",
