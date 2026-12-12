@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:54:29+00:00",
+ "generated": "2026-12-12T19:43:22+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -157,6 +157,16 @@
    "url": "https://icpc.global/regionals/finder/Xian-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "73b2169c894c5c95b271217b8d7f65186a0fbe75b7534075d445361d482603e8"
+  },
+  {
+   "contest": "aec-2025",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/aec/aec-2025/scoreboard/20261212-live-66230fa4/page.html",
+   "url": "https://board.xcpcio.com/icpc/50th/ecfinal",
+   "fetched": "2026-12-12T17:27:20+00:00",
+   "sha256_source": "25533f4ec2de8fc2b5b365c6157325c133f8b53188345506ddaa5c9acfe9ad2f"
   },
   {
    "contest": "aec-2025",
@@ -443,6 +453,16 @@
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
+   "path": "a/amritapuri/amritapuri-2025/standings/20260203-wayback-65ca0d2f/page.pdf",
+   "url": "https://amritaicpc.in/data/Ranklist Asia Amritapuri Regionals 2025(Tentative)-1.pdf",
+   "fetched": "2026-12-12T14:44:15+00:00",
+   "sha256_source": "ef3c84a9ce78d50d6039005977764744927391575da81df878a85e917d07cc7b"
+  },
+  {
+   "contest": "amritapuri-2025",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
    "path": "a/amritapuri/amritapuri-2025/standings/20261115-live-65961b48/page.html",
    "url": "https://amritaicpc.in/archive/icpc_Amritapuri_2025/prelims-ranklist",
    "fetched": "2026-11-16T05:46:35+00:00",
@@ -457,6 +477,17 @@
    "url": "https://amritaicpc.in/archive/icpc_Amritapuri_2025/onsite-ranklist",
    "fetched": "2026-11-16T05:46:35+00:00",
    "sha256_source": "703e9b8b81c3fe7e77227896adb5c0bd1a8a20f1199d6a917b0abfe3fc09f6dd"
+  },
+  {
+   "contest": "amritapuri-2025",
+   "artifact": "standings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/amritapuri/amritapuri-2025/standings/20261212-live-36cea154/page.pdf",
+   "url": "https://amritaicpc.in/data/Ranklist Asia Amritapuri Regionals 2025(Tentative)-1.pdf",
+   "fetched": "2026-12-12T14:44:04+00:00",
+   "sha256_source": "ef3c84a9ce78d50d6039005977764744927391575da81df878a85e917d07cc7b",
+   "at": "a/amritapuri/amritapuri-2025/standings/20260203-wayback-65ca0d2f/page.pdf"
   },
   {
    "contest": "amritapuri-2025",
@@ -3474,6 +3505,16 @@
   },
   {
    "contest": "dhaka-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/dhaka/dhaka-2023/scoreboard/20261212-live-e4de8349/page.html",
+   "url": "https://bapsoj.org/contests/icpc-dhaka-regional-site-2023/standings",
+   "fetched": "2026-12-12T19:19:49+00:00",
+   "sha256_source": "84a76840db60bed375c861f4002ddcd99d7173e4d9067df2c82896642e9b9b8f"
+  },
+  {
+   "contest": "dhaka-2023",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -5235,6 +5276,16 @@
   },
   {
    "contest": "hong-kong-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/hong-kong/hong-kong-2024/scoreboard/20261212-live-942ca27e/page.html",
+   "url": "https://board.xcpcio.com/icpc/49th/hongkong",
+   "fetched": "2026-12-12T17:27:54+00:00",
+   "sha256_source": "88b6872ae453816b5b3aca930c223482e6530cd51fa488fafd9d8b890f174e63"
+  },
+  {
+   "contest": "hong-kong-2024",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -5263,6 +5314,16 @@
    "fetched": "2026-11-16T16:16:55+00:00",
    "sha256_source": "42936a1f694a1b2c6a0791149058e96146aaaa3d5346acfbc9089422a46bda5a",
    "at": "a/hong-kong/hong-kong-2024/teams/20250604-wayback-b6c62fbb/accepted.pdf"
+  },
+  {
+   "contest": "hong-kong-2025",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/hong-kong/hong-kong-2025/scoreboard/20261212-live-9c1e187d/page.html",
+   "url": "https://board.xcpcio.com/icpc/50th/hongkong",
+   "fetched": "2026-12-12T17:27:54+00:00",
+   "sha256_source": "2e36efe59c9b584365bda4bea6bc4229b7b47c2f76ae5127ae8d3c2c4c029a1f"
   },
   {
    "contest": "hong-kong-2025",
@@ -6393,6 +6454,16 @@
    "url": "https://icpckorea.org/archives/3515/",
    "fetched": "2026-11-16T19:08:22+00:00",
    "sha256_source": "9d1918e516c0364aeda71b8699a71e508259d4718885ea986ac047955333ebdf"
+  },
+  {
+   "contest": "kunming-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/kunming/kunming-2024/scoreboard/20261212-live-e8eaa4c9/page.html",
+   "url": "https://board.xcpcio.com/icpc/49th/kunming",
+   "fetched": "2026-12-12T17:28:57+00:00",
+   "sha256_source": "d89a2cd1edbc9e0528ed43b5d96ed3308315efb9c9ce4f02361e426d4afb0fbb"
   },
   {
    "contest": "kuwait-2023",
@@ -9904,10 +9975,30 @@
    "artifact": "rankings",
    "shard": 3,
    "repo": "replay-3",
+   "path": "a/qatar/qatar-2026/rankings/20261117-wayback-4d368568/page.html",
+   "url": "https://www.raya.com/2026/10/15/135-فريقا-يتنافسون-في-مسابقة-البرمجة-الجامعية",
+   "fetched": "2026-12-12T14:48:58+00:00",
+   "sha256_source": "7c5c647f98762717c5ddd838b6c91768e12c515632d5706b251961d30158ef00"
+  },
+  {
+   "contest": "qatar-2026",
+   "artifact": "rankings",
+   "shard": 3,
+   "repo": "replay-3",
    "path": "a/qatar/qatar-2026/rankings/20261117-wayback-874283da/page.html",
    "url": "https://marhaba.qa/qatar-collegiate-programming-contest-brings-together-135-student-teams/",
    "fetched": "2026-11-23T13:24:13+00:00",
    "sha256_source": "834fa57a84d04421e4fa37f4c9341b76d969688387f60b5418e320caaf9e2bc0"
+  },
+  {
+   "contest": "qatar-2026",
+   "artifact": "rankings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/qatar/qatar-2026/rankings/20261212-live-71fac6a1/page.html",
+   "url": "https://www.raya.com/2026/10/15/135-فريقا-يتنافسون-في-مسابقة-البرمجة-الجامعية",
+   "fetched": "2026-12-12T14:48:57+00:00",
+   "sha256_source": "34a84c6d0f2ef4ed28de837ae5e51948d6340d7b3795b2545ba2d662c31ab066"
   },
   {
    "contest": "rmc-2023",
@@ -10700,6 +10791,36 @@
    "sha256_source": "3c6c884e8bdaa01ea20d624dcec0dc97d0a4ec048d7e6c2c99eeb1a82f53eb7f"
   },
   {
+   "contest": "shanghai-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/shanghai/shanghai-2024/scoreboard/20261212-live-e63f699d/page.html",
+   "url": "https://board.xcpcio.com/icpc/49th/shanghai",
+   "fetched": "2026-12-12T17:30:06+00:00",
+   "sha256_source": "b9c8faf848a6576eec9e928236c335f2618e5a988eaaca125813019027177d6c"
+  },
+  {
+   "contest": "shanghai-2025",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/shanghai/shanghai-2025/scoreboard/20261212-live-fe0e8390/page.html",
+   "url": "https://board.xcpcio.com/icpc/50th/shanghai",
+   "fetched": "2026-12-12T17:30:06+00:00",
+   "sha256_source": "f99f7ecb1aba243bf5b93ddc748d6d2511e410062502b885c29f8071c34d4a91"
+  },
+  {
+   "contest": "shenyang-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/shenyang/shenyang-2023/scoreboard/20261212-live-f52409f4/page.html",
+   "url": "https://board.xcpcio.com/icpc/48th/shenyang",
+   "fetched": "2026-12-12T17:31:08+00:00",
+   "sha256_source": "ba75e4d58b821618424f1439d5bf7069265086909ee72401234d090fc17b8487"
+  },
+  {
    "contest": "shenyang-2023",
    "artifact": "standings",
    "shard": 3,
@@ -10708,6 +10829,16 @@
    "url": "https://icpc.global/regionals/finder/Shenyang-2024/standings",
    "fetched": "2026-04-26",
    "sha256_source": "59c57b6ee1f562bca22b31a8f851f8e9f45dec91bc0791125de1ac2c0818c029"
+  },
+  {
+   "contest": "shenyang-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/shenyang/shenyang-2024/scoreboard/20261212-live-448c1b54/page.html",
+   "url": "https://board.xcpcio.com/icpc/49th/shenyang",
+   "fetched": "2026-12-12T17:31:08+00:00",
+   "sha256_source": "3bf1667c2b1508504c3cc718cbaa64ad451c336fcbd202f9a7165aa87b4092eb"
   },
   {
    "contest": "shenyang-2025",
@@ -14414,6 +14545,26 @@
   },
   {
    "contest": "vietnam-national-2026",
+   "artifact": "rankings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/vietnam-national/vietnam-national-2026/rankings/20261117-wayback-db6788ec/page.html",
+   "url": "https://www.olp.vn/icpc-asia-việt-nam/vòng-khu-vực-quốc-gia",
+   "fetched": "2026-12-12T18:50:43+00:00",
+   "sha256_source": "80249a2c6901046f45825d6719c70f323fa598695c266594e51e820cf468a328"
+  },
+  {
+   "contest": "vietnam-national-2026",
+   "artifact": "rankings",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/vietnam-national/vietnam-national-2026/rankings/20261212-live-b39cce45/page.html",
+   "url": "https://www.olp.vn/icpc-asia-việt-nam/vòng-khu-vực-quốc-gia",
+   "fetched": "2026-12-12T18:50:33+00:00",
+   "sha256_source": "a2c6a6bae88248dc5d48223c5e80e1bf5f0d323f13dd701cf55904ef460d8c92"
+  },
+  {
+   "contest": "vietnam-national-2026",
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
@@ -15003,6 +15154,16 @@
    "sha256_source": "66874ce0d58236c710cccae9412a564217df286193afa11cf52fc579c5febf0f"
   },
   {
+   "contest": "wf-2024",
+   "artifact": "winners",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/wf/wf-2024/winners/20261212-live-afb3306d/page.html",
+   "url": "https://news.icpc.global/wf2024/",
+   "fetched": "2026-12-12T19:21:15+00:00",
+   "sha256_source": "4bbec0aede4476da9d2a67070913d54ba2a8da8ec9fb7980330e90d8e3d91328"
+  },
+  {
    "contest": "wf-2025",
    "artifact": "scoreboard",
    "shard": 3,
@@ -15053,6 +15214,16 @@
    "sha256_source": "9dfa42174691cc81a492664386af47474df63b5f587c67ab2a26b39c81c5e92d"
   },
   {
+   "contest": "wf-2025",
+   "artifact": "winners",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/wf/wf-2025/winners/20261212-live-61950567/page.html",
+   "url": "https://news.icpc.global/wf2025/",
+   "fetched": "2026-12-12T19:21:15+00:00",
+   "sha256_source": "c295d055607adc589703552fb3bf75cb501220eb46197afbf6c680e865e50361"
+  },
+  {
    "contest": "wuhan-2025",
    "artifact": "standings",
    "shard": 3,
@@ -15074,6 +15245,16 @@
   },
   {
    "contest": "xian-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/xian/xian-2023/scoreboard/20261212-live-17ef7143/page.html",
+   "url": "https://board.xcpcio.com/icpc/48th/xian",
+   "fetched": "2026-12-12T17:31:08+00:00",
+   "sha256_source": "365d44f7b8b4ef24bac95eff6cdac46f2e5c886d034c6e9cdc12c96fc2999ecf"
+  },
+  {
+   "contest": "xian-2023",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -15081,6 +15262,16 @@
    "url": "https://icpc.global/regionals/finder/Xian-2024/standings",
    "fetched": "2026-04-26",
    "sha256_source": "6c286aeb6c53d3929ad9297cd5308a87c8600d2901d5c78928886aa124cd318f"
+  },
+  {
+   "contest": "xian-2025",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/xian/xian-2025/scoreboard/20261212-live-1a8a4dd3/page.html",
+   "url": "https://board.xcpcio.com/icpc/50th/xian",
+   "fetched": "2026-12-12T17:31:08+00:00",
+   "sha256_source": "d80f15446884b38201ca43b18baf3c28ce1f675a96a16e308380d0786938b028"
   }
  ]
 }
