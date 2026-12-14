@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:41:22+00:00",
+ "generated": "2026-12-14T19:27:18+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -6430,16 +6430,6 @@
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/korea/korea-2023/scoreboard/20240305-wayback-4fc2ba93/page.html",
-   "url": "http://static.icpckorea.net/2023/regional/scoreboard/",
-   "fetched": "2026-09-01T14:54:36+00:00",
-   "sha256_source": "afac94a20376c0493a207ae3c1fae457d213e8e960fafa4fca4d111ea3673430"
-  },
-  {
-   "contest": "korea-2023",
-   "artifact": "scoreboard",
-   "shard": 3,
-   "repo": "replay-3",
    "path": "a/korea/korea-2023/scoreboard/20261116-live-cabe57cc/page.html",
    "url": "http://static.icpckorea.net/2023/regional/scoreboard/",
    "fetched": "2026-11-16T16:14:13+00:00",
@@ -6460,16 +6450,6 @@
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/korea/korea-2024/scoreboard/20241123-wayback-404d5d79/page.html",
-   "url": "http://static.icpckorea.net/2024/regional/scoreboard/",
-   "fetched": "2026-09-01T14:54:55+00:00",
-   "sha256_source": "afac94a20376c0493a207ae3c1fae457d213e8e960fafa4fca4d111ea3673430"
-  },
-  {
-   "contest": "korea-2024",
-   "artifact": "scoreboard",
-   "shard": 3,
-   "repo": "replay-3",
    "path": "a/korea/korea-2024/scoreboard/20261116-live-88735b48/page.html",
    "url": "http://static.icpckorea.net/2024/regional/scoreboard/",
    "fetched": "2026-11-16T16:14:15+00:00",
@@ -6484,16 +6464,6 @@
    "url": "https://icpc.global/regionals/finder/Seoul-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "9835e6df7a157b8f9765ff33167a83c16b37ef14f7d06c4cc5cf0d5ec0797506"
-  },
-  {
-   "contest": "korea-2025",
-   "artifact": "scoreboard",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/korea/korea-2025/scoreboard/20260121-wayback-4d16322f/page.html",
-   "url": "http://static.icpckorea.net/2025/regional/scoreboard/",
-   "fetched": "2026-09-01T14:54:58+00:00",
-   "sha256_source": "afac94a20376c0493a207ae3c1fae457d213e8e960fafa4fca4d111ea3673430"
   },
   {
    "contest": "korea-2025",
@@ -7953,16 +7923,6 @@
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/nanjing/nanjing-2026/scoreboard/20261113-wayback-bb0d7647/page.html",
-   "url": "https://board.xcpcio.com/icpc/51st/nanjing",
-   "fetched": "2026-11-16T19:08:52+00:00",
-   "sha256_source": "879713d39acaf33804254dea8dc6f9d5e83a80abd1fe48640158451502d71488"
-  },
-  {
-   "contest": "nanjing-2026",
-   "artifact": "scoreboard",
-   "shard": 3,
-   "repo": "replay-3",
    "path": "a/nanjing/nanjing-2026/scoreboard/20261113-wayback-c7d24400/config.json",
    "url": "https://board.xcpcio.com/data/icpc/51st/nanjing/config.json",
    "fetched": "2026-11-16T19:08:55+00:00",
@@ -9307,16 +9267,6 @@
    "url": "https://nu.edu.om/engineering/nu-students-in-ocpc-2023/",
    "fetched": "2026-11-16T16:16:57+00:00",
    "sha256_source": "41e9282bea708d04680ecef2b44e26aa219faa59839bdbc412ee47e27f48612a"
-  },
-  {
-   "contest": "oman-2023",
-   "artifact": "report",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/oman/oman-2023/report/20261116-live-c7e057d3/page.html",
-   "url": "https://www.linkedin.com/posts/mahmood-al-dhahli-9873a8278_icpc-icpc2023-ocpc2023-activity-7128764918572474369-B3E7",
-   "fetched": "2026-11-16T04:57:20+00:00",
-   "sha256_source": "cc1c0caee5a74f5d5047d7541c2ebaf99a66567398c59cf85499f5e0f749a927"
   },
   {
    "contest": "oman-2024",
@@ -11826,16 +11776,6 @@
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
-   "path": "a/south-russia/south-russia-2024/scoreboard/20260121-wayback-78dc64bb/page.html",
-   "url": "https://contest.sgu.ru/monitor/1",
-   "fetched": "2026-09-01T16:49:31+00:00",
-   "sha256_source": "ae0510136334991260a5581af0d699931d9936ef9621a20953797125ae6098b3"
-  },
-  {
-   "contest": "south-russia-2024",
-   "artifact": "scoreboard",
-   "shard": 3,
-   "repo": "replay-3",
    "path": "a/south-russia/south-russia-2024/scoreboard/20261116-live-83f93338/page.html",
    "url": "https://contest.sgu.ru/monitor/1",
    "fetched": "2026-11-16T16:15:19+00:00",
@@ -13525,16 +13465,6 @@
   },
   {
    "contest": "turkey-2023",
-   "artifact": "scoreboard",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/turkey/turkey-2023/scoreboard/20240503-wayback-dfd566a9/page.html",
-   "url": "https://www.algoleague.com/contest/online-programming-contest-2023/leaderboard",
-   "fetched": "2026-12-06T16:10:17+00:00",
-   "sha256_source": "cb0d85645ee01c4b26426e5e28bc7dfa628e6050996ffba376f6dafbf2e84010"
-  },
-  {
-   "contest": "turkey-2023",
    "artifact": "web-mirror",
    "shard": 3,
    "repo": "replay-3",
@@ -13892,36 +13822,6 @@
    "url": "https://lnu.edu.ua/v-universyteti-provely-final-vseukrainskoi-studentskoi-olimpiady-ta-pivfinal-chempionatu-svitu-z-prohramuvannia/",
    "fetched": "2026-10-23T20:19:17+00:00",
    "sha256_source": "c5d522cf4d1a144a88f85749929896276091f2a38a08cad8c6dbc7d834c39d19"
-  },
-  {
-   "contest": "ukraine-2025",
-   "artifact": "standings",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/ukraine/ukraine-2025/standings/20260124-wayback-03377d25/page.html",
-   "url": "https://icpc2025.algotester.com/uk/Contest/ViewScoreboard/30022",
-   "fetched": "2026-09-07T19:19:04+00:00",
-   "sha256_source": "e3155ae94346f00ad8be9febf81eb5788ac5a1306cfd15e6872987b8919b596e"
-  },
-  {
-   "contest": "ukraine-2025",
-   "artifact": "standings",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/ukraine/ukraine-2025/standings/20260124-wayback-0ddb9c0b/page.html",
-   "url": "https://icpc2025.algotester.com/uk/Contest/ViewScoreboard/10014?showUnofficial=False",
-   "fetched": "2026-09-07T16:46:08+00:00",
-   "sha256_source": "8b20754cde5d32d23b8498a5f0bfec01432cb068cd7018a126a26e01d2ccaae5"
-  },
-  {
-   "contest": "ukraine-2025",
-   "artifact": "standings",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/ukraine/ukraine-2025/standings/20260613-wayback-1c9ce71d/page.html",
-   "url": "https://icpc2025.algotester.com/uk/Contest/ViewScoreboard/20019?showUnofficial=False",
-   "fetched": "2026-09-07T16:46:02+00:00",
-   "sha256_source": "de04f3aa5e2da3b1b742276f0eedddfd3347d4812a3850861e3c0bf3647b85db"
   },
   {
    "contest": "ukraine-2025",
