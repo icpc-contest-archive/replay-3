@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:30:55+00:00",
+ "generated": "2027-01-01T14:43:49+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -2203,6 +2203,26 @@
   },
   {
    "contest": "chengdu-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/chengdu/chengdu-2024/scoreboard/20270101-live-d052bb8b/page.html",
+   "url": "https://codeforces.com/gym/105486/standings/page/2",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "e5389feb214bfa251eac836a41127f3cbe88597fc2c6c92240579204aa0ffec2"
+  },
+  {
+   "contest": "chengdu-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/chengdu/chengdu-2024/scoreboard/20270101-live-ded349ed/page.html",
+   "url": "https://codeforces.com/gym/105486/standings/page/3",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "328f2baefce7dcdc9e93bdb74be25ff05782561cfcab4acd5a6398e5f57f73a6"
+  },
+  {
+   "contest": "chengdu-2024",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -3396,6 +3416,16 @@
    "sha256_source": "004c66c19200987c196f003e236ff5390d66ce6e4f6666cdb9a5352b36a6e259"
   },
   {
+   "contest": "gran-premio-mexico-repechaje-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico-repechaje/gran-premio-mexico-repechaje-2024/scoreboard/20270101-live-3882b284/page.html",
+   "url": "https://codeforces.com/gym/105408/standings/page/2",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "d7ba435f3df6e7e3c1652c219c746b13aef4659de6cc1bb85fe1bf401ef1f7b7"
+  },
+  {
    "contest": "gran-premio-mexico-round-1-2023",
    "artifact": "problemset",
    "shard": 3,
@@ -3426,6 +3456,16 @@
    "sha256_source": "9daf2fb247421b7bf37a1e4897af0e3ea7ff39a51cb7f77d97ee16a66d52d02b"
   },
   {
+   "contest": "gran-premio-mexico-round-1-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2023/scoreboard/20270101-live-df27a3c8/page.html",
+   "url": "https://codeforces.com/gym/104375/standings/page/2",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "a60226dcf200d53cc431d5f68c1529a3f608c0df87db1746be3ed46458215866"
+  },
+  {
    "contest": "gran-premio-mexico-round-1-2024",
    "artifact": "problemset",
    "shard": 3,
@@ -3434,6 +3474,26 @@
    "url": "https://codeforces.com/gym/105164",
    "fetched": "2026-12-14T17:29:52+00:00",
    "sha256_source": "7e1a11547b30c7b8d5e5d6f42f9921071d3278db343b0ef934fd0cbe7a624832"
+  },
+  {
+   "contest": "gran-premio-mexico-round-1-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2024/scoreboard/20270101-live-293d16b4/page.html",
+   "url": "https://codeforces.com/gym/105164/standings/page/2",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "f7b982f6c0da3e1ed558ad334c0dfd2db9b7a2a07bf99cf1efbf67404862e3ad"
+  },
+  {
+   "contest": "gran-premio-mexico-round-1-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2024/scoreboard/20270101-live-81e8644a/page.html",
+   "url": "https://codeforces.com/gym/105164/standings/page/3",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "6fe637a5253ceb06e3523efcdde8bbde921f419b433e28f7ac47494a60afd555"
   },
   {
    "contest": "gran-premio-mexico-round-1-2024",
@@ -3460,6 +3520,16 @@
    "artifact": "scoreboard",
    "shard": 3,
    "repo": "replay-3",
+   "path": "a/gran-premio-mexico-round-2/gran-premio-mexico-round-2-2023/scoreboard/20270101-live-d2f59d8f/page.html",
+   "url": "https://codeforces.com/gym/104412/standings/page/2",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "cd29a29547af77ce64e069117071ecf8d955a71e8eac74f241fc8265038f97a5"
+  },
+  {
+   "contest": "gran-premio-mexico-round-2-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
    "path": "a/gran-premio-mexico-round-2/gran-premio-mexico-round-2-2023/scoreboard/20270101-live-df6f3937/page.html",
    "url": "https://codeforces.com/gym/104412/standings",
    "fetched": "2027-01-01T03:50:03+00:00",
@@ -3474,6 +3544,26 @@
    "url": "https://codeforces.com/gym/105216",
    "fetched": "2026-12-14T17:29:52+00:00",
    "sha256_source": "9868e4bec0910f9ac0ee4261cbdbff163fef70aaa8f18e11e5e042dac5139d2a"
+  },
+  {
+   "contest": "gran-premio-mexico-round-2-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico-round-2/gran-premio-mexico-round-2-2024/scoreboard/20270101-live-77f1a5b5/page.html",
+   "url": "https://codeforces.com/gym/105216/standings/page/2",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "bdb04fbf06f664bd2c02aa0adf618868e534ba9a89868dc73b782ec04025b1da"
+  },
+  {
+   "contest": "gran-premio-mexico-round-2-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico-round-2/gran-premio-mexico-round-2-2024/scoreboard/20270101-live-8a948699/page.html",
+   "url": "https://codeforces.com/gym/105216/standings/page/3",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "2091b850c8d43f7c339f56c3c0f61f956ee61641d6d698078ad50ecc4d67b25d"
   },
   {
    "contest": "gran-premio-mexico-round-2-2024",
@@ -3654,6 +3744,16 @@
    "url": "https://codeforces.com/gym/105657/standings",
    "fetched": "2026-09-01T08:00:52+00:00",
    "sha256_source": "5fc3cccc4fbc693e0d19e6f70fa476509fe02251dc3b7cb0ccb27b918c6b20ce"
+  },
+  {
+   "contest": "hangzhou-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/hangzhou/hangzhou-2024/scoreboard/20270101-live-c5716acc/page.html",
+   "url": "https://codeforces.com/gym/105657/standings/page/2",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "1a775c673943ab4edf898bab91d3ff708760d71ab7b20009f4960b6502814d7c"
   },
   {
    "contest": "hangzhou-2024",
@@ -5349,6 +5449,16 @@
    "url": "https://codeforces.com/gym/105484/standings",
    "fetched": "2026-09-01T08:10:58+00:00",
    "sha256_source": "f3794761234559d20ef4157a6fd8c24d11755f30e7695e168fac7a81dc990d6f"
+  },
+  {
+   "contest": "nanjing-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/nanjing/nanjing-2024/scoreboard/20270101-live-f1162627/page.html",
+   "url": "https://codeforces.com/gym/105484/standings/page/2",
+   "fetched": "2027-01-01T14:41:29+00:00",
+   "sha256_source": "e4c3418817225222eb1f97fcf830c9ced4c7fda0df1926bc071889e3955a8ac1"
   },
   {
    "contest": "nanjing-2024",
