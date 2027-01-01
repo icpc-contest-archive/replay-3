@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T02:27:55+00:00",
+ "generated": "2027-01-01T04:10:56+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -3386,6 +3386,16 @@
    "sha256_source": "179c4cdb490a76686ba3d9497e50a41ab890373d09c8f4e07a541ac11c05e092"
   },
   {
+   "contest": "gran-premio-mexico-repechaje-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico-repechaje/gran-premio-mexico-repechaje-2024/scoreboard/20270101-live-360f209c/page.html",
+   "url": "https://codeforces.com/gym/105408/standings",
+   "fetched": "2027-01-01T03:50:03+00:00",
+   "sha256_source": "004c66c19200987c196f003e236ff5390d66ce6e4f6666cdb9a5352b36a6e259"
+  },
+  {
    "contest": "gran-premio-mexico-round-1-2023",
    "artifact": "problemset",
    "shard": 3,
@@ -3406,6 +3416,16 @@
    "sha256_source": "f9570deb4af04268db53a2d370269caf14ec3252fbc64320551eff7c5d87d3be"
   },
   {
+   "contest": "gran-premio-mexico-round-1-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2023/scoreboard/20270101-live-33fd365f/page.html",
+   "url": "https://codeforces.com/gym/104375/standings",
+   "fetched": "2027-01-01T03:50:03+00:00",
+   "sha256_source": "9daf2fb247421b7bf37a1e4897af0e3ea7ff39a51cb7f77d97ee16a66d52d02b"
+  },
+  {
    "contest": "gran-premio-mexico-round-1-2024",
    "artifact": "problemset",
    "shard": 3,
@@ -3414,6 +3434,16 @@
    "url": "https://codeforces.com/gym/105164",
    "fetched": "2026-12-14T17:29:52+00:00",
    "sha256_source": "7e1a11547b30c7b8d5e5d6f42f9921071d3278db343b0ef934fd0cbe7a624832"
+  },
+  {
+   "contest": "gran-premio-mexico-round-1-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2024/scoreboard/20270101-live-e31481c5/page.html",
+   "url": "https://codeforces.com/gym/105164/standings",
+   "fetched": "2027-01-01T03:50:03+00:00",
+   "sha256_source": "a76799c094b6d2ad982430bc4775a3650655ee8d1533dd88e1390a4f2ec17d2c"
   },
   {
    "contest": "gran-premio-mexico-round-2-2023",
@@ -3426,6 +3456,16 @@
    "sha256_source": "1ac8cb6298d50a0d0353fcc3a26b7db8613b1f854ac6ab899ec7db6965737745"
   },
   {
+   "contest": "gran-premio-mexico-round-2-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico-round-2/gran-premio-mexico-round-2-2023/scoreboard/20270101-live-df6f3937/page.html",
+   "url": "https://codeforces.com/gym/104412/standings",
+   "fetched": "2027-01-01T03:50:03+00:00",
+   "sha256_source": "01630ff65233b9e5d957765ad229e0e12384bcd870413e1edcb8f791f1659205"
+  },
+  {
    "contest": "gran-premio-mexico-round-2-2024",
    "artifact": "problemset",
    "shard": 3,
@@ -3434,6 +3474,16 @@
    "url": "https://codeforces.com/gym/105216",
    "fetched": "2026-12-14T17:29:52+00:00",
    "sha256_source": "9868e4bec0910f9ac0ee4261cbdbff163fef70aaa8f18e11e5e042dac5139d2a"
+  },
+  {
+   "contest": "gran-premio-mexico-round-2-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/gran-premio-mexico-round-2/gran-premio-mexico-round-2-2024/scoreboard/20270101-live-d79ec381/page.html",
+   "url": "https://codeforces.com/gym/105216/standings",
+   "fetched": "2027-01-01T03:50:03+00:00",
+   "sha256_source": "3ca22b59013966a738832e2bb6a95a084aa5903cf6248f884521ad1c2193fb35"
   },
   {
    "contest": "gran-premio-mexico-2023",
@@ -8253,6 +8303,16 @@
    "url": "https://icpc.global/regionals/finder/Tehran-2025/standings",
    "fetched": "2026-04-26",
    "sha256_source": "461fada4822516690327d646239b363c9569e908ffa5f30bab8e70ce623f03d5"
+  },
+  {
+   "contest": "thailand-national-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/thailand-national/thailand-national-2024/scoreboard/20270101-live-b86c09ff/page.html",
+   "url": "https://icpc-chula.github.io/scoreboard-archive/2024",
+   "fetched": "2027-01-01T03:45:50+00:00",
+   "sha256_source": "6ba3bf49658fb3bc78f4452a7e0f407d0914b337c8dc5100058e6d726999ed2c"
   },
   {
    "contest": "thailand-national-2024",
