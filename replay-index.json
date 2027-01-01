@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T04:10:56+00:00",
+ "generated": "2027-01-01T04:54:31+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -3684,6 +3684,16 @@
    "url": "https://codeforces.com/gym/104857/standings",
    "fetched": "2026-09-01T08:00:58+00:00",
    "sha256_source": "2952daf149db9edf3820923685283954efc84bca7f4651de21e5384f1d0ab5bf"
+  },
+  {
+   "contest": "hong-kong-chapter-2023",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/hong-kong-chapter/hong-kong-chapter-2023/scoreboard/20240416-wayback-41016fe1/Scoreboard-ACMHK2023.png",
+   "url": "http://acmhk.cse.cuhk.edu.hk/contest/2023/Scoreboard-ACMHK2023.png",
+   "fetched": "2027-01-01T04:25:43+00:00",
+   "sha256_source": "c1f451f90bc7451aaee0cc2894d2b4b37bc69890afb2d6851c1e99953f12d99c"
   },
   {
    "contest": "hong-kong-chapter-2023",
