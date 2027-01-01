@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:45:44+00:00",
+ "generated": "2027-01-01T02:27:55+00:00",
  "shard": 3,
  "shards": {
   "1": "replay",
@@ -9233,6 +9233,16 @@
    "url": "https://icpc.global/regionals/finder/BelarusQ-2024/standings",
    "fetched": "2026-04-26",
    "sha256_source": "5790b4ef9cc393eaa2e0ab3256b76e6b27b76fc778cb05c318b633e3447c46fc"
+  },
+  {
+   "contest": "west-neerc-qualification-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/west-neerc-qualification/west-neerc-qualification-2024/scoreboard/20241107-wayback-c9c63736/page.html",
+   "url": "https://acm.bsu.by/contests/242/standings/",
+   "fetched": "2027-01-01T02:22:59+00:00",
+   "sha256_source": "b8d580961e257ed14e906d493a688b3ccc679c21c80b1a92ab5fd4893737bb68"
   },
   {
    "contest": "west-neerc-qualification-2024",
